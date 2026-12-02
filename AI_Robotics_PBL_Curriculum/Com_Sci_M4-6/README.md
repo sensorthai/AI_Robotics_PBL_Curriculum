@@ -33,3 +33,8 @@
 - [00_Term_Overview.md](M5_Term1_Database_and_Cybersecurity/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
 - [01_Database_Management_40h.md](M5_Term1_Database_and_Cybersecurity/01_Database_Management_40h.md) — `ว32293` การจัดการระบบฐานข้อมูล (ครู WSA · คาบที่ 1–40)
 - [02_Network_and_Cybersecurity_40h.md](M5_Term1_Database_and_Cybersecurity/02_Network_and_Cybersecurity_40h.md) — ระบบเครือข่ายและความปลอดภัยทางเทคโนโลยี (ครู WSA · คาบที่ 1–40)
+
+#### ม.5 ภาคเรียนที่ 2: Software Innovation & Web App (2 รายวิชา · 80 คาบ)
+- [00_Term_Overview.md](M5_Term2_Software_Innovation_and_WebApp/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
+- [01_IS1_Software_Innovation_40h.md](M5_Term2_Software_Innovation_and_WebApp/01_IS1_Software_Innovation_40h.md) — `I30201` การศึกษาค้นคว้าฯ 1: พัฒนานวัตกรรมซอฟต์แวร์ (ครู WSA · คาบที่ 1–40)
+- [02_Web_Application_Development_40h.md](M5_Term2_Software_Innovation_and_WebApp/02_Web_Application_Development_40h.md) — การพัฒนาเว็บแอปพลิเคชัน (ครู WSA · คาบที่ 1–40)
