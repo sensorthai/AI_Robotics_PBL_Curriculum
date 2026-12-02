@@ -32,13 +32,11 @@
 
 ### สารบัญไฟล์แผนการสอนทั้งหมด
 
-#### ม.4 ภาคเรียนที่ 1: AI Foundation
-- [00_Term_Overview.md](M4_Term1_AI_Foundation/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
-- [01_Prompt_Engineering.md](M4_Term1_AI_Foundation/01_Prompt_Engineering.md) — คาบที่ 1–5
-- [02_AI_Ethics.md](M4_Term1_AI_Foundation/02_AI_Ethics.md) — คาบที่ 6–8
-- [03_Data_Literacy.md](M4_Term1_AI_Foundation/03_Data_Literacy.md) — คาบที่ 9–16
-- [04_Python_Programming.md](M4_Term1_AI_Foundation/04_Python_Programming.md) — คาบที่ 17–36
-- [05_Mini_Project.md](M4_Term1_AI_Foundation/05_Mini_Project.md) — คาบที่ 37–40
+#### ม.4 ภาคเรียนที่ 1: AI Foundation (3 รายวิชา · 120 คาบ)
+- [00_Term_Overview.md](M4_Term1_AI_Foundation/00_Term_Overview.md) — ภาพรวม 3 รายวิชา (120 คาบ)
+- [01_Prompt_Engineer_40h.md](M4_Term1_AI_Foundation/01_Prompt_Engineer_40h.md) — `ว31285` Prompt Engineer (ครู WSA · คาบที่ 1–40)
+- [02_Python_for_AI_40h.md](M4_Term1_AI_Foundation/02_Python_for_AI_40h.md) — `ว` Python for AI (ครูอริสา · คาบที่ 1–40)
+- [03_Electrical_Circuits_40h.md](M4_Term1_AI_Foundation/03_Electrical_Circuits_40h.md) — `ง` วงจรไฟฟ้า (ครูการงาน · คาบที่ 1–40)
 
 #### ม.4 ภาคเรียนที่ 2: AI & Robotics
 - [00_Term_Overview.md](M4_Term2_AI_and_Robotics/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
