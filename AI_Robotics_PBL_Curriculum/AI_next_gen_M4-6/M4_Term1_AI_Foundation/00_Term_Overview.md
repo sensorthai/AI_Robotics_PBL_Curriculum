@@ -1,16 +1,26 @@
 # ภาพรวมหลักสูตร ม.4 ภาคเรียนที่ 1: AI Foundation (พื้นฐานการคิด การเขียนโปรแกรม และการใช้ AI)
 
-## ข้อมูลทั่วไปของรายวิชา
+> **อัปเดตโครงสร้างรายวิชาใหม่ (ตามแผนการเรียน AI Next Gen ของโรงเรียน):**  
+> ใน ม.4 ภาคเรียนที่ 1 แบ่งการสอนออกเป็น **3 รายวิชาหลัก** (วิชาละ **40 ชั่วโมง / 1.0 หน่วยกิต / 2 คาบต่อสัปดาห์**) ดังนี้:
+> 1. **`ว31285` Prompt Engineer (ครู WSA):** AI Literacy & Ethics, Prompt 5 องค์ประกอบ, Structured Prompt (JSON/Workflow), AI ผลิตสื่อ และ **Prompt-to-Hardware ด้วยบอร์ด Waveshare ESP32-S3-Touch-LCD-1.28** (ดูรายละเอียดที่ [Form_01_Prompt_Engineer.md](../Updated_Curriculum_Structure/Form_01_Prompt_Engineer.md) และ [02_Course_Descriptions_M4.md](../Updated_Curriculum_Structure/02_Course_Descriptions_M4.md))
+> 2. **`ว` Python for AI (ครู WT - ครูอริสา):** พื้นฐานการเขียนโปรแกรม Python บน Google Colab (`if/else`, `for/while`, `list`, `dict`, `def`, `pandas`, `matplotlib`, Debugging)
+> 3. **`ง` วงจรไฟฟ้า (ครู WT - การงานอาชีพ):** กฎของโอห์ม, มัลติมิเตอร์, Tinkercad Circuits และปฏิบัติการต่อวงจร/เซนเซอร์ด้วยชุด **Keyestudio KS5012** *(หมายเหตุ: `Data Literacy` ย้ายไปสอนคู่ขนานกับ `Machine Learning` ใน ม.4 ภาคเรียนที่ 2)*
+
+---
+
+## ข้อมูลทั่วไปของชุดแผนการสอน PBL (ฉบับ 40 คาบ)
 - **ระดับชั้น:** มัธยมศึกษาปีที่ 4 (ภาคเรียนที่ 1)
-- **เวลาเรียนทั้งหมด:** 40 คาบ (คาบละ 50 นาที)
+- **เวลาเรียนทั้งหมด:** 40 คาบ (คาบละ 50 นาที) *(ใช้เป็นคลังแผนการสอนรายคาบสำหรับวิชา Prompt Engineer และ Python for AI)*
 - **รูปแบบการจัดการเรียนรู้:** Project-Based Learning (PBL) — เน้นการลงมือปฏิบัติจริงทุกคาบ โดยมีเวลาทำ "โครงงานปลายคาบ" ไม่น้อยกว่า 20–25 นาทีต่อคาบ (≥ 40% ของเวลาเรียน)
 - **สมมติฐานผู้เรียนและสภาพแวดล้อม:**
   - ผู้เรียนเริ่มต้น ม.4 โดยไม่มีพื้นฐานการเขียนโปรแกรมและอิเล็กทรอนิกส์มาก่อน
-  - มีคอมพิวเตอร์ 1 เครื่องต่อคน พร้อมอินเทอร์เน็ตที่เสถียร
+  - มีคอมพิวเตอร์ 1 เครื่องต่อคน พร้อมอินเทอร์เน็ตที่เสถียร (และชุดฮาร์ดแวร์ 1 ชุดต่อ 2 คนสำหรับกิจกรรม ESP32-S3 / KS5012)
 - **เครื่องมือและอุปกรณ์หลัก:**
-  - แชตบอต AI (เช่น Claude, ChatGPT, Gemini)
-  - Google Colab (สำหรับเขียนโปรแกรม Python)
-  - Google Sheets และไฟล์ CSV
+  - แชตบอต AI (เช่น Claude, ChatGPT, Gemini) + เครื่องมือผลิตสื่อ AI (Canva AI, Gamma, Suno, Runway)
+  - บอร์ด **Waveshare ESP32-S3-Touch-LCD-1.28** + สาย USB-C Data (สำหรับวิชา Prompt Engineer)
+  - Google Colab (สำหรับเขียนโปรแกรม Python ในวิชา Python for AI)
+  - ชุด **Keyestudio KS5012 ESP32 Learning Kit** + มัลติมิเตอร์ (สำหรับวิชาวงจรไฟฟ้า)
+  - Google Sheets และไฟล์ CSV (ใช้เชื่อมโยงสู่ Data Literacy ใน ม.4/2)
 
 ---
 
