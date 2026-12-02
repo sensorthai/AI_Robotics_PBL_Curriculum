@@ -23,13 +23,13 @@
 3. สร้าง ฝึก และอ่านกราฟ Loss/Accuracy ของโมเดล Keras พร้อมลดปัญหา Overfitting ด้วย Dropout, Early Stopping และ Data Augmentation ได้
 4. สร้างโครงข่าย CNN และประยุกต์ใช้ Transfer Learning (MobileNet) กับชุดข้อมูลภาพของตนเองได้
 
-#### โครงสร้างรายวิชา
-| หน่วยที่ | ชื่อหน่วยการเรียนรู้ | ผลการเรียนรู้ข้อที่ | สาระสำคัญ | เวลา (ชม.) | น้ำหนักคะแนน |
+#### โครงสร้างรายวิชา *(วางลำดับคู่ขนานกับ Computer Vision)*
+| หน่วยที่ | ชื่อหน่วยการเรียนรู้ | ผลการเรียนรู้ข้อที่ | สาระสำคัญ *(เชื่อมโยงกับ Computer Vision)* | เวลา (ชม.) | น้ำหนักคะแนน |
 |---|---|---|---|---|---|
-| 1 | ทบทวน ML และการตั้งค่า GPU | 1 | `scikit-learn`, `pandas`, `numpy`, MAE, Cross-val, Colab GPU | 8 | 15 |
-| 2 | พื้นฐานโครงข่ายประสาทเทียมและ Keras | 2, 3 | TensorFlow Playground, Activation/Loss/Optimizer, MNIST | 10 | 25 |
-| 3 | การจัดการ Overfitting และ CNN | 3, 4 | Validation, Dropout, Early Stopping, Augmentation, Conv/Pool | 12 | 30 |
-| 4 | Transfer Learning และปฏิบัติการโมเดลภาพ | 4 | MobileNet กับภาพตนเอง, ทดสอบปฏิบัติและรายงานผล | 10 | 30 |
+| 1 | ทบทวน ML และ Matrix พื้นฐานสู่ GPU | 1 | `scikit-learn`, `pandas`, `numpy` (Array รูปภาพจาก CV), MAE, Colab GPU | 8 | 15 |
+| 2 | โครงข่ายประสาทเทียมและ Keras | 2, 3 | TensorFlow Playground, Activation/Loss/Optimizer, MNIST | 10 | 25 |
+| 3 | Overfitting และสถาปัตยกรรม CNN | 3, 4 | Validation, Dropout, Early Stopping, Augmentation, Conv/Pool (รองรับ Dataset ทีม) | 12 | 30 |
+| 4 | Transfer Learning (MobileNet) & Export | 4 | ฝึก MobileNet ด้วย Dataset จากวิชา CV และ Export โมเดลไป Deploy | 10 | 30 |
 | **รวม** | | | | **40** | **100** |
 
 ---
@@ -51,13 +51,13 @@
 3. ฝึก ประเมินผล (Confusion Matrix, Precision/Recall) และปรับปรุงโมเดลจำแนกภาพของตนเองได้
 4. ประยุกต์ใช้โมเดลตรวจจับวัตถุสำเร็จรูป (YOLO) และนำโมเดลไปใช้งานร่วมกับกล้องหรือเว็บแอปอย่างง่ายอย่างคำนึงถึงความเป็นส่วนตัวและอคติของข้อมูลได้
 
-#### โครงสร้างรายวิชา
-| หน่วยที่ | ชื่อหน่วยการเรียนรู้ | ผลการเรียนรู้ข้อที่ | สาระสำคัญ | เวลา (ชม.) | น้ำหนักคะแนน |
+#### โครงสร้างรายวิชา *(วางลำดับคู่ขนานกับ Deep Learning)*
+| หน่วยที่ | ชื่อหน่วยการเรียนรู้ | ผลการเรียนรู้ข้อที่ | สาระสำคัญ *(เชื่อมโยงกับ Deep Learning)* | เวลา (ชม.) | น้ำหนักคะแนน |
 |---|---|---|---|---|---|
-| 1 | การประมวลผลภาพด้วย OpenCV | 1 | พิกเซล, RGB/Gray, Transform, Threshold, Blur/Canny/HSV | 10 | 20 |
-| 2 | การสร้าง Dataset และโมเดลจำแนกภาพ | 2, 3 | ประเภทงาน CV, เก็บ ≥ 100 ภาพ/คลาส, ฝึก Transfer Learning | 12 | 30 |
-| 3 | การประเมินผลและ Object Detection | 3, 4 | Confusion Matrix, Precision/Recall, Error Analysis, YOLO | 10 | 25 |
-| 4 | การนำระบบไปใช้จริง จริยธรรม และ Mini Project | 4 | เว็บแคมเรียลไทม์/Gradio, Privacy/Bias และระบบจำแนกภาพ | 8 | 25 |
+| 1 | ภาพดิจิทัลและ OpenCV Preprocessing | 1 | พิกเซล/NumPy Array, RGB/Gray, Transform, Threshold, Canny/HSV (เตรียมภาพเข้า DL) | 10 | 20 |
+| 2 | การสร้าง Dataset ภาพคุณภาพสูง | 2 | ประเภทงาน CV, วางแผนเก็บ ≥ 100 ภาพ/คลาส, ติดป้าย & Pre-process ด้วย OpenCV | 10 | 25 |
+| 3 | ฝึก-ประเมินผลและ Error Analysis | 3 | นำโมเดล CNN/Transfer Learning จาก DL มาฝึกกับ Dataset ทีม, Confusion Matrix/Precision/Recall | 10 | 25 |
+| 4 | Object Detection (YOLO) & Deployment | 4 | YOLO สำเร็จรูป, นำโมเดลจาก DL ไปรันเว็บแคมเรียลไทม์/Gradio, Privacy & Bias | 10 | 30 |
 | **รวม** | | | | **40** | **100** |
 
 ---

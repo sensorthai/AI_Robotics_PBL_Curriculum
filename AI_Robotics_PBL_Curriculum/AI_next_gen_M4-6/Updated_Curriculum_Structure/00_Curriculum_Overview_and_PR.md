@@ -22,6 +22,8 @@
 | **ม.6 เทอม 1** | 12. **Capstone Project** | ครู WSA | วางแผน ออกแบบ และพัฒนาโครงงานนวัตกรรม AI/Robotics เชิงลึก |
 | **ม.6 เทอม 2** | 13. **IS 2 (Entrepreneur)** | ครู WSA | พัฒนาโมเดลธุรกิจ การ Pitching ปิดโครงงานสมบูรณ์ และจัดทำ Portfolio |
 
+> **หมายเหตุการสอนคู่ขนาน (Co-Teaching Sync):** ทุกวิชาเรียน **40 ชั่วโมง (1.0 หน่วยกิต)** โดยจัดลำดับเนื้อหาให้สอนเชื่อมโยงกัน 2 คู่หลัก ได้แก่ **ม.4/2: Data Literacy ↔ Machine Learning** (ส่งต่อ CSV/SQLite และเชื่อมโมเดลเข้า FastAPI) และ **ม.5/1: Deep Learning ↔ Computer Vision** (เตรียมภาพ OpenCV/Dataset คู่กับการฝึก CNN/MobileNet และ Deploy จริง) — ดูตาราง Sync Map ได้ใน [01_Course_Contents_and_Schedule.md](01_Course_Contents_and_Schedule.md)
+
 ---
 
 ## 2. Intro / ประชาสัมพันธ์หลักสูตร & เรียนต่ออะไรได้บ้าง

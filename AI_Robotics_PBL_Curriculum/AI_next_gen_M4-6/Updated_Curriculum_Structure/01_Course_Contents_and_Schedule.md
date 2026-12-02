@@ -44,41 +44,63 @@
   - หน่วยที่ 4: หุ่นยนต์อัตโนมัติ (หลบสิ่งกีดขวางด้วย Ultrasonic, State Machine เบื้องต้น, เดินตามเส้น IR หรือแขนกลเซอร์โว)
 - **ชิ้นงานหลัก:** หุ่นยนต์ 2WD อะลูมิเนียมขับเคลื่อนอัตโนมัติด้วย Maker-ESP32-Pro 1 ตัว
 
-### 5. Machine Learning (ครู WSA)
+### 5. Machine Learning (ครู WSA — 40 ชม. / 1.0 นก.) *(สอนคู่ขนานกับ Data Literacy)*
 - **ขอบเขตเนื้อหา:**
-  - หน่วยที่ 1: พื้นฐาน AI/ML/DL, Rule-based vs Data-driven, วงจร รับรู้-ตัดสินใจ-ลงมือทำ และความเสี่ยงของ AI
-  - หน่วยที่ 2: ขั้นตอน ML Workflow (ข้อมูล → ฟีเจอร์ → โมเดล → ประเมิน) และการเตรียมชุดข้อมูลติดป้ายกำกับ
-  - หน่วยที่ 3: No-Code ML ด้วย Teachable Machine (จำแนกภาพ/เสียง/ท่าทาง และส่งผลไปควบคุมอุปกรณ์)
-  - หน่วยที่ 4: ML ด้วยโค้ด (`scikit-learn`: Decision Tree / k-NN กับข้อมูลเซนเซอร์), การวัดผล, Overfitting และ Confusion Matrix
-- **ชิ้นงานหลัก:** โมเดล Machine Learning ที่เชื่อมต่อกับข้อมูลจริงหรือสั่งงานอุปกรณ์ได้
+  - หน่วยที่ 1: พื้นฐาน AI/ML/DL, Rule-based vs Data-driven และความสำคัญของคุณภาพข้อมูล (เชื่อม Data Cleaning จาก Data Literacy)
+  - หน่วยที่ 2: ขั้นตอน ML Workflow และการเตรียมชุดข้อมูล CSV/SQLite จาก Data Literacy + No-Code ML (Teachable Machine)
+  - หน่วยที่ 3: ML ด้วยโค้ด (`scikit-learn`: Decision Tree / k-NN / Regression) กับข้อมูลจริงและข้อมูลเซนเซอร์
+  - หน่วยที่ 4: การวัดผลโมเดล (Overfitting, Confusion Matrix) และส่งออกโมเดลเชื่อม **FastAPI + ระบบแจ้งเตือน** ของวิชา Data Literacy (Joint Project)
+- **ชิ้นงานหลัก:** โมเดล ML ที่ฝึกจากข้อมูลจริงและเชื่อมต่อกับ FastAPI/ระบบแจ้งเตือนได้
 
-### 6. Data Literacy (ครู WT — ครูเหมัน)
+### 6. Data Literacy (ครู WT — ครูเหมัน · 40 ชม. / 1.0 นก.) *(สอนคู่ขนานกับ Machine Learning)*
 - **ขอบเขตเนื้อหา:**
   - หน่วยที่ 1: ชนิดของข้อมูล, การทำความสะอาดข้อมูลในสเปรดชีต (ค่าว่าง, ข้อมูลซ้ำ, รูปแบบผิด) และสถิติพื้นฐาน (ค่าเฉลี่ย, มัธยฐาน, ฐานนิยม, Outlier)
-  - หน่วยที่ 2: การเลือกกราฟให้เหมาะกับข้อมูล, รู้ทันกราฟชวนเข้าใจผิด, การเก็บข้อมูลจริงด้วยแบบสอบถาม และจัดทำไฟล์ CSV
+  - หน่วยที่ 2: การเลือกกราฟ, Data Storytelling, การเก็บข้อมูลจริงด้วยแบบสอบถาม และจัดทำไฟล์ CSV **พร้อมส่งต่อให้วิชา Machine Learning ใช้ฝึกโมเดล**
   - หน่วยที่ 3: ฐานข้อมูลเบื้องต้น (Database: SQLite) — การออกแบบตาราง บันทึก และสืบค้นข้อมูล `[เสริม]`
-  - หน่วยที่ 4: Backend API (FastAPI เบื้องต้น) และการส่งการแจ้งเตือนจริง (LINE / Telegram / Discord Webhook) เมื่อข้อมูลเข้าเงื่อนไข `[เสริม]`
-- **ชิ้นงานหลัก:** รายงานสรุปผลข้อมูล + ชุดข้อมูล CSV/SQLite + ระบบ Backend API แจ้งเตือนอัตโนมัติใช้งานได้จริง
+  - หน่วยที่ 4: Backend API (FastAPI เบื้องต้น) และการส่งการแจ้งเตือนจริง (LINE / Telegram / Discord Webhook) **รับผลทำนายจากโมเดล ML** `[เสริม]`
+- **ชิ้นงานหลัก:** รายงานสรุปผลข้อมูล + ชุดข้อมูล CSV/SQLite + ระบบ Backend API แจ้งเตือนอัตโนมัติ (Joint Project กับ Machine Learning)
+
+---
+
+### แผนเชื่อมโยงการสอนคู่ขนาน ม.4 เทอม 2 (Data Literacy ↔ Machine Learning)
+
+| ช่วงเวลา | Data Literacy (ครู WT - ครูเหมัน) | Machine Learning (ครู WSA) | จุดเชื่อมโยงร่วมกัน (Sync Point) |
+|---|---|---|---|
+| **สัปดาห์ 1–4** | ชนิดข้อมูล, Data Cleaning, สถิติพื้นฐาน & Outlier | AI/ML/DL, Rule-based vs ML, ML Workflow | ใช้ชุดข้อมูลตัวอย่างเดียวกันอธิบายผลกระทบของข้อมูลสกปรกต่อโมเดล |
+| **สัปดาห์ 5–8** | เก็บข้อมูลจริงด้วยแบบสอบถาม → ส่งออกไฟล์ **CSV ที่สะอาด** | เตรียมฟีเจอร์/ติดป้ายข้อมูล + Teachable Machine | **ส่งต่อไฟล์ CSV** จาก Data Literacy ไปใช้ฝึกโมเดลใน Machine Learning |
+| **สัปดาห์ 9–14** | ออกแบบตาราง **SQLite Database** + บันทึก/สืบค้นข้อมูล | ฝึกโมเดล **`scikit-learn`** (Decision Tree / k-NN / Regression) | ใช้ข้อมูลจาก CSV/SQLite มาเทรนและปรับปรุงโมเดล |
+| **สัปดาห์ 15–18** | สร้าง **FastAPI Backend + ระบบแจ้งเตือน** (Telegram/LINE) | วัดผล (Confusion Matrix) + **Export โมเดล (`joblib`)** | **Joint Project:** นำโมเดล ML ใส่ใน FastAPI เพื่อทำนายและแจ้งเตือนอัตโนมัติ |
 
 ---
 
 ## มัธยมศึกษาปีที่ 5 ภาคเรียนที่ 1 (2 รายวิชา)
 
-### 7. Deep Learning (ครู WSA)
+### 7. Deep Learning (ครู WSA — 40 ชม. / 1.0 นก.) *(สอนคู่ขนานกับ Computer Vision)*
 - **ขอบเขตเนื้อหา:**
-  - หน่วยที่ 1: ทบทวน ML Workflow (`scikit-learn`, `pandas`, `numpy`) และตั้งค่าสภาพแวดล้อม Colab GPU
-  - หน่วยที่ 2: จาก ML สู่ DL, เซลล์ประสาทเทียม, โครงข่ายหลายชั้น, Activation, Loss, Optimizer
-  - หน่วยที่ 3: สร้างโมเดล Keras แรก (เช่น MNIST), อ่านกราฟ Loss/Accuracy, แก้ปัญหา Overfitting (Dropout, Early Stopping, Data Augmentation)
-  - หน่วยที่ 4: Convolutional Neural Network (CNN) และ Transfer Learning ด้วยโมเดลสำเร็จรูป (MobileNet) กับภาพของตนเอง
-- **ชิ้นงานหลัก:** โมเดล Deep Learning จำแนกภาพที่ฝึกด้วย Transfer Learning บน Colab GPU
+  - หน่วยที่ 1: ทบทวน ML Workflow (`scikit-learn`, `pandas`, `numpy` ในฐานะ Matrix ภาพ) และตั้งค่า Google Colab GPU
+  - หน่วยที่ 2: จาก ML สู่ DL, เซลล์ประสาทเทียม, โครงข่ายหลายชั้น, Activation, Loss, Optimizer และ Keras (MNIST)
+  - หน่วยที่ 3: การแก้ปัญหา Overfitting (Dropout, Early Stopping, Data Augmentation) และโครงข่าย CNN (Convolution, Pooling)
+  - หน่วยที่ 4: Transfer Learning ด้วยโมเดลสำเร็จรูป (MobileNet) กับ **Dataset ภาพจากวิชา Computer Vision** และ Export โมเดล
+- **ชิ้นงานหลัก:** โมเดล Deep Learning จำแนกภาพที่ฝึกด้วย Transfer Learning และพร้อมนำไป Deploy
 
-### 8. Computer Vision (ครู WSA)
+### 8. Computer Vision (ครู WSA — 40 ชม. / 1.0 นก.) *(สอนคู่ขนานกับ Deep Learning)*
 - **ขอบเขตเนื้อหา:**
-  - หน่วยที่ 1: ภาพดิจิทัลและ Image Processing ด้วย OpenCV (RGB/Gray, Resize/Crop/Rotate, Threshold, Blur, Canny, Morphology, HSV Color Filtering)
+  - หน่วยที่ 1: ภาพดิจิทัล (พิกเซล/NumPy Array) และ OpenCV Preprocessing (RGB/Gray, Resize/Crop, Threshold, Canny, HSV)
   - หน่วยที่ 2: งาน Computer Vision (Classification, Detection, Segmentation) และการเก็บ/ติดป้าย Dataset ภาพ (≥ 100 ภาพ/คลาส)
-  - หน่วยที่ 3: การฝึก ประเมิน และปรับปรุงโมเดลจำแนกภาพ (Confusion Matrix, Precision/Recall, Error Analysis)
-  - หน่วยที่ 4: Object Detection ด้วยโมเดลสำเร็จรูป (YOLO), การนำโมเดลไปใช้งาน (เว็บแคมเรียลไทม์ / Gradio / Streamlit) และจริยธรรม/ความเป็นส่วนตัวของภาพ
+  - หน่วยที่ 3: นำ **โมเดล CNN/Transfer Learning จากวิชา Deep Learning** มาฝึก-ประเมินผล (Confusion Matrix, Precision/Recall, Error Analysis)
+  - หน่วยที่ 4: Object Detection ด้วยโมเดลสำเร็จรูป (YOLO), **Deploy โมเดลใช้งานจริง** (เว็บแคมเรียลไทม์ / Gradio / Streamlit) และ Privacy/Bias
 - **ชิ้นงานหลัก:** ระบบ AI Computer Vision จำแนกหรือตรวจจับวัตถุจากภาพ/กล้องแบบเรียลไทม์
+
+---
+
+### แผนเชื่อมโยงการสอนคู่ขนาน ม.5 เทอม 1 (Deep Learning ↔ Computer Vision)
+
+| ช่วงเวลา | Deep Learning (ครู WSA) | Computer Vision (ครู WSA) | จุดเชื่อมโยงร่วมกัน (Sync Point) |
+|---|---|---|---|
+| **สัปดาห์ 1–4** | ทบทวน ML, `numpy` Array, ตั้งค่า Colab GPU | ภาพดิจิทัล (Pixel = Matrix), OpenCV Preprocessing | เข้าใจตรงกันว่าภาพจาก OpenCV คือ `numpy` Array ที่ป้อนเข้าโครงข่ายประสาทเทียม |
+| **สัปดาห์ 5–8** | Neural Network, Activation/Loss/Optimizer, Keras (MNIST) | ประเภทงาน CV + **เก็บ & เตรียม Dataset ภาพ (≥ 100 ภาพ/คลาส)** | เตรียม Dataset ของทีมให้พร้อมและสะอาดด้วย OpenCV ก่อนเข้าสู่ช่วงฝึกโมเดล |
+| **สัปดาห์ 9–13** | Overfitting, Dropout, Augmentation และ **CNN (Conv/Pool)** | ฝึกโมเดลด้วย Dataset ทีม + **Confusion Matrix / Error Analysis** | นำเทคนิค Augmentation และ CNN จาก DL มาแก้จุดทายผิดที่พบใน Error Analysis |
+| **สัปดาห์ 14–18** | **Transfer Learning (MobileNet)** + Export โมเดล | **YOLO Object Detection** + **Deploy เว็บแคม/Gradio** + Privacy | นำโมเดล MobileNet ที่ฝึกเสร็จจาก DL มาประกอบเป็นเว็บแอป/กล้องเรียลไทม์ใน CV |
 
 ---
 
