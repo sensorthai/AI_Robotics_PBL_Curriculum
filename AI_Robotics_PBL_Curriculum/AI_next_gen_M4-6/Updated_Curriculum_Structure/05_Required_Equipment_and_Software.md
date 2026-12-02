@@ -17,7 +17,7 @@
 
 | ภาคเรียน | รายวิชา (ผู้สอน) | โปรแกรม / แพลตฟอร์ม (Software) | ฮาร์ดแวร์ / อุปกรณ์ (Hardware) |
 |---|---|---|---|
-| **เทอม 1** | **Prompt Engineer** (ครู WSA - ว31285) | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway (ผลิตสื่อ AI)** `[เสริม]` | คอมพิวเตอร์หรือแท็บเล็ตเชื่อมต่ออินเทอร์เน็ต |
+| **เทอม 1** | **Prompt Engineer** (ครู WSA - ว31285) | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway**, Wokwi / Arduino IDE `[เสริม]` | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต + **บอร์ด ESP32-S3 (มี USB-C & RGB LED) + สาย USB-C Data** `[เสริม]` |
 | **เทอม 1** | **Python for AI** (ครู WT - ครูอริสา) | Google Colab (Python 3), VS Code (ทางเลือก) | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **เทอม 1** | **วงจรไฟฟ้า** (ครู WT - การงาน) | Arduino IDE / Thonny IDE (MicroPython), Tinkercad Circuits `[เสริม]` | **Keyestudio KS5012 ESP32 Learning Kit Basic Edition** (ESP32, Breadboard 830, สายจัมเปอร์, LED 5 สี×10 + RGB, ตัวต้านทาน 220Ω/1KΩ/10KΩ, ปุ่มกด×4, Potentiometer 10KΩ, Active/Passive Buzzer, Tilt Switch, LDR×3, Flame Sensor, 10K Thermistor) + **มัลติมิเตอร์** (จัดหาเพิ่มนอกชุด) |
 | **เทอม 2** | **Robotic Engineer** (ครู WSA) | Thonny IDE (MicroPython) / Arduino IDE, Git/GitHub เบื้องต้น `[เสริม]` | **NULLLAB Maker-ESP32-Pro** (มีชิปขับมอเตอร์ SS6625E 4 ช่องในตัว, ช่อง PH2.0/GH1.25, ช่อง Servo 4 ช่อง, ไฟเลี้ยง 6–16V) + **Red 2WD Aluminum Smart Robot Car Chassis Kit** (โครงอะลูมิเนียม, มอเตอร์ DC 4.5–6V×2, ล้อ 60mm×2, ล้ออิสระ, รางถ่าน 4×AA) + เซนเซอร์เสริม (Ultrasonic HC-SR04, IR Line Tracking) + สาย PH2.0/แบต Li-ion 2S `[เสริม]` |

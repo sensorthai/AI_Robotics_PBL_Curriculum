@@ -10,9 +10,9 @@
 - **ขอบเขตเนื้อหา:**
   - หน่วยที่ 1: **AI Literacy** & รู้จัก AI, Generative AI, การทำงานของ LLM และข้อจำกัด (Hallucination)
   - หน่วยที่ 2: โครงสร้าง Prompt 5 องค์ประกอบ (Role, Context, Task, Format, Constraint) และเทคนิคขั้นสูง (Few-shot, Chain-of-Thought, Self-Verification, Fact-checking)
-  - หน่วยที่ 3: **Structured Prompt (JSON/Workflow)** และ **Generative AI สำหรับผลิตสื่อ** (ภาพ, เสียง, วิดีโอ, สไลด์นำเสนอ) `[เสริม]`
+  - หน่วยที่ 3: **Structured Prompt (JSON/Workflow)**, **Generative AI สำหรับผลิตสื่อ** (ภาพ, เสียง, วิดีโอ, สไลด์) และ **Prompt-to-ESP32-S3 (Vibe Coding & JSON Output)** `[เสริม]`
   - หน่วยที่ 4: **AI Ethics** (อคติข้อมูล, PDPA เบื้องต้น, ลิขสิทธิ์, Deepfake) และการจัดทำ Prompt Library + AI Use Policy
-- **ชิ้นงานหลัก:** คลัง Prompt ส่วนบุคคล + ชุดสื่อดิจิทัลที่สร้างด้วย AI Workflow + กติกาการใช้ AI ของห้องเรียน
+- **ชิ้นงานหลัก:** คลัง Prompt ส่วนบุคคล + ชุดสื่อดิจิทัล + ต้นแบบ **ESP32-S3 สั่งงานด้วย Prompt/JSON** + กติกาการใช้ AI ของห้องเรียน
 
 ### 2. Python for AI (ครู WT — ครูอริสา)
 - **ขอบเขตเนื้อหา:**
