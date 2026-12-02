@@ -73,3 +73,13 @@
 1. **ตัวเลขผลรวม ม.4 เทอม 1:** ช่องรายวิชาเพิ่มเติม ม.4/1 มีผลรวมหน่วยกิต **10.5 นก.** (ซึ่งควรเท่ากับ **420 ชม.**) แต่ในตารางระบุ `400 ชม.` (ขาด 20 ชม.) และรวมทั้งหลักสูตรเพิ่มเติม `60.0 นก.` ควรเป็น **2,400 ชม.** (ไม่ใช่ `2,380.0 ชม.`)
 2. **การแบ่งขอบเขต 2 วิชาด้านกราฟิก:** ม.4/1 มี *กราฟิกและการออกแบบเพื่อพัฒนาซอฟต์แวร์* และ ม.6/2 มี *โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก (ว33290)* จึงออกแบบให้ ม.4/1 เน้น **UI/UX Design & Prototyping (Figma)** เพื่อใช้สร้างแอป/เว็บ ส่วน ม.6/2 เน้น **Graphic Design, Product Branding, Pitch Deck & Portfolio** เพื่อไม่ให้ซ้ำซ้อนกัน
 3. **การเรียงลำดับ ม.5 เทอม 2:** *I30201 (การพัฒนานวัตกรรมซอฟต์แวร์)* เรียนคู่ขนานกับ *การพัฒนาเว็บแอปพลิเคชัน* ดังนั้นควรให้ผู้เรียนใช้เว็บแอปที่กำลังเรียนมาเป็นตัวผลิตภัณฑ์หลักของโครงงาน IS 1 ทันที
+
+---
+
+## 7. เอกสารที่เกี่ยวข้องในชุดหลักสูตร
+- [01_Course_Contents_and_Schedule.md](01_Course_Contents_and_Schedule.md) — เนื้อหาคอร์ส 11 วิชา
+- [02_Course_Descriptions_M4.md](02_Course_Descriptions_M4.md) · [03_Course_Descriptions_M5.md](03_Course_Descriptions_M5.md) · [04_Course_Descriptions_M6.md](04_Course_Descriptions_M6.md) — คำอธิบายรายวิชาและโครงสร้าง ม.4–ม.6
+- [05_Required_Equipment_and_Software.md](05_Required_Equipment_and_Software.md) — แพลตฟอร์มเว็บเบสและอุปกรณ์ KS5020
+- [06_Classroom_Infrastructure_Guide.md](06_Classroom_Infrastructure_Guide.md) — แนวทางพัฒนาห้องเรียนและเครือข่าย
+- [07_Career_Paths_and_Capabilities.md](07_Career_Paths_and_Capabilities.md) — เส้นทางอาชีพและสมรรถนะผู้สำเร็จการศึกษา
+- [สารบัญแผนการสอนรายคาบ (440 คาบ)](../README.md)

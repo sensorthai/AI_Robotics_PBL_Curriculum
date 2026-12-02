@@ -30,7 +30,17 @@
 | **ม.6 ภาคเรียนที่ 1** | **AI Innovation** (AI สำหรับธุรกิจและโครงงานนวัตกรรม) | 40 คาบ (5 หน่วย) | Capstone Project ฉบับต้นแบบ พร้อมรายงานการพัฒนา | [M6_Term1_AI_Innovation](M6_Term1_AI_Innovation/00_Term_Overview.md) |
 | **ม.6 ภาคเรียนที่ 2** | **Future AI Entrepreneur** (การเป็นผู้ประกอบการและการเตรียมพร้อมสู่อนาคต) | 40 คาบ (5 หน่วย) | Capstone Project ฉบับสมบูรณ์ พร้อม Portfolio และการนำเสนอ | [M6_Term2_Future_AI_Entrepreneur](M6_Term2_Future_AI_Entrepreneur/00_Term_Overview.md) |
 
-### สารบัญไฟล์แผนการสอนทั้งหมด
+### เอกสารโครงสร้างหลักสูตรและข้อมูลประกอบ (`Updated_Curriculum_Structure/`)
+- [00_Curriculum_Overview_and_PR.md](Updated_Curriculum_Structure/00_Curriculum_Overview_and_PR.md) — ภาพรวม 13 รายวิชา, ประชาสัมพันธ์, พื้นฐาน และ Outcome ม.4–ม.6
+- [01_Course_Contents_and_Schedule.md](Updated_Curriculum_Structure/01_Course_Contents_and_Schedule.md) — เนื้อหาคอร์ส 13 รายวิชา & ตารางสอนคู่ขนาน (Sync Map)
+- [02_Course_Descriptions_M4.md](Updated_Curriculum_Structure/02_Course_Descriptions_M4.md) · [03_Course_Descriptions_M5.md](Updated_Curriculum_Structure/03_Course_Descriptions_M5.md) · [04_Course_Descriptions_M6.md](Updated_Curriculum_Structure/04_Course_Descriptions_M6.md) — คำอธิบายรายวิชาและโครงสร้าง ม.4–ม.6
+- [05_Required_Equipment_and_Software.md](Updated_Curriculum_Structure/05_Required_Equipment_and_Software.md) — อุปกรณ์และซอฟต์แวร์
+- [06_Classroom_Infrastructure_Guide.md](Updated_Curriculum_Structure/06_Classroom_Infrastructure_Guide.md) — แนวทางการพัฒนาห้องเรียนและโครงสร้างพื้นฐาน
+- [07_Career_Paths_and_Capabilities.md](Updated_Curriculum_Structure/07_Career_Paths_and_Capabilities.md) — ศักยภาพทางอาชีพ 7 สายงานหลัก
+- [WorkShop.md](Updated_Curriculum_Structure/WorkShop.md) — แผน Workshop ปิดเทอมและค่าย 3 วัน 2 คืน
+- [Form_01_Prompt_Engineer.md](Updated_Curriculum_Structure/Form_01_Prompt_Engineer.md) — แบบฟอร์มโครงการสอนโรงเรียนวชิรธรรมสาธิต
+
+### สารบัญไฟล์แผนการสอนทั้งหมด (520 คาบ)
 
 #### ม.4 ภาคเรียนที่ 1: AI Foundation (3 รายวิชา · 120 คาบ)
 - [00_Term_Overview.md](M4_Term1_AI_Foundation/00_Term_Overview.md) — ภาพรวม 3 รายวิชา (120 คาบ)

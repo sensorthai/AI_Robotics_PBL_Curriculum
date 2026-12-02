@@ -114,3 +114,15 @@
 3. แปลงโครงงานเทคโนโลยีให้เป็นโมเดลธุรกิจ (Lean Canvas, ต้นทุน-จุดคุ้มทุน, กฎหมาย PDPA/ทรัพย์สินทางปัญญาเบื้องต้น) และนำเสนอ (Pitching) ต่อคณะกรรมการได้อย่างน่าเชื่อถือ
 4. จัดทำ Portfolio ผลงานระดับมืออาชีพพร้อมสำหรับการยื่นศึกษาต่อ (TCAS) หรือการแข่งขันนวัตกรรม
 - **ผลงานเด่นประจำปี:** Capstone Project ฉบับสมบูรณ์พร้อมคู่มือ/โค้ดบน GitHub, แผนธุรกิจและ Pitch Deck, และ Portfolio ส่วนบุคคล
+
+---
+
+## 6. เอกสารที่เกี่ยวข้องในชุดหลักสูตร
+- [01_Course_Contents_and_Schedule.md](01_Course_Contents_and_Schedule.md) — เนื้อหาคอร์ส 13 วิชา & แผนสอนคู่ขนาน (Sync Map)
+- [02_Course_Descriptions_M4.md](02_Course_Descriptions_M4.md) · [03_Course_Descriptions_M5.md](03_Course_Descriptions_M5.md) · [04_Course_Descriptions_M6.md](04_Course_Descriptions_M6.md) — คำอธิบายรายวิชาและโครงสร้าง ม.4–ม.6
+- [05_Required_Equipment_and_Software.md](05_Required_Equipment_and_Software.md) — อุปกรณ์ ฮาร์ดแวร์ และโปรแกรม
+- [06_Classroom_Infrastructure_Guide.md](06_Classroom_Infrastructure_Guide.md) — แนวทางพัฒนาห้องเรียนและเครือข่าย
+- [07_Career_Paths_and_Capabilities.md](07_Career_Paths_and_Capabilities.md) — เส้นทางอาชีพและสมรรถนะผู้สำเร็จการศึกษา
+- [WorkShop.md](WorkShop.md) — แผน Workshop ปิดเทอมและค่าย 3 วัน 2 คืน (ล่วงหน้า 3 ปี)
+- [Form_01_Prompt_Engineer.md](Form_01_Prompt_Engineer.md) — แบบฟอร์มโครงการสอนโรงเรียนวชิรธรรมสาธิต
+- [สารบัญแผนการสอนรายคาบ (520 คาบ)](../README.md)
