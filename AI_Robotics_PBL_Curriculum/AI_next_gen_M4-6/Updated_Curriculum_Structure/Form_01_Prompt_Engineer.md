@@ -34,7 +34,7 @@
 ## สื่อการเรียนการสอน
 1. แพลตฟอร์มแชตบอต AI (ChatGPT, Google Gemini, Claude)
 2. เครื่องมือ Generative AI สำหรับผลิตสื่อ (เช่น Canva AI, Gamma, Suno, Runway/CapCut AI) `[เสริม]`
-3. บอร์ด **ESP32-S3** (มี USB-C และไฟ RGB/ปุ่มกดบนบอร์ด) พร้อมสาย USB-C Data และโปรแกรม Wokwi / Arduino IDE / Thonny IDE `[เสริม]`
+3. บอร์ด **Waveshare ESP32-S3-Touch-LCD-1.28** (จอสัมผัสวงกลม 1.28", 6-axis IMU) พร้อมสาย USB-C Data และโปรแกรม Wokwi / Arduino IDE / Thonny IDE `[เสริม]`
 4. เครื่องมือจัดทำเอกสารออนไลน์ (Google Docs, Google Slides, Padlet / Google Classroom) และชุดกรณีศึกษา AI Ethics
 
 ---

@@ -50,7 +50,7 @@
   - หน่วยที่ 2: ขั้นตอน ML Workflow และการเตรียมชุดข้อมูล CSV/SQLite จาก Data Literacy + No-Code ML (Teachable Machine)
   - หน่วยที่ 3: ML ด้วยโค้ด (`scikit-learn`: Decision Tree / k-NN / Regression) กับข้อมูลจริงและข้อมูลเซนเซอร์
   - หน่วยที่ 4: การวัดผลโมเดล (Overfitting, Confusion Matrix) และส่งออกโมเดลเชื่อม **FastAPI + ระบบแจ้งเตือน** ของวิชา Data Literacy (Joint Project)
-- **ชิ้นงานหลัก:** โมเดล ML ที่ฝึกจากข้อมูลจริงและเชื่อมต่อกับ FastAPI/ระบบแจ้งเตือนได้
+- **ชิ้นงานหลัก:** โมเดล ML ที่ฝึกจากข้อมูลจริง (รวมถึงข้อมูล IMU ท่าทางจาก **Waveshare ESP32-S3-Touch-LCD-1.28**) และเชื่อมต่อกับ FastAPI/ระบบแจ้งเตือนได้
 
 ### 6. Data Literacy (ครู WT — ครูเหมัน · 40 ชม. / 1.0 นก.) *(สอนคู่ขนานกับ Machine Learning)*
 - **ขอบเขตเนื้อหา:**
@@ -80,8 +80,8 @@
   - หน่วยที่ 1: ทบทวน ML Workflow (`scikit-learn`, `pandas`, `numpy` ในฐานะ Matrix ภาพ) และตั้งค่า Google Colab GPU
   - หน่วยที่ 2: จาก ML สู่ DL, เซลล์ประสาทเทียม, โครงข่ายหลายชั้น, Activation, Loss, Optimizer และ Keras (MNIST)
   - หน่วยที่ 3: การแก้ปัญหา Overfitting (Dropout, Early Stopping, Data Augmentation) และโครงข่าย CNN (Convolution, Pooling)
-  - หน่วยที่ 4: Transfer Learning ด้วยโมเดลสำเร็จรูป (MobileNet) กับ **Dataset ภาพจากวิชา Computer Vision** และ Export โมเดล
-- **ชิ้นงานหลัก:** โมเดล Deep Learning จำแนกภาพที่ฝึกด้วย Transfer Learning และพร้อมนำไป Deploy
+  - หน่วยที่ 4: Transfer Learning ด้วยโมเดลสำเร็จรูป (MobileNet) กับ **Dataset ภาพจากวิชา Computer Vision** และ Export โมเดล (รวมถึงทดลอง TinyML / วาดเลข MNIST บน **Waveshare ESP32-S3-Touch-LCD-1.28** `[เสริม]`)
+- **ชิ้นงานหลัก:** โมเดล Deep Learning จำแนกภาพ + ต้นแบบ TinyML/MNIST บนจอสัมผัส ESP32-S3 `[เสริม]`
 
 ### 8. Computer Vision (ครู WSA — 40 ชม. / 1.0 นก.) *(สอนคู่ขนานกับ Deep Learning)*
 - **ขอบเขตเนื้อหา:**

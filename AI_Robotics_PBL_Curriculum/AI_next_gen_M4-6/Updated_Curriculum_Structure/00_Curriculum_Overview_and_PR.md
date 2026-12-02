@@ -73,13 +73,13 @@
 
 | ระดับ / รายวิชา | ซอฟต์แวร์ / แพลตฟอร์ม (Software & Tools) | ฮาร์ดแวร์ / อุปกรณ์ (Hardware) |
 |---|---|---|
-| **ม.4/1: Prompt Engineer** | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway (ผลิตสื่อ AI)** `[เสริม]`, Wokwi / Arduino IDE `[เสริม]` | คอมพิวเตอร์ / แท็บเล็ตเชื่อมต่ออินเทอร์เน็ต, **บอร์ด ESP32-S3 + สาย USB-C Data** `[เสริม]` |
+| **ม.4/1: Prompt Engineer** | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway (ผลิตสื่อ AI)** `[เสริม]`, Wokwi / Arduino IDE `[เสริม]` | คอมพิวเตอร์ / แท็บเล็ตเชื่อมต่ออินเทอร์เน็ต, **Waveshare ESP32-S3-Touch-LCD-1.28 + สาย USB-C Data** `[เสริม]` |
 | **ม.4/1: Python for AI** | Google Colab (Python 3), VS Code (ทางเลือก) | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **ม.4/1: วงจรไฟฟ้า** | Arduino IDE / Thonny IDE (MicroPython), Tinkercad Circuits `[เสริม]` | **Keyestudio KS5012 ESP32 Learning Kit Basic Edition** (ESP32, Breadboard 830, LED 5 สี+RGB, ตัวต้านทาน, ปุ่ม, Potentiometer, Buzzer, LDR, Thermistor, Flame Sensor, Tilt Switch) + มัลติมิเตอร์ (จัดหาเพิ่ม) |
 | **ม.4/2: Robotic Engineer** | Thonny IDE (MicroPython) / Arduino IDE, Git/GitHub เบื้องต้น `[เสริม]` | **NULLLAB Maker-ESP32-Pro** (มีไดรเวอร์มอเตอร์ SS6625E ในตัว) + **Red 2WD Aluminum Smart Robot Car Chassis Kit** + เซนเซอร์ (Ultrasonic HC-SR04, IR Line Tracking) + สาย PH2.0 / แบตเตอรี่ Li-ion 2S `[เสริม]` |
-| **ม.4/2: Machine Learning** | Google Teachable Machine, Google Colab (scikit-learn, pandas) | เว็บแคม / ไมโครโฟน (สำหรับเก็บข้อมูลใน Teachable Machine) |
+| **ม.4/2: Machine Learning** | Google Teachable Machine, Google Colab (scikit-learn, pandas), Arduino IDE `[เสริม]` | เว็บแคม / ไมโครโฟน + **Waveshare ESP32-S3-Touch-LCD-1.28** (QMI8658 IMU เก็บข้อมูลท่าทาง) `[เสริม]` |
 | **ม.4/2: Data Literacy** | Google Sheets / Microsoft Excel, Google Forms, Looker Studio `[เสริม]`, **Python (FastAPI, SQLite), Telegram/LINE/Discord Webhook** `[เสริม]` | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต |
-| **ม.5/1: Deep Learning** | Google Colab (เปิดใช้งาน GPU), TensorFlow / Keras, TensorFlow Playground | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต (บัญชี Google) |
+| **ม.5/1: Deep Learning** | Google Colab (เปิดใช้งาน GPU), TensorFlow / Keras, TFLite Micro, TensorFlow Playground | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต (บัญชี Google) + **Waveshare ESP32-S3-Touch-LCD-1.28** (MNIST จอสัมผัส / TinyML) `[เสริม]` |
 | **ม.5/1: Computer Vision** | Google Colab (GPU), OpenCV, Ultralytics YOLO, MobileNet, Streamlit / Gradio | เว็บแคม หรือกล้องสมาร์ตโฟนสำหรับเก็บชุดข้อมูลภาพ |
 | **ม.5/2: AIoT** | ESP-IDF / Arduino IDE, MQTT Broker (Mosquitto), Node-RED / Blynk / Grafana, Python (pandas, TFLite) | **Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5** (จอสัมผัส 3.5", Wi-Fi 6, ไมค์/ลำโพง) + กล้อง OV5647 (MIPI-CSI) + เซนเซอร์ 3.3V/I2C (SHT30/BME280, BH1750, SGP30, Capacitive Soil Moisture, PIR AM312) + รีเลย์ 3.3V / ปั๊มน้ำ / พัดลม |
 | **ม.5/2: AI for Business** | Google Workspace, Canva, Miro / FigJam (สำหรับ Canvas & Design Thinking) `[เสริม]` | คอมพิวเตอร์ / อุปกรณ์สำหรับสัมภาษณ์ผู้ใช้ |

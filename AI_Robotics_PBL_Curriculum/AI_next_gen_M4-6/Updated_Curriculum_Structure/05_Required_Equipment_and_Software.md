@@ -17,11 +17,11 @@
 
 | ภาคเรียน | รายวิชา (ผู้สอน) | โปรแกรม / แพลตฟอร์ม (Software) | ฮาร์ดแวร์ / อุปกรณ์ (Hardware) |
 |---|---|---|---|
-| **เทอม 1** | **Prompt Engineer** (ครู WSA - ว31285) | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway**, Wokwi / Arduino IDE `[เสริม]` | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต + **บอร์ด ESP32-S3 (มี USB-C & RGB LED) + สาย USB-C Data** `[เสริม]` |
+| **เทอม 1** | **Prompt Engineer** (ครู WSA - ว31285) | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway**, Wokwi / Arduino IDE `[เสริม]` | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต + **Waveshare ESP32-S3-Touch-LCD-1.28** (จอสัมผัสวงกลม 1.28", 6-axis IMU) + สาย USB-C Data `[เสริม]` |
 | **เทอม 1** | **Python for AI** (ครู WT - ครูอริสา) | Google Colab (Python 3), VS Code (ทางเลือก) | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **เทอม 1** | **วงจรไฟฟ้า** (ครู WT - การงาน) | Arduino IDE / Thonny IDE (MicroPython), Tinkercad Circuits `[เสริม]` | **Keyestudio KS5012 ESP32 Learning Kit Basic Edition** (ESP32, Breadboard 830, สายจัมเปอร์, LED 5 สี×10 + RGB, ตัวต้านทาน 220Ω/1KΩ/10KΩ, ปุ่มกด×4, Potentiometer 10KΩ, Active/Passive Buzzer, Tilt Switch, LDR×3, Flame Sensor, 10K Thermistor) + **มัลติมิเตอร์** (จัดหาเพิ่มนอกชุด) |
 | **เทอม 2** | **Robotic Engineer** (ครู WSA) | Thonny IDE (MicroPython) / Arduino IDE, Git/GitHub เบื้องต้น `[เสริม]` | **NULLLAB Maker-ESP32-Pro** (มีชิปขับมอเตอร์ SS6625E 4 ช่องในตัว, ช่อง PH2.0/GH1.25, ช่อง Servo 4 ช่อง, ไฟเลี้ยง 6–16V) + **Red 2WD Aluminum Smart Robot Car Chassis Kit** (โครงอะลูมิเนียม, มอเตอร์ DC 4.5–6V×2, ล้อ 60mm×2, ล้ออิสระ, รางถ่าน 4×AA) + เซนเซอร์เสริม (Ultrasonic HC-SR04, IR Line Tracking) + สาย PH2.0/แบต Li-ion 2S `[เสริม]` |
-| **เทอม 2** | **Machine Learning** (ครู WSA) | Google Teachable Machine, Google Colab (`scikit-learn`, `pandas`) | คอมพิวเตอร์, เว็บแคม / ไมโครโฟน (สำหรับเก็บข้อมูลภาพ/เสียง) |
+| **เทอม 2** | **Machine Learning** (ครู WSA) | Google Teachable Machine, Google Colab (`scikit-learn`, `pandas`), Arduino IDE / Thonny IDE `[เสริม]` | คอมพิวเตอร์, เว็บแคม / ไมโครโฟน + **Waveshare ESP32-S3-Touch-LCD-1.28** (ใช้ QMI8658 6-axis IMU เก็บข้อมูลท่าทาง) `[เสริม]` |
 | **เทอม 2** | **Data Literacy** (ครู WT - ครูเหมัน) | Google Sheets / Microsoft Excel, Google Forms, Looker Studio `[เสริม]`, **Python (`fastapi`, `uvicorn`, `sqlite3`), Telegram/LINE/Discord Webhook** `[เสริม]` | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต |
 
 ---
@@ -30,7 +30,7 @@
 
 | ภาคเรียน | รายวิชา (ผู้สอน) | โปรแกรม / แพลตฟอร์ม (Software) | ฮาร์ดแวร์ / อุปกรณ์ (Hardware) |
 |---|---|---|---|
-| **เทอม 1** | **Deep Learning** (ครู WSA) | Google Colab (เปิดใช้งาน GPU), TensorFlow / Keras, TensorFlow Playground | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต (บัญชี Google) |
+| **เทอม 1** | **Deep Learning** (ครู WSA) | Google Colab (เปิดใช้งาน GPU), TensorFlow / Keras, TFLite Micro, TensorFlow Playground | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต (บัญชี Google) + **Waveshare ESP32-S3-Touch-LCD-1.28** (รัน MNIST บนจอสัมผัส & TinyML 1D CNN) `[เสริม]` |
 | **เทอม 1** | **Computer Vision** (ครู WSA) | Google Colab (GPU), OpenCV, Ultralytics YOLO, MobileNet, Streamlit / Gradio | คอมพิวเตอร์, เว็บแคม หรือกล้องสมาร์ตโฟนสำหรับถ่ายเก็บ Dataset ภาพ |
 | **เทอม 2** | **AIoT** (ครู WT - ครูสิทธิชัย) | ESP-IDF / Arduino IDE, MQTT Broker (Mosquitto), Node-RED / Blynk / Grafana, Python (`pandas`, TFLite / ESP-DL) | **Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5** (จอสัมผัส 3.5", Wi-Fi 6 + BLE 5 ผ่าน ESP32-C6, ไมค์/ลำโพง, ช่องกล้อง MIPI-CSI, MicroSD, ช่องแบต MX1.25) + กล้อง **OV5647 (MIPI-CSI)** + เซนเซอร์ 3.3V/I2C ที่แนะนำด้านล่าง + รีเลย์ 3.3V / ปั๊มน้ำ / พัดลม |
 | **เทอม 2** | **AI for Business** (ครู WSA) | Google Workspace, Canva, Miro / FigJam `[เสริม]` | คอมพิวเตอร์, อุปกรณ์บันทึกเสียง/จดบันทึกสำหรับสัมภาษณ์ผู้ใช้ |

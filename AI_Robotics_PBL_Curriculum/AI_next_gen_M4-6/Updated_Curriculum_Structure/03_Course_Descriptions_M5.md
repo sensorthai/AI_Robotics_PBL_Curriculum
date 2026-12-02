@@ -15,7 +15,7 @@
 #### คำอธิบายรายวิชา
 ทบทวนกระบวนการเรียนรู้ของเครื่อง (Machine Learning Workflow) การจำแนกและการทำนายค่าถดถอย (Regression / MAE) การแบ่งชุดข้อมูลฝึก-ตรวจสอบ-ทดสอบ และ Cross-validation ศึกษาแนวคิดการเรียนรู้เชิงลึก (Deep Learning) เซลล์ประสาทเทียม โครงข่ายประสาทหลายชั้น ฟังก์ชันกระตุ้น (Activation) ฟังก์ชันสูญเสีย (Loss) และตัวปรับแต่ง (Optimizer) ในเชิงแนวคิดโดยไม่เน้นคณิตศาสตร์อนุพันธ์เชิงลึก
 
-ปฏิบัติการตั้งค่าสภาพแวดล้อม Google Colab แบบใช้ GPU สร้างและฝึกโมเดลด้วย TensorFlow/Keras (เช่น ชุดข้อมูล MNIST) อ่านและวิเคราะห์กราฟ Loss/Accuracy แก้ปัญหา Overfitting ด้วย Validation, Dropout, Early Stopping และ Data Augmentation รวมถึงสร้างโครงข่ายประสาทเทียมแบบคอนโวลูชัน (CNN: Convolution, Pooling) และการถ่ายโอนการเรียนรู้ (Transfer Learning) ด้วยโมเดลสำเร็จรูป (MobileNet) กับชุดข้อมูลภาพของตนเอง
+ปฏิบัติการตั้งค่าสภาพแวดล้อม Google Colab แบบใช้ GPU สร้างและฝึกโมเดลด้วย TensorFlow/Keras (เช่น ชุดข้อมูล MNIST พร้อมต่อยอดให้ **วาดตัวเลขทำนายบนจอสัมผัสวงกลม Waveshare ESP32-S3-Touch-LCD-1.28** `[เสริม]`) อ่านและวิเคราะห์กราฟ Loss/Accuracy แก้ปัญหา Overfitting ด้วย Validation, Dropout, Early Stopping และ Data Augmentation รวมถึงสร้างโครงข่ายประสาทเทียมแบบคอนโวลูชัน (CNN: Convolution, Pooling) การแปลงโมเดลขนาดเล็กเป็น **TFLite Micro (TinyML)** รันบนบอร์ด ESP32-S3 `[เสริม]` และการถ่ายโอนการเรียนรู้ (Transfer Learning) ด้วยโมเดลสำเร็จรูป (MobileNet) กับชุดข้อมูลภาพของตนเอง
 
 #### ผลการเรียนรู้
 1. ทบทวน ML Workflow, การวัดผล Regression (MAE) และตั้งค่าสภาพแวดล้อม Google Colab GPU ได้
