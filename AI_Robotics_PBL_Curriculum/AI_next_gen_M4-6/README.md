@@ -38,13 +38,11 @@
 - [02_Python_for_AI_40h.md](M4_Term1_AI_Foundation/02_Python_for_AI_40h.md) — `ว` Python for AI (ครูอริสา · คาบที่ 1–40)
 - [03_Electrical_Circuits_40h.md](M4_Term1_AI_Foundation/03_Electrical_Circuits_40h.md) — `ง` วงจรไฟฟ้า (ครูการงาน · คาบที่ 1–40)
 
-#### ม.4 ภาคเรียนที่ 2: AI & Robotics
-- [00_Term_Overview.md](M4_Term2_AI_and_Robotics/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
-- [01_Fundamentals_of_AI.md](M4_Term2_AI_and_Robotics/01_Fundamentals_of_AI.md) — คาบที่ 1–5
-- [02_Electronic_Circuits_and_Sensors.md](M4_Term2_AI_and_Robotics/02_Electronic_Circuits_and_Sensors.md) — คาบที่ 6–17
-- [03_Robotics_Engineering.md](M4_Term2_AI_and_Robotics/03_Robotics_Engineering.md) — คาบที่ 18–29
-- [04_Intro_to_Machine_Learning.md](M4_Term2_AI_and_Robotics/04_Intro_to_Machine_Learning.md) — คาบที่ 30–36
-- [05_Mini_Project.md](M4_Term2_AI_and_Robotics/05_Mini_Project.md) — คาบที่ 37–40
+#### ม.4 ภาคเรียนที่ 2: AI & Robotics (3 รายวิชา · 120 คาบ)
+- [00_Term_Overview.md](M4_Term2_AI_and_Robotics/00_Term_Overview.md) — ภาพรวม 3 รายวิชา (120 คาบ) และแผนสอนคู่ขนาน ML ↔ Data Literacy
+- [01_Robotic_Engineer_40h.md](M4_Term2_AI_and_Robotics/01_Robotic_Engineer_40h.md) — Robotic Engineer (ครู WSA · คาบที่ 1–40)
+- [02_Machine_Learning_40h.md](M4_Term2_AI_and_Robotics/02_Machine_Learning_40h.md) — Machine Learning (ครู WSA · คาบที่ 1–40)
+- [03_Data_Literacy_40h.md](M4_Term2_AI_and_Robotics/03_Data_Literacy_40h.md) — Data Literacy (ครูเหมัน · คาบที่ 1–40)
 
 #### ม.5 ภาคเรียนที่ 1: AI Vision
 - [00_Term_Overview.md](M5_Term1_AI_Vision/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
