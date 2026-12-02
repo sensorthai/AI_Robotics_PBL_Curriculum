@@ -59,13 +59,9 @@
 - [01_IS1_AI_Next_Gen_and_Prof_Skills_40h.md](M6_Term1_AI_Innovation/01_IS1_AI_Next_Gen_and_Prof_Skills_40h.md) — `I30201` IS 1: AI Next Gen & Professional Skills (ครูสิทธิชัย · คาบที่ 1–40)
 - [02_Capstone_Project_40h.md](M6_Term1_AI_Innovation/02_Capstone_Project_40h.md) — Capstone Project (ครู WSA · คาบที่ 1–40)
 
-#### ม.6 ภาคเรียนที่ 2: Future AI Entrepreneur
-- [00_Term_Overview.md](M6_Term2_Future_AI_Entrepreneur/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
-- [01_Entrepreneurship.md](M6_Term2_Future_AI_Entrepreneur/01_Entrepreneurship.md) — คาบที่ 1–8
-- [02_Professional_Skills.md](M6_Term2_Future_AI_Entrepreneur/02_Professional_Skills.md) — คาบที่ 9–13
-- [03_AI_Product_and_Pitching.md](M6_Term2_Future_AI_Entrepreneur/03_AI_Product_and_Pitching.md) — คาบที่ 14–19
-- [04_Capstone_Project_Finalization.md](M6_Term2_Future_AI_Entrepreneur/04_Capstone_Project_Finalization.md) — คาบที่ 20–33
-- [05_Portfolio_and_Presentation.md](M6_Term2_Future_AI_Entrepreneur/05_Portfolio_and_Presentation.md) — คาบที่ 34–40
+#### ม.6 ภาคเรียนที่ 2: Future AI Entrepreneur (1 รายวิชา · 40 คาบ)
+- [00_Term_Overview.md](M6_Term2_Future_AI_Entrepreneur/00_Term_Overview.md) — ภาพรวมรายวิชา (40 คาบ) และผลลัพธ์รวบยอด
+- [01_IS2_Entrepreneur_40h.md](M6_Term2_Future_AI_Entrepreneur/01_IS2_Entrepreneur_40h.md) — `I30202` IS 2: Entrepreneur (ครู WSA · คาบที่ 1–40)
 
 ---
 
