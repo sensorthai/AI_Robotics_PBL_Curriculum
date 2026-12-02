@@ -132,12 +132,12 @@
       align-items: center;
       justify-content: center;
     }
-    .n1 { left: 26px;   top: 145px; }
-    .n2 { left: 332px;  top: 95px; }
-    .n3 { left: 638px;  top: 105px; }
-    .n4 { left: 944px;  top: 48px; }
-    .n5 { left: 1250px; top: 18px; }
-    .n6 { left: 1556px; top: 8px; }
+    .n1 { left: 26px;   top: 120px; }
+    .n2 { left: 332px;  top: 70px; }
+    .n3 { left: 638px;  top: 80px; }
+    .n4 { left: 944px;  top: 18px; }
+    .n5 { left: 1250px; top: -14px; }
+    .n6 { left: 1556px; top: -30px; }
 
     .captions-grid {
       display: grid;
@@ -178,8 +178,14 @@
       line-height: 1.3;
       margin-bottom: 6px;
     }
-    .cap-desc {
-      font-size: 14.5px;
+    .subj-list { list-style: none; margin: 4px 0 8px 0; display: flex; flex-direction: column; gap: 5px; }
+    .subj-list li {
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+      font-size: 14.5px; font-weight: 700; color: #0F172A; line-height: 1.3;
+      background: #F8FAFC; border: 1.5px solid #E2E8F0; border-radius: 10px; padding: 4px 9px;
+    }
+    .subj-list li span.h { font-size: 12.5px; font-weight: 800; color: #64748B; white-space: nowrap; }
+    .cap-desc {      font-size: 14.5px;
       font-weight: 500;
       color: #475569;
       line-height: 1.45;
@@ -377,32 +383,32 @@
     <div class="captions-grid">
       <div class="caption-card c-m4">
         <span class="cap-term">ม.4 เทอม 1 (80 ชม.)</span>
-        <div class="cap-title">การเขียนโปรแกรม · กราฟิกและ UI/UX</div>
+        <ul class="subj-list"><li>1. การเขียนโปรแกรมคอมพิวเตอร์<span class="h">40 ชม.</span></li><li>2. กราฟิกและการออกแบบเพื่อพัฒนาซอฟต์แวร์<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">เริ่มต้นจากศูนย์ ฝึกตรรกะการเขียนโค้ด Python และออกแบบ UI/UX Wireframe ด้วย Figma</div>
       </div>
       <div class="caption-card c-m4">
         <span class="cap-term">ม.4 เทอม 2 (80 ชม.)</span>
-        <div class="cap-title">Mobile App · อุปกรณ์อัจฉริยะ</div>
+        <ul class="subj-list"><li>3. การพัฒนาแอพพลิเคชันบนอุปกรณ์พกพา<span class="h">40 ชม.</span></li><li>4. การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">สร้างแอปพลิเคชันบนสมาร์ตโฟน และเขียนโค้ด MicroPython ควบคุมบอร์ด ESP32 KS5020</div>
       </div>
       <div class="caption-card c-m5">
         <span class="cap-term">ม.5 เทอม 1 (80 ชม.)</span>
-        <div class="cap-title">ระบบฐานข้อมูล · เครือข่ายและความปลอดภัย</div>
+        <ul class="subj-list"><li>5. การจัดการระบบฐานข้อมูล<span class="h">40 ชม.</span></li><li>6. ระบบเครือข่ายและความปลอดภัยทางเทคโนโลยี<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">ออกแบบ ER-Diagram เขียนคำสั่ง SQL และวางระบบ Network พร้อมป้องกันภัยไซเบอร์เบื้องต้น</div>
       </div>
       <div class="caption-card c-m5">
         <span class="cap-term">ม.5 เทอม 2 (80 ชม.)</span>
-        <div class="cap-title">Web Application · IS 1 นวัตกรรมซอฟต์แวร์</div>
+        <ul class="subj-list"><li>7. IS 1 การพัฒนานวัตกรรมซอฟต์แวร์<span class="h">40 ชม.</span></li><li>8. การพัฒนาเว็บแอปพลิเคชัน<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">พัฒนา Full-Stack Web App เชื่อมฐานข้อมูลจริง และสร้างต้นแบบนวัตกรรมซอฟต์แวร์</div>
       </div>
       <div class="caption-card c-m6">
         <span class="cap-term">ม.6 เทอม 1 (80 ชม.)</span>
-        <div class="cap-title">IS 2 นำเสนอ · นวัตกรรมยุคดิจิทัล</div>
+        <ul class="subj-list"><li>9. IS 2 การสื่อสารและนำเสนอ<span class="h">40 ชม.</span></li><li>10. นวัตกรรมและเทคโนโลยีในยุคดิจิทัล<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">ปิดโครงงานซอฟต์แวร์ ทดสอบผู้ใช้จริง และต่อยอดระบบด้วย Cloud, Docker และ AI API</div>
       </div>
       <div class="caption-card c-m6">
         <span class="cap-term">ม.6 เทอม 2 (40 ชม.)</span>
-        <div class="cap-title">โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก</div>
+        <ul class="subj-list"><li>11. โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">ผลิตสื่อกราฟิก Product Branding, Startup Pitch Deck และ Web Portfolio พร้อมยื่น TCAS</div>
       </div>
     </div>
