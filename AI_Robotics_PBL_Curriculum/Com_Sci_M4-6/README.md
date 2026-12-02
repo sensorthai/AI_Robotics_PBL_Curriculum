@@ -23,3 +23,8 @@
 - [00_Term_Overview.md](M4_Term1_Programming_and_UIUX/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
 - [01_Computer_Programming_40h.md](M4_Term1_Programming_and_UIUX/01_Computer_Programming_40h.md) — การเขียนโปรแกรมคอมพิวเตอร์ (ครู WSA · คาบที่ 1–40)
 - [02_Graphics_and_Software_Design_40h.md](M4_Term1_Programming_and_UIUX/02_Graphics_and_Software_Design_40h.md) — กราฟิกและการออกแบบเพื่อพัฒนาซอฟต์แวร์ (ครู WSA · คาบที่ 1–40)
+
+#### ม.4 ภาคเรียนที่ 2: Mobile App & Smart Devices (2 รายวิชา · 80 คาบ)
+- [00_Term_Overview.md](M4_Term2_Mobile_and_Smart_Devices/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
+- [01_Mobile_App_Development_40h.md](M4_Term2_Mobile_and_Smart_Devices/01_Mobile_App_Development_40h.md) — การพัฒนาแอพพลิเคชันบนอุปกรณ์พกพา (ครู WSA · คาบที่ 1–40)
+- [02_Smart_Device_Programming_40h.md](M4_Term2_Mobile_and_Smart_Devices/02_Smart_Device_Programming_40h.md) — การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ (ครู WSA · คาบที่ 1–40)
