@@ -49,13 +49,10 @@
 - [01_Deep_Learning_40h.md](M5_Term1_AI_Vision/01_Deep_Learning_40h.md) — Deep Learning (ครู WSA · คาบที่ 1–40)
 - [02_Computer_Vision_40h.md](M5_Term1_AI_Vision/02_Computer_Vision_40h.md) — Computer Vision & Image Processing (ครู WSA · คาบที่ 1–40)
 
-#### ม.5 ภาคเรียนที่ 2: AIoT & Smart Systems
-- [00_Term_Overview.md](M5_Term2_AIoT_Smart_Systems/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
-- [01_IoT_Fundamentals.md](M5_Term2_AIoT_Smart_Systems/01_IoT_Fundamentals.md) — คาบที่ 1–6
-- [02_AIoT_Systems.md](M5_Term2_AIoT_Smart_Systems/02_AIoT_Systems.md) — คาบที่ 7–18
-- [03_Applied_Machine_Learning.md](M5_Term2_AIoT_Smart_Systems/03_Applied_Machine_Learning.md) — คาบที่ 19–26
-- [04_Smart_System_Integration.md](M5_Term2_AIoT_Smart_Systems/04_Smart_System_Integration.md) — คาบที่ 27–34
-- [05_Mini_Project.md](M5_Term2_AIoT_Smart_Systems/05_Mini_Project.md) — คาบที่ 35–40
+#### ม.5 ภาคเรียนที่ 2: AIoT & Smart Systems (2 รายวิชา · 80 คาบ)
+- [00_Term_Overview.md](M5_Term2_AIoT_Smart_Systems/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
+- [01_AIoT_40h.md](M5_Term2_AIoT_Smart_Systems/01_AIoT_40h.md) — `ว32286` AIoT (ครูสิทธิชัย · คาบที่ 1–40)
+- [02_AI_for_Business_40h.md](M5_Term2_AIoT_Smart_Systems/02_AI_for_Business_40h.md) — `ว30286` AI for Business (ครู WSA · คาบที่ 1–40)
 
 #### ม.6 ภาคเรียนที่ 1: AI Innovation
 - [00_Term_Overview.md](M6_Term1_AI_Innovation/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
