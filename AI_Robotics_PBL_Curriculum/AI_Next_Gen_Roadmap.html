@@ -139,12 +139,12 @@
       align-items: center;
       justify-content: center;
     }
-    .n1 { left: 26px;   top: 145px; }
-    .n2 { left: 332px;  top: 95px; }
-    .n3 { left: 638px;  top: 105px; }
-    .n4 { left: 944px;  top: 48px; }
-    .n5 { left: 1250px; top: 18px; }
-    .n6 { left: 1556px; top: 8px; }
+    .n1 { left: 26px;   top: 120px; }
+    .n2 { left: 332px;  top: 70px; }
+    .n3 { left: 638px;  top: 80px; }
+    .n4 { left: 944px;  top: 18px; }
+    .n5 { left: 1250px; top: -14px; }
+    .n6 { left: 1556px; top: -30px; }
 
     /* 6 Bottom Caption Cards */
     .captions-grid {
@@ -186,6 +186,13 @@
       line-height: 1.3;
       margin-bottom: 6px;
     }
+    .subj-list { list-style: none; margin: 4px 0 8px 0; display: flex; flex-direction: column; gap: 5px; }
+    .subj-list li {
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+      font-size: 15.5px; font-weight: 700; color: #0F172A;
+      background: #F8FAFC; border: 1.5px solid #E2E8F0; border-radius: 10px; padding: 4px 9px;
+    }
+    .subj-list li span.h { font-size: 12.5px; font-weight: 800; color: #64748B; white-space: nowrap; }
     .cap-desc {
       font-size: 14.5px;
       font-weight: 500;
@@ -432,32 +439,32 @@
     <div class="captions-grid">
       <div class="caption-card c-m4">
         <span class="cap-term">ม.4 เทอม 1 (120 ชม.)</span>
-        <div class="cap-title">Prompt Engineer · Python for AI · วงจรไฟฟ้า</div>
+        <ul class="subj-list"><li>1. Prompt Engineer<span class="h">40 ชม.</span></li><li>2. Python for AI<span class="h">40 ชม.</span></li><li>3. วงจรไฟฟ้า<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">เริ่มต้นจากศูนย์ ฝึกสั่งงาน Generative AI เขียนโค้ด Python และต่อวงจรไฟฟ้า-เซนเซอร์บน Breadboard</div>
       </div>
       <div class="caption-card c-m4">
         <span class="cap-term">ม.4 เทอม 2 (120 ชม.)</span>
-        <div class="cap-title">Robotic Engineer · Machine Learning · Data Literacy</div>
+        <ul class="subj-list"><li>4. Robotic Engineer<span class="h">40 ชม.</span></li><li>5. Machine Learning<span class="h">40 ชม.</span></li><li>6. Data Literacy<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">ผสาน MicroPython สร้างหุ่นยนต์ ESP32 วิเคราะห์ข้อมูลจริง และฝึกสร้างโมเดล Machine Learning</div>
       </div>
       <div class="caption-card c-m5">
         <span class="cap-term">ม.5 เทอม 1 (80 ชม.)</span>
-        <div class="cap-title">Deep Learning · Computer Vision</div>
+        <ul class="subj-list"><li>7. Deep Learning<span class="h">40 ชม.</span></li><li>8. Computer Vision<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">พัฒนาโครงข่ายประสาทเทียม (CNN) ควบคู่ระบบตรวจจับภาพและวัตถุด้วย OpenCV และ YOLO</div>
       </div>
       <div class="caption-card c-m5">
         <span class="cap-term">ม.5 เทอม 2 (80 ชม.)</span>
-        <div class="cap-title">AIoT · AI for Business</div>
+        <ul class="subj-list"><li>9. AIoT<span class="h">40 ชม.</span></li><li>10. AI for Business<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">เชื่อมต่อบอร์ด ESP32-P4 + Cloud + AI ควบคุมระบบอัจฉริยะ และวิเคราะห์โจทย์ธุรกิจด้วย AI</div>
       </div>
       <div class="caption-card c-m6">
         <span class="cap-term">ม.6 เทอม 1 (80 ชม.)</span>
-        <div class="cap-title">IS 1 (AI Next Gen) · Capstone Project</div>
+        <ul class="subj-list"><li>11. IS 1 (AI Next Gen)<span class="h">40 ชม.</span></li><li>12. Capstone Project<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">ออกแบบและพัฒนาโครงงานนวัตกรรม AI/Robotics เชิงลึก พร้อมทักษะทีมและการเตรียมศึกษาต่อ</div>
       </div>
       <div class="caption-card c-m6">
         <span class="cap-term">ม.6 เทอม 2 (40 ชม.)</span>
-        <div class="cap-title">IS 2 (Entrepreneur)</div>
+        <ul class="subj-list"><li>13. IS 2 (Entrepreneur)<span class="h">40 ชม.</span></li></ul>
         <div class="cap-desc">สร้างโมเดลธุรกิจ Pitching ปิดโครงงานนวัตกรรมฉบับสมบูรณ์ และจัดทำ Portfolio ยื่นมหาวิทยาลัย</div>
       </div>
     </div>
