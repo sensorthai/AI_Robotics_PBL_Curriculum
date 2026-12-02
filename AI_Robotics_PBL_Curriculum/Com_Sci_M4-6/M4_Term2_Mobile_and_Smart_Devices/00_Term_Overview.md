@@ -1,6 +1,6 @@
 # ภาพรวมหลักสูตร Com_Sci ม.4 ภาคเรียนที่ 2 — 2 รายวิชา · 80 ชั่วโมง
 
-> **โครงสร้างหลักสูตร Com_Sci ม.4 ภาคเรียนที่ 2:** แบ่งออกเป็น **2 รายวิชาหลัก** รายวิชาละ **40 ชั่วโมง (40 คาบ · 2 คาบ/สัปดาห์ · 1.0 หน่วยกิต)** รวมทั้งหมด **80 คาบ (2.0 หน่วยกิต)** สอนโดย **ครู WSA** เน้นแพลตฟอร์ม **Web-Based** และจัดการเรียนรู้แบบ Project-Based Learning (PBL) ที่มีเวลาทำโครงงานปลายคาบ ≥ 40% ของเวลาเรียน (≥ 20 นาที/คาบ)
+> **โครงสร้างหลักสูตร Com_Sci ม.4 ภาคเรียนที่ 2:** แบ่งออกเป็น **2 รายวิชาหลัก** รายวิชาละ **40 ชั่วโมง (40 คาบ · 2 คาบ/สัปดาห์ · 1.0 หน่วยกิต)** รวมทั้งหมด **80 คาบ (2.0 หน่วยกิต)** สอนโดย **ครูประจำ** เน้นแพลตฟอร์ม **Web-Based** และจัดการเรียนรู้แบบ Project-Based Learning (PBL) ที่มีเวลาทำโครงงานปลายคาบ ≥ 40% ของเวลาเรียน (≥ 20 นาที/คาบ)
 
 ---
 
@@ -8,8 +8,8 @@
 
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | แพลตฟอร์มเว็บเบสและอุปกรณ์หลัก | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
-| 1 | `[รอฝ่ายวิชาการ]` | **การพัฒนาแอพพลิเคชันบนอุปกรณ์พกพา** | ครู WSA | 40 ชม. / 1.0 นก. | **Google Stitch (`stitch.withgoogle.com`)**, **MIT App Inventor / FlutterFlow / Expo Snack (Web)**, สมาร์ตโฟนทดสอบแอป | [01_Mobile_App_Development_40h.md](01_Mobile_App_Development_40h.md) |
-| 2 | `[รอฝ่ายวิชาการ]` | **การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ** | ครู WSA | 40 ชม. / 1.0 นก. | **Wokwi (Web Simulator), ViperIDE (WebSerial MicroPython)**, Thonny IDE, **Keyestudio KS5020 IoT Learning Kit for ESP32 (MicroPython)** | [02_Smart_Device_Programming_40h.md](02_Smart_Device_Programming_40h.md) |
+| 1 | `[รอฝ่ายวิชาการ]` | **การพัฒนาแอพพลิเคชันบนอุปกรณ์พกพา** | ครูประจำ | 40 ชม. / 1.0 นก. | **Google Stitch (`stitch.withgoogle.com`)**, **MIT App Inventor / FlutterFlow / Expo Snack (Web)**, สมาร์ตโฟนทดสอบแอป | [01_Mobile_App_Development_40h.md](01_Mobile_App_Development_40h.md) |
+| 2 | `[รอฝ่ายวิชาการ]` | **การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ** | ครูประจำ | 40 ชม. / 1.0 นก. | **Wokwi (Web Simulator), ViperIDE (WebSerial MicroPython)**, Thonny IDE, **Keyestudio KS5020 IoT Learning Kit for ESP32 (MicroPython)** | [02_Smart_Device_Programming_40h.md](02_Smart_Device_Programming_40h.md) |
 
 ---
 

@@ -8,7 +8,7 @@
 
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | แพลตฟอร์มเว็บเบสหลัก (Web-Based) | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
-| 1 | **ว33290** | **โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก** | ครู WSA | 40 ชม. / 1.0 นก. | **Photopea (Web)**, **Canva (Web)**, **Figma (Web)**, **Framer / Notion / Google Sites (Web Portfolio)** | [01_Computer_Graphics_40h.md](01_Computer_Graphics_40h.md) |
+| 1 | **ว33290** | **โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก** | ครูประจำ | 40 ชม. / 1.0 นก. | **Photopea (Web)**, **Canva (Web)**, **Figma (Web)**, **Framer / Notion / Google Sites (Web Portfolio)** | [01_Computer_Graphics_40h.md](01_Computer_Graphics_40h.md) |
 
 ---
 

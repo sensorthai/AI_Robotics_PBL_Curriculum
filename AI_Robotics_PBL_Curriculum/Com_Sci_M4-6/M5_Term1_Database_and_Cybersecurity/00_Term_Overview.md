@@ -1,6 +1,6 @@
 # ภาพรวมหลักสูตร Com_Sci ม.5 ภาคเรียนที่ 1 — 2 รายวิชา · 80 ชั่วโมง
 
-> **โครงสร้างหลักสูตร Com_Sci ม.5 ภาคเรียนที่ 1:** แบ่งออกเป็น **2 รายวิชาหลัก** รายวิชาละ **40 ชั่วโมง (40 คาบ · 2 คาบ/สัปดาห์ · 1.0 หน่วยกิต)** รวมทั้งหมด **80 คาบ (2.0 หน่วยกิต)** สอนโดย **ครู WSA** เน้นแพลตฟอร์ม **Web-Based** และจัดการเรียนรู้แบบ Project-Based Learning (PBL) ที่มีเวลาทำโครงงานปลายคาบ ≥ 40% ของเวลาเรียน (≥ 20 นาที/คาบ)
+> **โครงสร้างหลักสูตร Com_Sci ม.5 ภาคเรียนที่ 1:** แบ่งออกเป็น **2 รายวิชาหลัก** รายวิชาละ **40 ชั่วโมง (40 คาบ · 2 คาบ/สัปดาห์ · 1.0 หน่วยกิต)** รวมทั้งหมด **80 คาบ (2.0 หน่วยกิต)** สอนโดย **ครูประจำ** เน้นแพลตฟอร์ม **Web-Based** และจัดการเรียนรู้แบบ Project-Based Learning (PBL) ที่มีเวลาทำโครงงานปลายคาบ ≥ 40% ของเวลาเรียน (≥ 20 นาที/คาบ)
 
 ---
 
@@ -8,8 +8,8 @@
 
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | แพลตฟอร์มเว็บเบสหลัก (Web-Based) | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
-| 1 | **ว32293** | **การจัดการระบบฐานข้อมูล** | ครู WSA | 40 ชม. / 1.0 นก. | **SQLite Online**, **Supabase (Web SQL Editor)**, **dbdiagram.io / draw.io (Web)**, Google Colab/Replit (Python) | [01_Database_Management_40h.md](01_Database_Management_40h.md) |
-| 2 | `[รอฝ่ายวิชาการ]` | **ระบบเครือข่ายและความปลอดภัยทางเทคโนโลยี** | ครู WSA | 40 ชม. / 1.0 นก. | **TryHackMe / PortSwigger Web Academy (Web Labs)**, **Web Network Simulators**, **Browser DevTools** | [02_Network_and_Cybersecurity_40h.md](02_Network_and_Cybersecurity_40h.md) |
+| 1 | **ว32293** | **การจัดการระบบฐานข้อมูล** | ครูประจำ | 40 ชม. / 1.0 นก. | **SQLite Online**, **Supabase (Web SQL Editor)**, **dbdiagram.io / draw.io (Web)**, Google Colab/Replit (Python) | [01_Database_Management_40h.md](01_Database_Management_40h.md) |
+| 2 | `[รอฝ่ายวิชาการ]` | **ระบบเครือข่ายและความปลอดภัยทางเทคโนโลยี** | ครูประจำ | 40 ชม. / 1.0 นก. | **TryHackMe / PortSwigger Web Academy (Web Labs)**, **Web Network Simulators**, **Browser DevTools** | [02_Network_and_Cybersecurity_40h.md](02_Network_and_Cybersecurity_40h.md) |
 
 ---
 

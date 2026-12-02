@@ -1,6 +1,6 @@
 # ภาพรวมหลักสูตร Com_Sci ม.6 ภาคเรียนที่ 1 — 2 รายวิชา · 80 ชั่วโมง
 
-> **โครงสร้างหลักสูตร Com_Sci ม.6 ภาคเรียนที่ 1:** แบ่งออกเป็น **2 รายวิชาหลัก** รายวิชาละ **40 ชั่วโมง (40 คาบ · 2 คาบ/สัปดาห์ · 1.0 หน่วยกิต)** รวมทั้งหมด **80 คาบ (2.0 หน่วยกิต)** สอนโดย **ครู WSA** เน้นแพลตฟอร์ม **Web-Based** และจัดการเรียนรู้แบบ Project-Based Learning (PBL) ที่มีเวลาทำโครงงานปลายคาบ ≥ 40% ของเวลาเรียน (≥ 20 นาที/คาบ)
+> **โครงสร้างหลักสูตร Com_Sci ม.6 ภาคเรียนที่ 1:** แบ่งออกเป็น **2 รายวิชาหลัก** รายวิชาละ **40 ชั่วโมง (40 คาบ · 2 คาบ/สัปดาห์ · 1.0 หน่วยกิต)** รวมทั้งหมด **80 คาบ (2.0 หน่วยกิต)** สอนโดย **ครูประจำ** เน้นแพลตฟอร์ม **Web-Based** และจัดการเรียนรู้แบบ Project-Based Learning (PBL) ที่มีเวลาทำโครงงานปลายคาบ ≥ 40% ของเวลาเรียน (≥ 20 นาที/คาบ)
 
 ---
 
@@ -8,8 +8,8 @@
 
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | แพลตฟอร์มเว็บเบสหลัก (Web-Based) | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
-| 1 | **I30202** | **การสื่อสารและนำเสนอ (การพัฒนานวัตกรรมซอฟต์แวร์)** | ครู WSA | 40 ชม. / 1.0 นก. | **GitHub (Web)**, **Google Workspace (Web)**, **Canva / Gamma (Web Startup Pitch Deck)** | [01_IS2_Software_Presentation_40h.md](01_IS2_Software_Presentation_40h.md) |
-| 2 | **ว33289** | **นวัตกรรมและเทคโนโลยีในยุคดิจิทัล** | ครู WSA | 40 ชม. / 1.0 นก. | **Google AI Studio (Gemini API)**, **GitHub Actions (CI/CD)**, **Play with Docker / Cloud Run**, **n8n Cloud / Make**, Firebase / Supabase | [02_Digital_Innovation_and_Tech_40h.md](02_Digital_Innovation_and_Tech_40h.md) |
+| 1 | **I30202** | **การสื่อสารและนำเสนอ (การพัฒนานวัตกรรมซอฟต์แวร์)** | ครูประจำ | 40 ชม. / 1.0 นก. | **GitHub (Web)**, **Google Workspace (Web)**, **Canva / Gamma (Web Startup Pitch Deck)** | [01_IS2_Software_Presentation_40h.md](01_IS2_Software_Presentation_40h.md) |
+| 2 | **ว33289** | **นวัตกรรมและเทคโนโลยีในยุคดิจิทัล** | ครูประจำ | 40 ชม. / 1.0 นก. | **Google AI Studio (Gemini API)**, **GitHub Actions (CI/CD)**, **Play with Docker / Cloud Run**, **n8n Cloud / Make**, Firebase / Supabase | [02_Digital_Innovation_and_Tech_40h.md](02_Digital_Innovation_and_Tech_40h.md) |
 
 ---
 
