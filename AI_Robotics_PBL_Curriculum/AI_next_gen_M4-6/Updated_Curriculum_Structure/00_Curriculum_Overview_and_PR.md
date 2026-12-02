@@ -71,7 +71,7 @@
 
 | ระดับ / รายวิชา | ซอฟต์แวร์ / แพลตฟอร์ม (Software & Tools) | ฮาร์ดแวร์ / อุปกรณ์ (Hardware) |
 |---|---|---|
-| **ม.4/1: Prompt Engineer** | ChatGPT / Gemini / Claude, Google Docs / Slides | คอมพิวเตอร์ / แท็บเล็ตเชื่อมต่ออินเทอร์เน็ต |
+| **ม.4/1: Prompt Engineer** | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway (ผลิตสื่อ AI)** `[เสริม]` | คอมพิวเตอร์ / แท็บเล็ตเชื่อมต่ออินเทอร์เน็ต |
 | **ม.4/1: Python for AI** | Google Colab (Python 3), VS Code (ทางเลือก) | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **ม.4/1: วงจรไฟฟ้า** | Arduino IDE / Thonny IDE (MicroPython), Tinkercad Circuits `[เสริม]` | **Keyestudio KS5012 ESP32 Learning Kit Basic Edition** (ESP32, Breadboard 830, LED 5 สี+RGB, ตัวต้านทาน, ปุ่ม, Potentiometer, Buzzer, LDR, Thermistor, Flame Sensor, Tilt Switch) + มัลติมิเตอร์ (จัดหาเพิ่ม) |
 | **ม.4/2: Robotic Engineer** | Thonny IDE (MicroPython) / Arduino IDE, Git/GitHub เบื้องต้น `[เสริม]` | **NULLLAB Maker-ESP32-Pro** (มีไดรเวอร์มอเตอร์ SS6625E ในตัว) + **Red 2WD Aluminum Smart Robot Car Chassis Kit** + เซนเซอร์ (Ultrasonic HC-SR04, IR Line Tracking) + สาย PH2.0 / แบตเตอรี่ Li-ion 2S `[เสริม]` |
