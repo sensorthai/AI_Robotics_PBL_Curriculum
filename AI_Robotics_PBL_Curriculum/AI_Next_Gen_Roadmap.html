@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>แนวทางการจัดการเรียนรู้ AI Next Gen (ม.4–ม.6) | UpSkill Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans Thai', sans-serif;
+      background: #e2e8f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .canvas {
+      width: 1920px;
+      height: 1080px;
+      background: #FAF9F6;
+      position: relative;
+      overflow: hidden;
+      padding: 36px 52px 32px 52px;
+      display: flex;
+      flex-direction: column;
+    }
+    /* Subtle background grid */
+    .canvas::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 32px 32px;
+      opacity: 0.25;
+      pointer-events: none;
+    }
+    /* Top Header */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-text {
+      line-height: 1.05;
+    }
+    .brand-title {
+      font-size: 30px;
+      font-weight: 800;
+      color: #1E293B;
+      letter-spacing: 0.5px;
+    }
+    .brand-sub {
+      font-size: 16px;
+      font-weight: 700;
+      color: #EF4444;
+      letter-spacing: 2px;
+    }
+    .main-pill {
+      background: linear-gradient(135deg, #2563EB 0%, #3B82F6 100%);
+      color: #FFFFFF;
+      font-size: 36px;
+      font-weight: 800;
+      padding: 18px 64px;
+      border-radius: 999px;
+      box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25);
+      text-align: center;
+    }
+    .meta-badge {
+      background: #EFF6FF;
+      border: 2px solid #BFDBFE;
+      color: #1D4ED8;
+      padding: 10px 22px;
+      border-radius: 16px;
+      font-size: 18px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .subtitle {
+      text-align: center;
+      font-size: 21px;
+      font-weight: 500;
+      color: #334155;
+      margin-top: 16px;
+      line-height: 1.5;
+      position: relative;
+      z-index: 2;
+    }
+    /* Phase Pills */
+    .phase-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 18px;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+    .phase-pill {
+      text-align: center;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 20px;
+      font-weight: 700;
+    }
+    .phase-m4 { background: #DBEAFE; color: #1E3A8A; border: 2px solid #93C5FD; }
+    .phase-m5 { background: #E0E7FF; color: #312E81; border: 2px solid #A5B4FC; }
+    .phase-m6 { background: #FEF3C7; color: #78350F; border: 2px solid #FCD34D; }
+
+    /* Stage area (Road + Illustrations + Connectors) */
+    .roadmap-stage {
+      position: relative;
+      flex: 1;
+      margin-top: 8px;
+      z-index: 2;
+    }
+    .road-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    /* 6 Illustration slots positioned along the ascending road */
+    .illus-node {
+      position: absolute;
+      width: 255px;
+      height: 210px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .n1 { left: 26px;   top: 145px; }
+    .n2 { left: 332px;  top: 95px; }
+    .n3 { left: 638px;  top: 105px; }
+    .n4 { left: 944px;  top: 48px; }
+    .n5 { left: 1250px; top: 18px; }
+    .n6 { left: 1556px; top: 8px; }
+
+    /* 6 Bottom Caption Cards */
+    .captions-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 18px;
+      position: relative;
+      z-index: 3;
+      margin-top: auto;
+      padding-top: 8px;
+    }
+    .caption-card {
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 16px;
+      padding: 14px 16px;
+      border-top: 5px solid #2563EB;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+    .caption-card.c-m4 { border-top-color: #2563EB; }
+    .caption-card.c-m5 { border-top-color: #6366F1; }
+    .caption-card.c-m6 { border-top-color: #F59E0B; }
+
+    .cap-term {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .c-m4 .cap-term { background: #DBEAFE; color: #1D4ED8; }
+    .c-m5 .cap-term { background: #E0E7FF; color: #4338CA; }
+    .c-m6 .cap-term { background: #FEF3C7; color: #B45309; }
+
+    .cap-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: #0F172A;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+    .cap-desc {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #475569;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <!-- Top Header -->
+    <div class="top-bar">
+      <div class="brand">
+        <svg width="62" height="62" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="28" r="20" fill="#EFF6FF" stroke="#1E293B" stroke-width="2.5"/>
+          <path d="M24 44H40L38 52H26L24 44Z" fill="#CBD5E1" stroke="#1E293B" stroke-width="2.2"/>
+          <rect x="27" y="52" width="10" height="4" rx="2" fill="#475569"/>
+          <path d="M25 26C25 21 28 18 32 18C36 18 39 21 39 26C39 29 36.5 31 35.5 34H28.5C27.5 31 25 29 25 26Z" fill="#FBBF24" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="29" cy="25" r="2" fill="#2563EB"/>
+          <circle cx="35" cy="25" r="2" fill="#2563EB"/>
+          <path d="M29 25H35" stroke="#2563EB" stroke-width="1.8"/>
+          <path d="M32 6V11M12 28H7M57 28H52M17 13L20 16M47 13L44 16" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <div class="brand-title">UP SKILL</div>
+          <div class="brand-sub">ACADEMY</div>
+        </div>
+      </div>
+
+      <div class="main-pill">แนวทางการจัดการเรียนรู้ AI Next Gen (ม.4–ม.6)</div>
+
+      <div class="meta-badge">13 รายวิชา · 520 ชั่วโมง<br/>Project-Based Learning</div>
+    </div>
+
+    <div class="subtitle">
+      สรุปภาพรวมหลักสูตร AI &amp; Robotics ตลอด 3 ปีการศึกษา (6 ภาคเรียน) ปั้นผู้เรียนจากศูนย์สู่การสร้างสรรค์นวัตกรรม AIoT และผู้ประกอบการเทคโนโลยี
+    </div>
+
+    <!-- Phase Pills -->
+    <div class="phase-row">
+      <div class="phase-pill phase-m4">ม.4 Foundation Builder : ปูพื้นฐาน AI, Python, วงจรไฟฟ้า และหุ่นยนต์</div>
+      <div class="phase-pill phase-m5">ม.5 AI &amp; Systems Builder : เจาะลึก Deep Learning, Vision และระบบ AIoT</div>
+      <div class="phase-pill phase-m6">ม.6 Innovator &amp; Entrepreneur : สร้าง Capstone Project และ Portfolio</div>
+    </div>
+
+    <!-- Road + Illustrations -->
+    <div class="roadmap-stage">
+      <svg class="road-svg" viewBox="0 0 1816 540" fill="none">
+        <!-- Dashed vertical divider lines between grades -->
+        <line x1="605" y1="15" x2="605" y2="515" stroke="#CBD5E1" stroke-width="2.5" stroke-dasharray="8 8"/>
+        <line x1="1210" y1="15" x2="1210" y2="515" stroke="#CBD5E1" stroke-width="2.5" stroke-dasharray="8 8"/>
+
+        <!-- Winding Road Shadow -->
+        <path d="M -20 445 C 180 445, 220 355, 420 355 C 620 355, 650 390, 860 360 C 1070 330, 1120 265, 1340 265 C 1540 265, 1620 235, 1840 235"
+              stroke="#CBD5E1" stroke-width="84" stroke-linecap="round"/>
+        <!-- Winding Road Surface -->
+        <path d="M -20 438 C 180 438, 220 348, 420 348 C 620 348, 650 383, 860 353 C 1070 323, 1120 258, 1340 258 C 1540 258, 1620 228, 1840 228"
+              stroke="#64748B" stroke-width="76" stroke-linecap="round"/>
+        <!-- Road Center Dashed Line -->
+        <path d="M -20 438 C 180 438, 220 348, 420 348 C 620 348, 650 383, 860 353 C 1070 323, 1120 258, 1340 258 C 1540 258, 1620 228, 1840 228"
+              stroke="#F8FAFC" stroke-width="4.5" stroke-dasharray="18 16" stroke-linecap="round"/>
+
+        <!-- Connector Lines from Road to Captions -->
+        <!-- 1 -->
+        <line x1="145" y1="425" x2="145" y2="535" stroke="#2563EB" stroke-width="3"/>
+        <circle cx="145" cy="425" r="8" fill="#2563EB" stroke="#FFF" stroke-width="3"/>
+        <!-- 2 -->
+        <line x1="450" y1="350" x2="450" y2="535" stroke="#2563EB" stroke-width="3"/>
+        <circle cx="450" cy="350" r="8" fill="#2563EB" stroke="#FFF" stroke-width="3"/>
+        <!-- 3 -->
+        <line x1="755" y1="364" x2="755" y2="535" stroke="#6366F1" stroke-width="3"/>
+        <circle cx="755" cy="364" r="8" fill="#6366F1" stroke="#FFF" stroke-width="3"/>
+        <!-- 4 -->
+        <line x1="1060" y1="310" x2="1060" y2="535" stroke="#6366F1" stroke-width="3"/>
+        <circle cx="1060" cy="310" r="8" fill="#6366F1" stroke="#FFF" stroke-width="3"/>
+        <!-- 5 -->
+        <line x1="1365" y1="258" x2="1365" y2="535" stroke="#F59E0B" stroke-width="3"/>
+        <circle cx="1365" cy="258" r="8" fill="#F59E0B" stroke="#FFF" stroke-width="3"/>
+        <!-- 6 -->
+        <line x1="1670" y1="230" x2="1670" y2="535" stroke="#F59E0B" stroke-width="3"/>
+        <circle cx="1670" cy="230" r="8" fill="#F59E0B" stroke="#FFF" stroke-width="3"/>
+      </svg>
+
+      <!-- Node 1: M.4 Term 1 (Prompt + Python + Circuit) -->
+      <div class="illus-node n1">
+        <svg viewBox="0 0 240 200" width="240" height="200">
+          <!-- Code Editor Window -->
+          <rect x="18" y="18" width="126" height="92" rx="10" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+          <circle cx="32" cy="30" r="4" fill="#EF4444"/><circle cx="45" cy="30" r="4" fill="#F59E0B"/><circle cx="58" cy="30" r="4" fill="#10B981"/>
+          <rect x="30" y="46" width="52" height="7" rx="3" fill="#38BDF8"/>
+          <rect x="30" y="61" width="84" height="7" rx="3" fill="#A78BFA"/>
+          <rect x="42" y="76" width="66" height="7" rx="3" fill="#34D399"/>
+          <rect x="30" y="91" width="44" height="7" rx="3" fill="#FBBF24"/>
+          <!-- Prompt AI Bubble -->
+          <rect x="122" y="12" width="96" height="54" rx="14" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.5"/>
+          <path d="M138 66 L128 80 L154 66 Z" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2"/>
+          <path d="M170 25 L174 35 L184 39 L174 43 L170 53 L166 43 L156 39 L166 35 Z" fill="#FDE047"/>
+          <circle cx="195" cy="30" r="4" fill="#BAE6FD"/><circle cx="145" cy="48" r="3" fill="#BAE6FD"/>
+          <!-- Breadboard + LEDs -->
+          <rect x="55" y="122" width="150" height="62" rx="8" fill="#F8FAFC" stroke="#334155" stroke-width="3"/>
+          <rect x="65" y="132" width="130" height="6" rx="2" fill="#EF4444" opacity="0.25"/>
+          <rect x="65" y="168" width="130" height="6" rx="2" fill="#3B82F6" opacity="0.25"/>
+          <!-- LEDs -->
+          <path d="M85 122 V106 C85 98 97 98 97 106 V122" fill="#EF4444" stroke="#1E293B" stroke-width="2"/>
+          <path d="M115 122 V106 C115 98 127 98 127 106 V122" fill="#10B981" stroke="#1E293B" stroke-width="2"/>
+          <path d="M145 122 V106 C145 98 157 98 157 106 V122" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>
+          <path d="M91 146 H151" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+          <rect x="166" y="140" width="22" height="16" rx="3" fill="#0F172A"/>
+        </svg>
+      </div>
+
+      <!-- Node 2: M.4 Term 2 (Robot Car + ML + Data) -->
+      <div class="illus-node n2">
+        <svg viewBox="0 0 240 200" width="240" height="200">
+          <!-- Data Chart Card -->
+          <rect x="132" y="14" width="94" height="72" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+          <rect x="146" y="54" width="12" height="20" rx="2" fill="#93C5FD"/>
+          <rect x="164" y="42" width="12" height="32" rx="2" fill="#3B82F6"/>
+          <rect x="182" y="30" width="12" height="44" rx="2" fill="#1D4ED8"/>
+          <rect x="200" y="46" width="12" height="28" rx="2" fill="#10B981"/>
+          <path d="M144 38 L166 28 L188 22 L210 32" stroke="#F59E0B" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <!-- 2WD Robot Car -->
+          <rect x="34" y="106" width="136" height="48" rx="12" fill="#EF4444" stroke="#1E293B" stroke-width="3"/>
+          <rect x="54" y="92" width="96" height="22" rx="6" fill="#1E293B"/>
+          <!-- Ultrasonic Sensor Eyes -->
+          <rect x="74" y="64" width="56" height="26" rx="6" fill="#38BDF8" stroke="#1E293B" stroke-width="2.5"/>
+          <circle cx="89" cy="77" r="8" fill="#E2E8F0" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="115" cy="77" r="8" fill="#E2E8F0" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="89" cy="77" r="3" fill="#0F172A"/><circle cx="115" cy="77" r="3" fill="#0F172A"/>
+          <!-- Wheels -->
+          <circle cx="62" cy="156" r="22" fill="#334155" stroke="#0F172A" stroke-width="3"/>
+          <circle cx="62" cy="156" r="9" fill="#CBD5E1"/>
+          <circle cx="142" cy="156" r="22" fill="#334155" stroke="#0F172A" stroke-width="3"/>
+          <circle cx="142" cy="156" r="9" fill="#CBD5E1"/>
+          <!-- Waves -->
+          <path d="M56 54 C48 64, 48 76, 56 86" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="M44 48 C34 62, 34 78, 44 92" stroke="#93C5FD" stroke-width="3" stroke-linecap="round" fill="none"/>
+        </svg>
+      </div>
+
+      <!-- Node 3: M.5 Term 1 (Deep Learning + Computer Vision) -->
+      <div class="illus-node n3">
+        <svg viewBox="0 0 240 200" width="240" height="200">
+          <!-- Neural Network -->
+          <g stroke="#94A3B8" stroke-width="2">
+            <line x1="34" y1="40" x2="84" y2="30"/><line x1="34" y1="40" x2="84" y2="62"/><line x1="34" y1="40" x2="84" y2="94"/>
+            <line x1="34" y1="80" x2="84" y2="30"/><line x1="34" y1="80" x2="84" y2="62"/><line x1="34" y1="80" x2="84" y2="94"/>
+            <line x1="84" y1="30" x2="132" y2="48"/><line x1="84" y1="62" x2="132" y2="48"/><line x1="84" y1="94" x2="132" y2="78"/>
+            <line x1="84" y1="62" x2="132" y2="78"/>
+          </g>
+          <circle cx="34" cy="40" r="9" fill="#38BDF8" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="34" cy="80" r="9" fill="#38BDF8" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="84" cy="30" r="9" fill="#818CF8" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="84" cy="62" r="9" fill="#818CF8" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="84" cy="94" r="9" fill="#818CF8" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="132" cy="48" r="9" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="132" cy="78" r="9" fill="#10B981" stroke="#1E293B" stroke-width="2"/>
+          <!-- Camera & Bounding Box -->
+          <rect x="86" y="106" width="134" height="80" rx="12" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
+          <rect x="102" y="120" width="52" height="52" rx="6" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6 4"/>
+          <circle cx="128" cy="148" r="14" fill="#EF4444"/>
+          <path d="M128 134 C130 128, 136 126, 138 128" stroke="#15803D" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <!-- Camera Lens Icon -->
+          <rect x="166" y="124" width="40" height="40" rx="8" fill="#1E293B"/>
+          <circle cx="186" cy="144" r="12" fill="#3B82F6" stroke="#93C5FD" stroke-width="2.5"/>
+          <circle cx="186" cy="144" r="5" fill="#0F172A"/>
+        </svg>
+      </div>
+
+      <!-- Node 4: M.5 Term 2 (AIoT ESP32-P4 + Smart Sensors + Business) -->
+      <div class="illus-node n4">
+        <svg viewBox="0 0 240 200" width="240" height="200">
+          <!-- ESP32-P4 Touchscreen Hub -->
+          <rect x="26" y="64" width="112" height="82" rx="10" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+          <rect x="36" y="74" width="92" height="62" rx="5" fill="#EFF6FF"/>
+          <path d="M46 118 L66 98 L84 110 L114 84" stroke="#2563EB" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <circle cx="114" cy="84" r="5" fill="#10B981"/>
+          <!-- Wi-Fi Waves -->
+          <path d="M148 76 C160 88, 160 112, 148 124" stroke="#3B82F6" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <path d="M160 66 C176 84, 176 116, 160 134" stroke="#93C5FD" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <!-- Cloud & Smart Devices -->
+          <path d="M144 48 H206 C214 48 218 40 214 33 C210 26 200 26 196 30 C192 18 174 16 166 26 C158 24 146 30 144 48 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+          <!-- Smart Sensor / Fan / Bulb -->
+          <rect x="176" y="78" width="44" height="52" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+          <circle cx="198" cy="100" r="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+          <rect x="192" y="114" width="12" height="8" rx="2" fill="#64748B"/>
+          <!-- Plant/Agri Sensor -->
+          <path d="M74 178 V152" stroke="#15803D" stroke-width="3.5"/>
+          <path d="M74 166 C60 162, 58 150, 72 152" fill="#22C55E"/>
+          <path d="M74 160 C88 156, 90 144, 76 146" fill="#22C55E"/>
+        </svg>
+      </div>
+
+      <!-- Node 5: M.6 Term 1 (Capstone Project + Robotic Arm) -->
+      <div class="illus-node n5">
+        <svg viewBox="0 0 240 200" width="240" height="200">
+          <!-- Robotic Arm -->
+          <rect x="34" y="156" width="74" height="20" rx="6" fill="#334155" stroke="#0F172A" stroke-width="2.5"/>
+          <path d="M62 156 L82 98 L138 74" stroke="#F59E0B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M62 156 L82 98 L138 74" stroke="#FEF3C7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <circle cx="62" cy="156" r="10" fill="#1E293B"/>
+          <circle cx="82" cy="98" r="10" fill="#1E293B"/>
+          <circle cx="138" cy="74" r="9" fill="#1E293B"/>
+          <!-- Gripper -->
+          <path d="M144 68 L160 60 L158 70 M144 80 L160 88 L158 78" stroke="#334155" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <!-- Blueprint / System Architecture -->
+          <rect x="122" y="102" width="96" height="72" rx="10" fill="#1E3A8A" stroke="#0F172A" stroke-width="2.5"/>
+          <rect x="134" y="114" width="28" height="20" rx="4" fill="#38BDF8"/>
+          <rect x="176" y="114" width="28" height="20" rx="4" fill="#34D399"/>
+          <rect x="155" y="144" width="32" height="18" rx="4" fill="#FBBF24"/>
+          <path d="M162 124 H176 M148 134 V152 H155 M190 134 V152 H187" stroke="#FFFFFF" stroke-width="2"/>
+          <!-- Gear -->
+          <circle cx="60" cy="54" r="22" fill="#E2E8F0" stroke="#475569" stroke-width="3" stroke-dasharray="7 5"/>
+          <circle cx="60" cy="54" r="9" fill="#FAF9F6" stroke="#475569" stroke-width="2.5"/>
+        </svg>
+      </div>
+
+      <!-- Node 6: M.6 Term 2 (Entrepreneur Pitch + Portfolio) -->
+      <div class="illus-node n6">
+        <svg viewBox="0 0 240 200" width="240" height="200">
+          <!-- Presentation Screen -->
+          <rect x="44" y="22" width="152" height="98" rx="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
+          <rect x="56" y="34" width="60" height="44" rx="6" fill="#DBEAFE"/>
+          <path d="M64 68 L80 50 L94 60 L108 42" stroke="#2563EB" stroke-width="3" fill="none"/>
+          <rect x="126" y="36" width="56" height="10" rx="3" fill="#CBD5E1"/>
+          <rect x="126" y="54" width="42" height="10" rx="3" fill="#CBD5E1"/>
+          <rect x="126" y="72" width="50" height="10" rx="3" fill="#FDE68A"/>
+          <!-- Trophy -->
+          <path d="M164 128 H196 V140 C196 152 186 158 180 158 C174 158 164 152 164 140 Z" fill="#FBBF24" stroke="#B45309" stroke-width="2.5"/>
+          <rect x="176" y="158" width="8" height="14" fill="#B45309"/>
+          <rect x="166" y="172" width="28" height="8" rx="3" fill="#78350F"/>
+          <!-- Presenter & Audience silhouettes -->
+          <circle cx="52" cy="132" r="12" fill="#2563EB"/>
+          <path d="M36 176 C36 154, 68 154, 68 176 Z" fill="#3B82F6"/>
+          <circle cx="102" cy="154" r="10" fill="#475569"/>
+          <path d="M88 180 C88 166, 116 166, 116 180 Z" fill="#64748B"/>
+          <circle cx="134" cy="154" r="10" fill="#475569"/>
+          <path d="M120 180 C120 166, 148 166, 148 180 Z" fill="#64748B"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Bottom Captions -->
+    <div class="captions-grid">
+      <div class="caption-card c-m4">
+        <span class="cap-term">ม.4 เทอม 1 (120 ชม.)</span>
+        <div class="cap-title">Prompt Engineer · Python for AI · วงจรไฟฟ้า</div>
+        <div class="cap-desc">เริ่มต้นจากศูนย์ ฝึกสั่งงาน Generative AI เขียนโค้ด Python และต่อวงจรไฟฟ้า-เซนเซอร์บน Breadboard</div>
+      </div>
+      <div class="caption-card c-m4">
+        <span class="cap-term">ม.4 เทอม 2 (120 ชม.)</span>
+        <div class="cap-title">Robotic Engineer · Machine Learning · Data Literacy</div>
+        <div class="cap-desc">ผสาน MicroPython สร้างหุ่นยนต์ ESP32 วิเคราะห์ข้อมูลจริง และฝึกสร้างโมเดล Machine Learning</div>
+      </div>
+      <div class="caption-card c-m5">
+        <span class="cap-term">ม.5 เทอม 1 (80 ชม.)</span>
+        <div class="cap-title">Deep Learning · Computer Vision</div>
+        <div class="cap-desc">พัฒนาโครงข่ายประสาทเทียม (CNN) ควบคู่ระบบตรวจจับภาพและวัตถุด้วย OpenCV และ YOLO</div>
+      </div>
+      <div class="caption-card c-m5">
+        <span class="cap-term">ม.5 เทอม 2 (80 ชม.)</span>
+        <div class="cap-title">AIoT · AI for Business</div>
+        <div class="cap-desc">เชื่อมต่อบอร์ด ESP32-P4 + Cloud + AI ควบคุมระบบอัจฉริยะ และวิเคราะห์โจทย์ธุรกิจด้วย AI</div>
+      </div>
+      <div class="caption-card c-m6">
+        <span class="cap-term">ม.6 เทอม 1 (80 ชม.)</span>
+        <div class="cap-title">IS 1 (AI Next Gen) · Capstone Project</div>
+        <div class="cap-desc">ออกแบบและพัฒนาโครงงานนวัตกรรม AI/Robotics เชิงลึก พร้อมทักษะทีมและการเตรียมศึกษาต่อ</div>
+      </div>
+      <div class="caption-card c-m6">
+        <span class="cap-term">ม.6 เทอม 2 (40 ชม.)</span>
+        <div class="cap-title">IS 2 (Entrepreneur)</div>
+        <div class="cap-desc">สร้างโมเดลธุรกิจ Pitching ปิดโครงงานนวัตกรรมฉบับสมบูรณ์ และจัดทำ Portfolio ยื่นมหาวิทยาลัย</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
