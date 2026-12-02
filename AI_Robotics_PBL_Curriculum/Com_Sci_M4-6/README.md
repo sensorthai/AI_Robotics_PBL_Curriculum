@@ -1,0 +1,25 @@
+# แผนการสอนแบบ Project-Based Learning (PBL) หลักสูตร วิทยาศาสตร์-คอมพิวเตอร์ (`Com_Sci_M4-6`)
+
+> **โครงสร้างหลักสูตร:** 6 ภาคเรียน · 11 รายวิชา (ครู WSA) · วิชาละ 40 ชั่วโมง (1.0 หน่วยกิต · 2 คาบ/สัปดาห์)  
+> **หลักการสำคัญ:** ทุกคาบจบด้วย **"โครงงานปลายคาบ"** ที่ผู้เรียนลงมือสร้างจริง (ใช้เวลา ≥ 40% ของคาบ หรือ ≥ 20 นาที) ด้วยแพลตฟอร์ม **Web-Based** เพื่อความสะดวกและเข้าถึงง่าย
+
+---
+
+## 1. เอกสารโครงสร้างหลักสูตรและข้อมูลประกอบ (`Updated_Curriculum_Structure/`)
+- [00_Curriculum_Overview_and_PR.md](Updated_Curriculum_Structure/00_Curriculum_Overview_and_PR.md) — ภาพรวม 11 รายวิชา, ประชาสัมพันธ์, พื้นฐาน และ Outcome ม.4–ม.6
+- [01_Course_Contents_and_Schedule.md](Updated_Curriculum_Structure/01_Course_Contents_and_Schedule.md) — เนื้อหาคอร์ส 11 รายวิชา
+- [02_Course_Descriptions_M4.md](Updated_Curriculum_Structure/02_Course_Descriptions_M4.md) — คำอธิบายรายวิชาและโครงสร้าง ม.4
+- [03_Course_Descriptions_M5.md](Updated_Curriculum_Structure/03_Course_Descriptions_M5.md) — คำอธิบายรายวิชาและโครงสร้าง ม.5
+- [04_Course_Descriptions_M6.md](Updated_Curriculum_Structure/04_Course_Descriptions_M6.md) — คำอธิบายรายวิชาและโครงสร้าง ม.6
+- [05_Required_Equipment_and_Software.md](Updated_Curriculum_Structure/05_Required_Equipment_and_Software.md) — แพลตฟอร์มเว็บเบสและอุปกรณ์ KS5020
+- [06_Classroom_Infrastructure_Guide.md](Updated_Curriculum_Structure/06_Classroom_Infrastructure_Guide.md) — แนวทางการพัฒนาห้องเรียนและโครงสร้างพื้นฐาน
+- [07_Career_Paths_and_Capabilities.md](Updated_Curriculum_Structure/07_Career_Paths_and_Capabilities.md) — ศักยภาพทางอาชีพ 7 สายงานหลัก
+
+---
+
+## 2. แผนการสอนรายคาบ (PBL 40 คาบ/วิชา)
+
+#### ม.4 ภาคเรียนที่ 1: Programming & Software Design (2 รายวิชา · 80 คาบ)
+- [00_Term_Overview.md](M4_Term1_Programming_and_UIUX/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
+- [01_Computer_Programming_40h.md](M4_Term1_Programming_and_UIUX/01_Computer_Programming_40h.md) — การเขียนโปรแกรมคอมพิวเตอร์ (ครู WSA · คาบที่ 1–40)
+- [02_Graphics_and_Software_Design_40h.md](M4_Term1_Programming_and_UIUX/02_Graphics_and_Software_Design_40h.md) — กราฟิกและการออกแบบเพื่อพัฒนาซอฟต์แวร์ (ครู WSA · คาบที่ 1–40)
