@@ -88,8 +88,8 @@
   - หน่วยที่ 1: ภาพดิจิทัล (พิกเซล/NumPy Array) และ OpenCV Preprocessing (RGB/Gray, Resize/Crop, Threshold, Canny, HSV)
   - หน่วยที่ 2: งาน Computer Vision (Classification, Detection, Segmentation) และการเก็บ/ติดป้าย Dataset ภาพ (≥ 100 ภาพ/คลาส)
   - หน่วยที่ 3: นำ **โมเดล CNN/Transfer Learning จากวิชา Deep Learning** มาฝึก-ประเมินผล (Confusion Matrix, Precision/Recall, Error Analysis)
-  - หน่วยที่ 4: Object Detection ด้วยโมเดลสำเร็จรูป (YOLO), **Deploy โมเดลใช้งานจริง** (เว็บแคมเรียลไทม์ / Gradio / Streamlit) และ Privacy/Bias
-- **ชิ้นงานหลัก:** ระบบ AI Computer Vision จำแนกหรือตรวจจับวัตถุจากภาพ/กล้องแบบเรียลไทม์
+  - หน่วยที่ 4: Object Detection ด้วยโมเดลสำเร็จรูป (YOLO), **Deploy โมเดลใช้งานจริงร่วมกับการส่งคำสั่งผ่าน Serial (`pyserial`) ไปยังบอร์ด Arduino ควบคุมอุปกรณ์ภายนอก (Servo/Relay/LED/Buzzer)** `[เสริม]` และ Privacy/Bias
+- **ชิ้นงานหลัก:** ระบบ AI Computer Vision จำแนก/ตรวจจับวัตถุจากกล้องที่ส่งคำสั่งควบคุมอุปกรณ์ผ่าน **Arduino** ได้จริง
 
 ---
 
