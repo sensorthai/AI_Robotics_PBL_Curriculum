@@ -28,3 +28,8 @@
 - [00_Term_Overview.md](M4_Term2_Mobile_and_Smart_Devices/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
 - [01_Mobile_App_Development_40h.md](M4_Term2_Mobile_and_Smart_Devices/01_Mobile_App_Development_40h.md) — การพัฒนาแอพพลิเคชันบนอุปกรณ์พกพา (ครู WSA · คาบที่ 1–40)
 - [02_Smart_Device_Programming_40h.md](M4_Term2_Mobile_and_Smart_Devices/02_Smart_Device_Programming_40h.md) — การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ (ครู WSA · คาบที่ 1–40)
+
+#### ม.5 ภาคเรียนที่ 1: Database & Cybersecurity (2 รายวิชา · 80 คาบ)
+- [00_Term_Overview.md](M5_Term1_Database_and_Cybersecurity/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
+- [01_Database_Management_40h.md](M5_Term1_Database_and_Cybersecurity/01_Database_Management_40h.md) — `ว32293` การจัดการระบบฐานข้อมูล (ครู WSA · คาบที่ 1–40)
+- [02_Network_and_Cybersecurity_40h.md](M5_Term1_Database_and_Cybersecurity/02_Network_and_Cybersecurity_40h.md) — ระบบเครือข่ายและความปลอดภัยทางเทคโนโลยี (ครู WSA · คาบที่ 1–40)
