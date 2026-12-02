@@ -44,13 +44,10 @@
 - [02_Machine_Learning_40h.md](M4_Term2_AI_and_Robotics/02_Machine_Learning_40h.md) — Machine Learning (ครู WSA · คาบที่ 1–40)
 - [03_Data_Literacy_40h.md](M4_Term2_AI_and_Robotics/03_Data_Literacy_40h.md) — Data Literacy (ครูเหมัน · คาบที่ 1–40)
 
-#### ม.5 ภาคเรียนที่ 1: AI Vision
-- [00_Term_Overview.md](M5_Term1_AI_Vision/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
-- [01_Machine_Learning_Review.md](M5_Term1_AI_Vision/01_Machine_Learning_Review.md) — คาบที่ 1–5
-- [02_Deep_Learning.md](M5_Term1_AI_Vision/02_Deep_Learning.md) — คาบที่ 6–17
-- [03_Image_Processing.md](M5_Term1_AI_Vision/03_Image_Processing.md) — คาบที่ 18–23
-- [04_Computer_Vision.md](M5_Term1_AI_Vision/04_Computer_Vision.md) — คาบที่ 24–35
-- [05_Mini_Project.md](M5_Term1_AI_Vision/05_Mini_Project.md) — คาบที่ 36–40
+#### ม.5 ภาคเรียนที่ 1: AI Vision (2 รายวิชา · 80 คาบ)
+- [00_Term_Overview.md](M5_Term1_AI_Vision/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ) และแผนสอนคู่ขนาน DL ↔ CV
+- [01_Deep_Learning_40h.md](M5_Term1_AI_Vision/01_Deep_Learning_40h.md) — Deep Learning (ครู WSA · คาบที่ 1–40)
+- [02_Computer_Vision_40h.md](M5_Term1_AI_Vision/02_Computer_Vision_40h.md) — Computer Vision & Image Processing (ครู WSA · คาบที่ 1–40)
 
 #### ม.5 ภาคเรียนที่ 2: AIoT & Smart Systems
 - [00_Term_Overview.md](M5_Term2_AIoT_Smart_Systems/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
