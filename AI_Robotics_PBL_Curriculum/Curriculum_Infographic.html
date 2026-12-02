@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infographic: หลักสูตร AI Next Gen &amp; Com Sci (ม.4 – ม.6)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --card-light: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --ai-primary: #38bdf8;
+      --ai-glow: rgba(56, 189, 248, 0.16);
+      --cs-primary: #a855f7;
+      --cs-glow: rgba(168, 85, 247, 0.16);
+      --accent: #10b981;
+      --gold: #f59e0b;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top left, #172554, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 28px 16px 48px;
+    }
+    .container { max-width: 1180px; margin: 0 auto; }
+
+    .toolbar {
+      display: flex; justify-content: flex-end; gap: 10px; margin-bottom: 16px;
+    }
+    .btn {
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      color: #fff; border: none; border-radius: 10px;
+      padding: 10px 18px; font-weight: 700; font-size: 14px; cursor: pointer;
+      font-family: inherit;
+    }
+    .btn:hover { opacity: 0.92; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, rgba(30, 58, 138, 0.75), rgba(88, 28, 135, 0.7));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 32px;
+      text-align: center;
+      margin-bottom: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #6ee7b7;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .hero h1 { font-size: 34px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .hero p { color: #cbd5e1; font-size: 16px; max-width: 780px; margin: 0 auto 24px; }
+
+    .stats {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+    }
+    .stat-box {
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 12px;
+    }
+    .stat-num { font-size: 28px; font-weight: 800; color: var(--ai-primary); }
+    .stat-box:nth-child(2) .stat-num { color: var(--cs-primary); }
+    .stat-box:nth-child(3) .stat-num { color: var(--accent); }
+    .stat-box:nth-child(4) .stat-num { color: var(--gold); }
+    .stat-label { font-size: 13px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+
+    /* Track Columns */
+    .tracks {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-bottom: 24px;
+    }
+    .track-card {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 26px;
+      border: 1px solid var(--border);
+    }
+    .track-ai { border-top: 5px solid var(--ai-primary); background: linear-gradient(180deg, var(--ai-glow), var(--card) 140px); }
+    .track-cs { border-top: 5px solid var(--cs-primary); background: linear-gradient(180deg, var(--cs-glow), var(--card) 140px); }
+
+    .track-header {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px;
+    }
+    .track-title { font-size: 23px; font-weight: 800; }
+    .track-ai .track-title { color: var(--ai-primary); }
+    .track-cs .track-title { color: #d8b4fe; }
+    .track-sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+    .pill {
+      padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap;
+    }
+    .pill-ai { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35); }
+    .pill-cs { background: rgba(168, 85, 247, 0.18); color: #e9d5ff; border: 1px solid rgba(168, 85, 247, 0.35); }
+
+    .grade-block {
+      background: rgba(30, 41, 59, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .grade-title {
+      font-size: 14px; font-weight: 800; margin-bottom: 8px; display: flex; justify-content: space-between;
+    }
+    .grade-tag { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .subject-list { list-style: none; display: grid; gap: 6px; font-size: 13.5px; }
+    .subject-list li {
+      display: flex; justify-content: space-between; gap: 8px;
+      padding-bottom: 5px; border-bottom: 1px dashed rgba(148, 163, 184, 0.14);
+    }
+    .subject-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .term-badge {
+      font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px;
+      background: rgba(15, 23, 42, 0.85); color: #cbd5e1; white-space: nowrap; align-self: center;
+    }
+
+    .hardware-bar {
+      margin-top: 14px;
+      background: rgba(15, 23, 42, 0.85);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+      border: 1px solid var(--border);
+    }
+    .hardware-bar strong { color: #fff; }
+
+    /* Outcomes & Careers */
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+      margin-bottom: 24px;
+    }
+    .section-title { font-size: 20px; font-weight: 800; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+
+    .competency-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    }
+    .comp-box {
+      background: var(--card-light);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .comp-step { font-size: 12px; font-weight: 800; color: var(--accent); text-transform: uppercase; margin-bottom: 4px; }
+    .comp-box h3 { font-size: 17px; font-weight: 800; margin-bottom: 8px; }
+    .comp-box p { font-size: 13.5px; color: #cbd5e1; }
+
+    .career-cols {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+    }
+    .career-group {
+      background: var(--card-light);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .career-group h3 { font-size: 16px; font-weight: 800; margin-bottom: 12px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding-top: 8px;
+    }
+
+    @media (max-width: 900px) {
+      .stats, .tracks, .competency-grid, .career-cols { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 26px; }
+    }
+    @media print {
+      body { background: #0b1120 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 10px; }
+      .toolbar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="toolbar">
+      <button class="btn" onclick="window.print()">พิมพ์ / บันทึกเป็น PDF (Infographic)</button>
+    </div>
+
+    <header class="hero">
+      <div class="badge">Project-Based Learning (PBL) · ปฏิบัติ ≥ 40% ทุกคาบ · ไม่ต้องมีพื้นฐานมาก่อน</div>
+      <h1>หลักสูตรเทคโนโลยีอนาคต ม.4 – ม.6</h1>
+      <p>ปั้นผู้เรียนสู่ <strong>AI &amp; Robotics Builder</strong> และ <strong>Full-Stack Software Innovator</strong> ด้วยการลงมือสร้างชิ้นงานจริงครบทั้ง 6 ภาคเรียน พร้อม Portfolio ยื่น TCAS และ Startup Pitch Day</p>
+      <div class="stats">
+        <div class="stat-box">
+          <div class="stat-num">13 วิชา</div>
+          <div class="stat-label">AI Next Gen (520 ชม.)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">11 วิชา</div>
+          <div class="stat-label">Com Sci (440 ชม.)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">24 วิชา · 960 ชม.</div>
+          <div class="stat-label">รวมทั้ง 2 หลักสูตร (24.0 นก.)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">≥ 40% PBL</div>
+          <div class="stat-label">สร้างชิ้นงานใช้ได้จริงทุกคาบ</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="tracks">
+      <!-- AI Next Gen -->
+      <article class="track-card track-ai">
+        <div class="track-header">
+          <div>
+            <div class="track-title">1. AI Next Gen (AI &amp; Robotics)</div>
+            <div class="track-sub">Full-Spectrum AI, Robotics, AIoT &amp; Startup</div>
+          </div>
+          <span class="pill pill-ai">13 วิชา · 520 ชม.</span>
+        </div>
+
+        <div class="grade-block">
+          <div class="grade-title"><span>ม.4 — Foundation Builder (6 วิชา · 240 ชม.)</span><span class="grade-tag">AI + Python + วงจร + หุ่นยนต์</span></div>
+          <ul class="subject-list">
+            <li><span><strong>Prompt Engineer</strong> (`ว31285`) + ESP32-S3</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>Python for AI</strong> (Google Colab)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>วงจรไฟฟ้า</strong> (Keyestudio KS5012 + มัลติมิเตอร์)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>Robotic Engineer</strong> (Maker-ESP32-Pro + Red 2WD)</span><span class="term-badge">เทอม 2</span></li>
+            <li><span><strong>Machine Learning</strong> (คู่ขนาน Data Literacy)</span><span class="term-badge">เทอม 2</span></li>
+            <li><span><strong>Data Literacy</strong> (CSV + SQLite + FastAPI Alert)</span><span class="term-badge">เทอม 2</span></li>
+          </ul>
+        </div>
+
+        <div class="grade-block">
+          <div class="grade-title"><span>ม.5 — Intelligent System Creator (4 วิชา · 160 ชม.)</span><span class="grade-tag">Vision + AIoT + Business</span></div>
+          <ul class="subject-list">
+            <li><span><strong>Deep Learning</strong> (CNN, MobileNet, TinyML ESP32-S3)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>Computer Vision</strong> (OpenCV, YOLO + คุม Arduino)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>AIoT</strong> (`ว32286` ESP32-P4 + OV5647 + MQTT)</span><span class="term-badge">เทอม 2</span></li>
+            <li><span><strong>AI for Business</strong> (`ว30286` BMC + Design Thinking)</span><span class="term-badge">เทอม 2</span></li>
+          </ul>
+        </div>
+
+        <div class="grade-block">
+          <div class="grade-title"><span>ม.6 — AI Innovator &amp; Entrepreneur (3 วิชา · 120 ชม.)</span><span class="grade-tag">Capstone + Pitch</span></div>
+          <ul class="subject-list">
+            <li><span><strong>IS 1: AI Next Gen &amp; Prof. Skills</strong> (`I30201` Model Colab)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>Capstone Project</strong> (พัฒนานวัตกรรม Sprint 0–3)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>IS 2: Entrepreneur</strong> (`I30202` Pitch + Portfolio)</span><span class="term-badge">เทอม 2</span></li>
+          </ul>
+        </div>
+
+        <div class="hardware-bar">
+          <strong>ชุดอุปกรณ์เด่น:</strong> KS5012 · Waveshare ESP32-S3 (1.28" Touch+IMU) · Maker-ESP32-Pro + Red 2WD · Arduino Uno/Nano · Waveshare ESP32-P4 (3.5" Touch+OV5647) · Google Colab GPU
+        </div>
+      </article>
+
+      <!-- Com Sci -->
+      <article class="track-card track-cs">
+        <div class="track-header">
+          <div>
+            <div class="track-title">2. Com Sci (วิทยาศาสตร์-คอมพิวเตอร์)</div>
+            <div class="track-sub">End-to-End Software, Cloud, DevOps &amp; Cybersecurity</div>
+          </div>
+          <span class="pill pill-cs">11 วิชา · 440 ชม.</span>
+        </div>
+
+        <div class="grade-block">
+          <div class="grade-title"><span>ม.4 — App &amp; Device Builder (4 วิชา · 160 ชม.)</span><span class="grade-tag">Code + UI/UX + Mobile + IoT</span></div>
+          <ul class="subject-list">
+            <li><span><strong>การเขียนโปรแกรมคอมพิวเตอร์</strong> (Python บนเว็บ)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>กราฟิกและออกแบบซอฟต์แวร์</strong> (Figma UI/UX)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>พัฒนาแอปบนอุปกรณ์พกพา</strong> (Google Stitch + App)</span><span class="term-badge">เทอม 2</span></li>
+            <li><span><strong>เขียนโปรแกรมคุมอุปกรณ์อัจฉริยะ</strong> (KS5020 MicroPython)</span><span class="term-badge">เทอม 2</span></li>
+          </ul>
+        </div>
+
+        <div class="grade-block">
+          <div class="grade-title"><span>ม.5 — Full-Stack &amp; System Architect (4 วิชา · 160 ชม.)</span><span class="grade-tag">DB + Security + Web</span></div>
+          <ul class="subject-list">
+            <li><span><strong>การจัดการระบบฐานข้อมูล</strong> (`ว32293` SQL + Data Security)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>เครือข่ายและความปลอดภัยฯ</strong> (OWASP Top 10 Labs)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>IS 1: พัฒนานวัตกรรมซอฟต์แวร์</strong> (`I30201` Agile/GitHub)</span><span class="term-badge">เทอม 2</span></li>
+            <li><span><strong>พัฒนาเว็บแอปพลิเคชัน</strong> (Full-Stack + DevOps Deploy)</span><span class="term-badge">เทอม 2</span></li>
+          </ul>
+        </div>
+
+        <div class="grade-block">
+          <div class="grade-title"><span>ม.6 — Digital Innovator &amp; Presenter (3 วิชา · 120 ชม.)</span><span class="grade-tag">AI API + DevOps + Brand</span></div>
+          <ul class="subject-list">
+            <li><span><strong>IS 2: สื่อสารและนำเสนอ</strong> (`I30202` Startup Pitch Deck)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>นวัตกรรมและเทคโนโลยีดิจิทัล</strong> (`ว33289` AI Studio + CI/CD)</span><span class="term-badge">เทอม 1</span></li>
+            <li><span><strong>โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก</strong> (`ว33290` Brand/Portfolio)</span><span class="term-badge">เทอม 2</span></li>
+          </ul>
+        </div>
+
+        <div class="hardware-bar">
+          <strong>แพลตฟอร์มเว็บเบสหลัก:</strong> Google Colab · Replit · Figma · Google Stitch · Wokwi &amp; ViperIDE (KS5020) · Supabase · TryHackMe · GitHub Actions · Vercel · Google AI Studio · Photopea
+        </div>
+      </article>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">สมรรถนะสำคัญ 3 ระดับชั้น (M.4 → M.5 → M.6 Learning Progression)</div>
+      <div class="competency-grid">
+        <div class="comp-box">
+          <div class="comp-step">ชั้นมัธยมศึกษาปีที่ 4</div>
+          <h3>สร้างรากฐาน &amp; ชิ้นงานแรก</h3>
+          <p>เขียนโค้ด Python / MicroPython, ออกแบบ UI/UX บน Figma &amp; Google Stitch, ต่อวงจรไฟฟ้า, คุมหุ่นยนต์ 2WD/KS5020, วิเคราะห์ข้อมูล SQLite/FastAPI และสร้างโมเดล ML เบื้องต้นได้</p>
+        </div>
+        <div class="comp-box">
+          <div class="comp-step">ชั้นมัธยมศึกษาปีที่ 5</div>
+          <h3>สร้างระบบอัจฉริยะครบวงจร</h3>
+          <p>ฝึก Deep Learning / YOLO สั่งงาน Arduino, สร้างระบบ AIoT ผ่าน MQTT, ออกแบบฐานข้อมูลที่ปลอดภัย, ทำแล็บ Cybersecurity, พัฒนา Full-Stack Web App และวางโมเดลธุรกิจ</p>
+        </div>
+        <div class="comp-box">
+          <div class="comp-step">ชั้นมัธยมศึกษาปีที่ 6</div>
+          <h3>นวัตกร &amp; ผู้ประกอบการดิจิทัล</h3>
+          <p>เชื่อม Gemini API (Google AI Studio), ทำ DevOps CI/CD &amp; Docker, ปิดงาน Capstone / นวัตกรรมซอฟต์แวร์ระดับโปรดักชัน, ขึ้นเวที Startup Pitch Day และจบด้วย Portfolio ยื่น TCAS</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">เส้นทางอาชีพและคณะศึกษาต่อ (Career Paths &amp; TCAS Portfolio)</div>
+      <div class="career-cols">
+        <div class="career-group">
+          <h3 style="color: var(--ai-primary);">สายอาชีพจาก AI Next Gen</h3>
+          <div class="chips">
+            <span class="chip">AI / Machine Learning Engineer</span>
+            <span class="chip">Computer Vision Engineer</span>
+            <span class="chip">Robotics &amp; Embedded Engineer</span>
+            <span class="chip">AIoT &amp; Smart Systems Architect</span>
+            <span class="chip">Data &amp; FastAPI Developer</span>
+            <span class="chip">Prompt &amp; AI Solutions Specialist</span>
+            <span class="chip">Tech Startup Founder (AI/Hardware)</span>
+          </div>
+        </div>
+        <div class="career-group">
+          <h3 style="color: #d8b4fe;">สายอาชีพจาก Com Sci</h3>
+          <div class="chips">
+            <span class="chip">Full-Stack Web &amp; Mobile Developer</span>
+            <span class="chip">AI App &amp; Automation Developer</span>
+            <span class="chip">Junior DevOps / Cloud Engineer</span>
+            <span class="chip">Cybersecurity &amp; AppSec Analyst</span>
+            <span class="chip">UI/UX &amp; Digital Product Designer</span>
+            <span class="chip">IoT &amp; Smart Device Developer</span>
+            <span class="chip">Product Manager / Startup Founder</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      หลักสูตร AI_next_gen_M4-6 &amp; Com_Sci_M4-6 · รวม 24 รายวิชา · 960 ชั่วโมง · พร้อมเอกสารแผนการสอนรายคาบ 960 คาบเต็ม
+    </footer>
+  </div>
+</body>
+</html>
