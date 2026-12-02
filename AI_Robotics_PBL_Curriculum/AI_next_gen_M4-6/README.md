@@ -54,13 +54,10 @@
 - [01_AIoT_40h.md](M5_Term2_AIoT_Smart_Systems/01_AIoT_40h.md) — `ว32286` AIoT (ครูสิทธิชัย · คาบที่ 1–40)
 - [02_AI_for_Business_40h.md](M5_Term2_AIoT_Smart_Systems/02_AI_for_Business_40h.md) — `ว30286` AI for Business (ครู WSA · คาบที่ 1–40)
 
-#### ม.6 ภาคเรียนที่ 1: AI Innovation
-- [00_Term_Overview.md](M6_Term1_AI_Innovation/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
-- [01_AI_for_Business.md](M6_Term1_AI_Innovation/01_AI_for_Business.md) — คาบที่ 1–8
-- [02_Design_Thinking.md](M6_Term1_AI_Innovation/02_Design_Thinking.md) — คาบที่ 9–13
-- [03_Capstone_Project_Planning.md](M6_Term1_AI_Innovation/03_Capstone_Project_Planning.md) — คาบที่ 14–19
-- [04_Capstone_Project_Development.md](M6_Term1_AI_Innovation/04_Capstone_Project_Development.md) — คาบที่ 20–37
-- [05_Project_Review.md](M6_Term1_AI_Innovation/05_Project_Review.md) — คาบที่ 38–40
+#### ม.6 ภาคเรียนที่ 1: AI Innovation (2 รายวิชา · 80 คาบ)
+- [00_Term_Overview.md](M6_Term1_AI_Innovation/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
+- [01_IS1_AI_Next_Gen_and_Prof_Skills_40h.md](M6_Term1_AI_Innovation/01_IS1_AI_Next_Gen_and_Prof_Skills_40h.md) — `I30201` IS 1: AI Next Gen & Professional Skills (ครูสิทธิชัย · คาบที่ 1–40)
+- [02_Capstone_Project_40h.md](M6_Term1_AI_Innovation/02_Capstone_Project_40h.md) — Capstone Project (ครู WSA · คาบที่ 1–40)
 
 #### ม.6 ภาคเรียนที่ 2: Future AI Entrepreneur
 - [00_Term_Overview.md](M6_Term2_Future_AI_Entrepreneur/00_Term_Overview.md) — ภาพรวมและตารางสรุปคาบ 1–40
