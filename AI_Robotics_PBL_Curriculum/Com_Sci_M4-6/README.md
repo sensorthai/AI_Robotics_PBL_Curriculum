@@ -43,3 +43,7 @@
 - [00_Term_Overview.md](M6_Term1_Presentation_and_Digital_Innovation/00_Term_Overview.md) — ภาพรวม 2 รายวิชา (80 คาบ)
 - [01_IS2_Software_Presentation_40h.md](M6_Term1_Presentation_and_Digital_Innovation/01_IS2_Software_Presentation_40h.md) — `I30202` การสื่อสารและนำเสนอ: นวัตกรรมซอฟต์แวร์ (ครู WSA · คาบที่ 1–40)
 - [02_Digital_Innovation_and_Tech_40h.md](M6_Term1_Presentation_and_Digital_Innovation/02_Digital_Innovation_and_Tech_40h.md) — `ว33289` นวัตกรรมและเทคโนโลยีในยุคดิจิทัล (ครู WSA · คาบที่ 1–40)
+
+#### ม.6 ภาคเรียนที่ 2: Graphic Design & Portfolio (1 รายวิชา · 40 คาบ)
+- [00_Term_Overview.md](M6_Term2_Graphic_and_Portfolio/00_Term_Overview.md) — ภาพรวมรายวิชา (40 คาบ) และผลลัพธ์รวบยอด
+- [01_Computer_Graphics_40h.md](M6_Term2_Graphic_and_Portfolio/01_Computer_Graphics_40h.md) — `ว33290` โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก (ครู WSA · คาบที่ 1–40)
