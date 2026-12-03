@@ -21,7 +21,8 @@
 
 ### ก. ฮาร์ดแวร์เฉพาะหลักสูตร `AI_next_gen_M4-6`
 1. **ม.4/1 วงจรไฟฟ้า:** **Keyestudio KS5012 ESP32 Learning Kit Basic Edition** + **มัลติมิเตอร์ดิจิทัล** (จัดหาเพิ่มนอกชุด)
-2. **ม.4/1 Prompt Engineer + ม.4/2 ML + ม.5/1 DL (ใช้ซ้ำ 3 วิชา):** **Waveshare ESP32-S3-Touch-LCD-1.28** (จอสัมผัสวงกลม + QMI8658 6-axis IMU) + สาย USB-C Data
+2. **ม.4/1 Prompt Engineer:** **ESP32-S3 DevKit** + LED + ตัวต้านทาน + Breadboard + สาย USB-C
+3. **ม.4/2 ML + ม.5/1 DL (ใช้ซ้ำ 2 วิชา):** **Waveshare ESP32-S3-Touch-LCD-1.28** (จอสัมผัสวงกลม + QMI8658 6-axis IMU) + สาย USB-C Data
 3. **ม.4/2 Robotic Engineer:** **NULLLAB Maker-ESP32-Pro** (ชิปขับมอเตอร์ SS6625E ในตัว) + **Red 2WD Aluminum Smart Robot Car Chassis Kit** + เซนเซอร์ Ultrasonic (HC-SR04) / IR Line Tracking + สาย PH2.0 + แบตเตอรี่ Li-ion 2S
 4. **ม.5/1 Computer Vision → Arduino:** **Arduino Uno R3/Nano** + Breadboard + สายจัมเปอร์ + **Servo SG90** + **Relay 5V** + LED/220Ω + Active Buzzer + Adapter 5V 2A + เว็บแคม USB *(ถ้าคอมพ์ยังไม่มี)*
 5. **ม.5/2 AIoT:** **Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5** + กล้อง **OV5647 (MIPI-CSI)** + เซนเซอร์ **3.3V/I2C** (SHT30/BME280, BH1750, SGP30, Capacitive Soil Moisture, PIR AM312) + Relay 3.3V Optocoupler + ปั๊มน้ำ/พัดลม + แบต Li-Po 3.7V MX1.25

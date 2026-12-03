@@ -17,7 +17,7 @@
 
 | ภาคเรียน | รายวิชา (ผู้สอน) | โปรแกรม / แพลตฟอร์ม (Software) | ฮาร์ดแวร์ / อุปกรณ์ (Hardware) |
 |---|---|---|---|
-| **เทอม 1** | **Prompt Engineer** (ครู WSA - ว31285) | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway**, Wokwi / Arduino IDE `[เสริม]` | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต + **Waveshare ESP32-S3-Touch-LCD-1.28** (จอสัมผัสวงกลม 1.28", 6-axis IMU) + สาย USB-C Data `[เสริม]` |
+| **เทอม 1** | **Prompt Engineer** (ครู WSA - ว31285) | ChatGPT / Gemini / Claude, Google Docs / Slides, **Canva AI / Gamma / Suno / Runway**, Wokwi / Arduino IDE `[เสริม]` | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต + **ESP32-S3 DevKit + LED + ตัวต้านทาน + Breadboard + สาย USB-C** `[เสริม]` |
 | **เทอม 1** | **Python for AI** (ครู WT - ครูอริสา) | Google Colab (Python 3), VS Code (ทางเลือก) | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **เทอม 1** | **วงจรไฟฟ้า** (ครู WT - การงาน) | Arduino IDE / Thonny IDE (MicroPython), Tinkercad Circuits `[เสริม]` | **Keyestudio KS5012 ESP32 Learning Kit Basic Edition** (ESP32, Breadboard 830, สายจัมเปอร์, LED 5 สี×10 + RGB, ตัวต้านทาน 220Ω/1KΩ/10KΩ, ปุ่มกด×4, Potentiometer 10KΩ, Active/Passive Buzzer, Tilt Switch, LDR×3, Flame Sensor, 10K Thermistor) + **มัลติมิเตอร์** (จัดหาเพิ่มนอกชุด) |
 | **เทอม 2** | **Robotic Engineer** (ครู WSA) | Thonny IDE (MicroPython) / Arduino IDE, Git/GitHub เบื้องต้น `[เสริม]` | **NULLLAB Maker-ESP32-Pro** (มีชิปขับมอเตอร์ SS6625E 4 ช่องในตัว, ช่อง PH2.0/GH1.25, ช่อง Servo 4 ช่อง, ไฟเลี้ยง 6–16V) + **Red 2WD Aluminum Smart Robot Car Chassis Kit** (โครงอะลูมิเนียม, มอเตอร์ DC 4.5–6V×2, ล้อ 60mm×2, ล้ออิสระ, รางถ่าน 4×AA) + เซนเซอร์เสริม (Ultrasonic HC-SR04, IR Line Tracking) + สาย PH2.0/แบต Li-ion 2S `[เสริม]` |
@@ -51,11 +51,12 @@
 
 | ลำดับ | ชื่อชุดเรียนรู้ | วิชา / ชั้นที่ใช้ | อุปกรณ์ในชุด |
 | :---: | :--- | :--- | :--- |
-| **1** | **UP SKILL SparkLab: Circuit & Sensor Kit** | วงจรไฟฟ้า (ม.4/1) | Keyestudio KS5012 ESP32 Learning Kit Basic Edition (ESP32, Breadboard 830, สายจัมเปอร์, LED 5 สี+RGB, ตัวต้านทาน, ปุ่มกด, Potentiometer, Buzzer, Tilt, LDR, Flame, Thermistor) + มัลติมิเตอร์ + สาย USB สำรอง |
-| **2** | **UP SKILL TinyAI Orb: Edge & Gesture Kit** | Prompt Engineer (ม.4/1) · Machine Learning (ม.4/2) · Deep Learning (ม.5/1) | Waveshare ESP32-S3-Touch-LCD-1.28 (จอสัมผัสวงกลม 1.28", QMI8658 6-axis IMU) + สาย USB-C Data |
-| **3** | **UP SKILL RoboDrive Pro: 2WD AI Rover Kit** | Robotic Engineer (ม.4/2) | NULLLAB Maker-ESP32-Pro (ไดรเวอร์มอเตอร์ SS6625E ในตัว) + Red 2WD Aluminum Smart Robot Car Chassis Kit + Ultrasonic HC-SR04 + IR Line Tracking + สาย PH2.0 + แบตเตอรี่ Li-ion 2S (7.4V) |
-| **4** | **UP SKILL VisionAct: Smart Vision & Control Kit** | Computer Vision (ม.5/1) | เว็บแคม + ชุด Arduino ควบคุมอุปกรณ์ภายนอก (Arduino Uno R3/Nano, สาย USB, Breadboard, สายจัมเปอร์, Servo SG90, Relay 5V, LED+220Ω, Buzzer, แหล่งจ่ายไฟ 5V) |
-| **5** | **UP SKILL NexCore P4: AIoT & Edge Vision Hub** | AIoT (ม.5/2) · ต่อยอด Capstone (ม.6/1) | Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5 + กล้อง OV5647 (MIPI-CSI) + เซนเซอร์ 3.3V/I2C (SHT30/BME280, BH1750, SGP30/CCS811, PIR AM312, Capacitive Soil Moisture, DS18B20) + Relay 3.3V / ปั๊มน้ำ / พัดลม + แบต Li-Po 3.7V MX1.25 |
+| **1** | **UP SKILL PromptSpark: ESP32-S3 Starter Kit** | Prompt Engineer (ม.4/1) | ESP32-S3 DevKit + LED + ตัวต้านทาน + Breadboard + สายจัมเปอร์ + สาย USB-C |
+| **2** | **UP SKILL SparkLab: Circuit & Sensor Kit** | วงจรไฟฟ้า (ม.4/1) | Keyestudio KS5012 ESP32 Learning Kit Basic Edition (ESP32, Breadboard 830, สายจัมเปอร์, LED 5 สี+RGB, ตัวต้านทาน, ปุ่มกด, Potentiometer, Buzzer, Tilt, LDR, Flame, Thermistor) + มัลติมิเตอร์ + สาย USB สำรอง |
+| **3** | **UP SKILL TinyAI Orb: Edge & Gesture Kit** | Machine Learning (ม.4/2) · Deep Learning (ม.5/1) | Waveshare ESP32-S3-Touch-LCD-1.28 (จอสัมผัสวงกลม 1.28", QMI8658 6-axis IMU) + สาย USB-C Data |
+| **4** | **UP SKILL RoboDrive Pro: 2WD AI Rover Kit** | Robotic Engineer (ม.4/2) | NULLLAB Maker-ESP32-Pro (ไดรเวอร์มอเตอร์ SS6625E ในตัว) + Red 2WD Aluminum Smart Robot Car Chassis Kit + Ultrasonic HC-SR04 + IR Line Tracking + สาย PH2.0 + แบตเตอรี่ Li-ion 2S (7.4V) |
+| **5** | **UP SKILL VisionAct: Smart Vision & Control Kit** | Computer Vision (ม.5/1) | เว็บแคม + ชุด Arduino ควบคุมอุปกรณ์ภายนอก (Arduino Uno R3/Nano, สาย USB, Breadboard, สายจัมเปอร์, Servo SG90, Relay 5V, LED+220Ω, Buzzer, แหล่งจ่ายไฟ 5V) |
+| **6** | **UP SKILL NexCore P4: AIoT & Edge Vision Hub** | AIoT (ม.5/2) · ต่อยอด Capstone (ม.6/1) | Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5 + กล้อง OV5647 (MIPI-CSI) + เซนเซอร์ 3.3V/I2C (SHT30/BME280, BH1750, SGP30/CCS811, PIR AM312, Capacitive Soil Moisture, DS18B20) + Relay 3.3V / ปั๊มน้ำ / พัดลม + แบต Li-Po 3.7V MX1.25 |
 
 ---
 
