@@ -47,7 +47,19 @@
 
 ---
 
-## 3. คำแนะนำเชิงเทคนิคและเซนเซอร์ที่เข้ากันได้ (Compatibility Guide)
+## 3. สรุปชุดเรียนรู้ (UP SKILL Learning Kits)
+
+| ลำดับ | ชื่อชุดเรียนรู้ | วิชา / ชั้นที่ใช้ | อุปกรณ์ในชุด |
+| :---: | :--- | :--- | :--- |
+| **1** | **UP SKILL SparkLab: Circuit & Sensor Kit** | วงจรไฟฟ้า (ม.4/1) | Keyestudio KS5012 ESP32 Learning Kit Basic Edition (ESP32, Breadboard 830, สายจัมเปอร์, LED 5 สี+RGB, ตัวต้านทาน, ปุ่มกด, Potentiometer, Buzzer, Tilt, LDR, Flame, Thermistor) + มัลติมิเตอร์ + สาย USB สำรอง |
+| **2** | **UP SKILL TinyAI Orb: Edge & Gesture Kit** | Prompt Engineer (ม.4/1) · Machine Learning (ม.4/2) · Deep Learning (ม.5/1) | Waveshare ESP32-S3-Touch-LCD-1.28 (จอสัมผัสวงกลม 1.28", QMI8658 6-axis IMU) + สาย USB-C Data |
+| **3** | **UP SKILL RoboDrive Pro: 2WD AI Rover Kit** | Robotic Engineer (ม.4/2) | NULLLAB Maker-ESP32-Pro (ไดรเวอร์มอเตอร์ SS6625E ในตัว) + Red 2WD Aluminum Smart Robot Car Chassis Kit + Ultrasonic HC-SR04 + IR Line Tracking + สาย PH2.0 + แบตเตอรี่ Li-ion 2S (7.4V) |
+| **4** | **UP SKILL VisionAct: Smart Vision & Control Kit** | Computer Vision (ม.5/1) | เว็บแคม + ชุด Arduino ควบคุมอุปกรณ์ภายนอก (Arduino Uno R3/Nano, สาย USB, Breadboard, สายจัมเปอร์, Servo SG90, Relay 5V, LED+220Ω, Buzzer, แหล่งจ่ายไฟ 5V) |
+| **5** | **UP SKILL NexCore P4: AIoT & Edge Vision Hub** | AIoT (ม.5/2) · ต่อยอด Capstone (ม.6/1) | Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5 + กล้อง OV5647 (MIPI-CSI) + เซนเซอร์ 3.3V/I2C (SHT30/BME280, BH1750, SGP30/CCS811, PIR AM312, Capacitive Soil Moisture, DS18B20) + Relay 3.3V / ปั๊มน้ำ / พัดลม + แบต Li-Po 3.7V MX1.25 |
+
+---
+
+## 4. คำแนะนำเชิงเทคนิคและเซนเซอร์ที่เข้ากันได้ (Compatibility Guide)
 
 ### ก. วิชา วงจรไฟฟ้า (ม.4/1): Keyestudio KS5012
 - **จุดแข็ง:** อุปกรณ์พื้นฐานครบมากสำหรับสอนกฎของโอห์ม, Breadboard, LED, ปุ่มกด, Buzzer, LDR และ Thermistor (ไม่ต้องซื้อแยก)

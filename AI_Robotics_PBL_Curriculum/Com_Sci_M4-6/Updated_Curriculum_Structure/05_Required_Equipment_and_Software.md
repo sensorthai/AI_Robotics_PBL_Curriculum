@@ -42,3 +42,12 @@
 | **เทอม 1** | **I30202 การสื่อสารและนำเสนอ (พัฒนานวัตกรรมซอฟต์แวร์)** | **GitHub (Web)**, **Google Workspace (Web)**, **Canva / Gamma (Web Startup Pitch Deck)** | คอมพิวเตอร์, อุปกรณ์สาธิตโครงงานซอฟต์แวร์ |
 | **เทอม 1** | **ว33289 นวัตกรรมและเทคโนโลยีในยุคดิจิทัล** | **Google AI Studio (Gemini API)**, **GitHub Actions (DevOps CI/CD)**, **Docker / Play with Docker (Web)** / **Cloud Run**, **Firebase / Supabase**, **n8n Cloud / Make** | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **เทอม 2** | **ว33290 โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก** | **Photopea (Web)**, **Canva (Web)**, **Figma (Web)**, **Framer / Notion / Google Sites (Web Portfolio)** | คอมพิวเตอร์ 1 เครื่องต่อคน (จอสีมาตรฐาน) |
+
+---
+
+## 3. สรุปชุดเรียนรู้ (UP SKILL Learning Kits)
+
+| ลำดับ | ชื่อชุดเรียนรู้ | วิชา / ชั้นที่ใช้ | อุปกรณ์ในชุด |
+| :---: | :--- | :--- | :--- |
+| **1** | **UP SKILL CodeSense IoT: Smart Device Kit** | การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ (ม.4/2) | Keyestudio KS5020 IoT Learning Kit for ESP32 (ESP32 PLUS, Breadboard 830, จอ OLED/7-Segment/8x8 Dot Matrix, LED/RGB, Buzzer, Servo, Stepper, DC Fan, เซนเซอร์ Ultrasonic, DHT11, LM35, LDR, Flame, Sound, PIR, Keypad 4x4, IR Remote, RFID) |
+| **2** | **UP SKILL NetLab: Network & Security Demo Kit** *(อุปกรณ์สาธิตประจำห้อง)* | ระบบเครือข่ายและความปลอดภัยทางเทคโนโลยี (ม.5/1) | Router / Managed Switch สำหรับสาธิตการทำงานของระบบเครือข่ายและแล็บ Packet Analysis (1 ชุดต่อห้องปฏิบัติการ) |
