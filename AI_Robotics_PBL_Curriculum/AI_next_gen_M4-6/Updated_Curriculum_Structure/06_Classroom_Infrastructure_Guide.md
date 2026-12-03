@@ -20,10 +20,10 @@
 
 ## 2. การบริหารจัดการชุดอุปกรณ์ (1 ชุดต่อผู้เรียน 2 คน + อะไหล่สำรอง 10–15%)
 - แยกกล่องพลาสติกใสมีฝาล็อกและ QR Code Checklist ประจำชุดตามรายวิชา:
-  - ม.4/1: **Keyestudio KS5012** + มัลติมิเตอร์ (วิชาวงจรไฟฟ้า) และ **ESP32-S3 DevKit + LED + Breadboard + USB-C** (วิชา Prompt Engineer)
-  - ม.4/2–ม.5/1: **Waveshare ESP32-S3-Touch-LCD-1.28** (ใช้ต่อเนื่อง ม.4/2 ML → ม.5/1 DL) และ **NULLLAB Maker-ESP32-Pro + Red 2WD Aluminum Chassis** (Robotic Engineer)
-  - ม.5/1: **ชุด Arduino Uno/Nano + Servo/Relay/LED/Buzzer** (Computer Vision → Arduino)
-  - ม.5/2: **Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5 + กล้อง OV5647 + เซนเซอร์ 3.3V/I2C**
+  - ม.4/1: **UP SKILL SparkLab: Circuit & Sensor Kit** (วงจรไฟฟ้า) และ **UP SKILL PromptSpark: ESP32-S3 Starter Kit** (Prompt Engineer)
+  - ม.4/2–ม.5/1: **UP SKILL TinyAI Orb: Edge & Gesture Kit** (ใช้ต่อเนื่อง ม.4/2 ML → ม.5/1 DL) และ **UP SKILL RoboDrive Pro: 2WD AI Rover Kit** (Robotic Engineer)
+  - ม.5/1: **UP SKILL VisionAct: Smart Vision & Control Kit** (Computer Vision)
+  - ม.5/2: **UP SKILL NexCore P4: AIoT & Edge Vision Hub** (AIoT & ต่อยอด Capstone)
 - แนะนำให้มี **ผู้ช่วยสอน 1 คนต่อห้อง** ในภาคเรียนที่ใช้ฮาร์ดแวร์หนัก (ม.4/1 วงจรไฟฟ้า, ม.4/2 หุ่นยนต์, ม.5/2 AIoT, ม.6 Capstone)
 
 ---

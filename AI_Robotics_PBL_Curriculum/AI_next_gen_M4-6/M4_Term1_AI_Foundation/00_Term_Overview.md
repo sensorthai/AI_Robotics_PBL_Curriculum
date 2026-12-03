@@ -8,9 +8,9 @@
 
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | เครื่องมือและอุปกรณ์หลัก | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
-| 1 | **ว31285** | **Prompt Engineer** | ครู WSA | 40 ชม. / 1.0 นก. | แชตบอต AI (ChatGPT/Gemini/Claude), Canva AI/Gamma/Suno/Runway, **ESP32-S3 DevKit + LED + Breadboard + สาย USB-C**, Wokwi/Arduino IDE | [01_Prompt_Engineer_40h.md](01_Prompt_Engineer_40h.md) |
+| 1 | **ว31285** | **Prompt Engineer** | ครู WSA | 40 ชม. / 1.0 นก. | แชตบอต AI (ChatGPT/Gemini/Claude), Canva AI/Gamma/Suno/Runway, **UP SKILL PromptSpark: ESP32-S3 Starter Kit**, Wokwi/Arduino IDE | [01_Prompt_Engineer_40h.md](01_Prompt_Engineer_40h.md) |
 | 2 | **ว** *(รอฝ่ายวิชาการ)* | **Python for AI** | ครู WT (**ครูอริสา**) | 40 ชม. / 1.0 นก. | Google Colab (Python 3), Google Sheets / ไฟล์ CSV, `pandas`, `matplotlib` | [02_Python_for_AI_40h.md](02_Python_for_AI_40h.md) |
-| 3 | **ง** *(รอฝ่ายวิชาการ)* | **วงจรไฟฟ้า** | ครู WT (**การงานอาชีพ**) | 40 ชม. / 1.0 นก. | **Keyestudio KS5012 ESP32 Learning Kit**, มัลติมิเตอร์ดิจิทัล, Tinkercad Circuits, Arduino IDE / Thonny IDE | [03_Electrical_Circuits_40h.md](03_Electrical_Circuits_40h.md) |
+| 3 | **ง** *(รอฝ่ายวิชาการ)* | **วงจรไฟฟ้า** | ครู WT (**การงานอาชีพ**) | 40 ชม. / 1.0 นก. | **UP SKILL SparkLab: Circuit & Sensor Kit**, Tinkercad Circuits, Arduino IDE / Thonny IDE | [03_Electrical_Circuits_40h.md](03_Electrical_Circuits_40h.md) |
 
 ---
 

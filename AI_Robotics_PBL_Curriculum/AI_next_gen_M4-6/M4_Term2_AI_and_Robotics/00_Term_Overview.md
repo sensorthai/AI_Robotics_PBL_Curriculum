@@ -8,8 +8,8 @@
 
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | เครื่องมือและอุปกรณ์หลัก | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
-| 1 | **ว** *(รอฝ่ายวิชาการ)* | **Robotic Engineer** | ครู WSA | 40 ชม. / 1.0 นก. | **NULLLAB Maker-ESP32-Pro** (มีไดรเวอร์มอเตอร์ SS6625E ในตัว), **Red 2WD Aluminum Smart Robot Car Chassis Kit**, เซนเซอร์ Ultrasonic / IR Line Tracking, Servo, แบตเตอรี่ Li-ion 2S, Thonny IDE (MicroPython) | [01_Robotic_Engineer_40h.md](01_Robotic_Engineer_40h.md) |
-| 2 | **ว** *(รอฝ่ายวิชาการ)* | **Machine Learning** | ครู WSA *(คู่ขนาน Data Literacy)* | 40 ชม. / 1.0 นก. | Google Teachable Machine, Google Colab (`scikit-learn`, `pandas`, `joblib`), **Waveshare ESP32-S3-Touch-LCD-1.28** (QMI8658 6-axis IMU & จอสัมผัสวงกลม) | [02_Machine_Learning_40h.md](02_Machine_Learning_40h.md) |
+| 1 | **ว** *(รอฝ่ายวิชาการ)* | **Robotic Engineer** | ครู WSA | 40 ชม. / 1.0 นก. | **UP SKILL RoboDrive Pro: 2WD AI Rover Kit**, Thonny IDE (MicroPython) | [01_Robotic_Engineer_40h.md](01_Robotic_Engineer_40h.md) |
+| 2 | **ว** *(รอฝ่ายวิชาการ)* | **Machine Learning** | ครู WSA *(คู่ขนาน Data Literacy)* | 40 ชม. / 1.0 นก. | Google Teachable Machine, Google Colab (`scikit-learn`, `pandas`, `joblib`), **UP SKILL TinyAI Orb: Edge & Gesture Kit** | [02_Machine_Learning_40h.md](02_Machine_Learning_40h.md) |
 | 3 | **ว** *(รอฝ่ายวิชาการ)* | **Data Literacy** | ครู WT (**ครูเหมัน**) *(คู่ขนาน ML)* | 40 ชม. / 1.0 นก. | Google Sheets / Google Forms, CSV, **SQLite Database**, **Python FastAPI**, Telegram/LINE/Discord Webhook | [03_Data_Literacy_40h.md](03_Data_Literacy_40h.md) |
 
 ---

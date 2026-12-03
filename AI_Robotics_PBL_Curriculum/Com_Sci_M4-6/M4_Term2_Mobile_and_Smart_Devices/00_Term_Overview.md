@@ -9,7 +9,7 @@
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | แพลตฟอร์มเว็บเบสและอุปกรณ์หลัก | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
 | 1 | `[รอฝ่ายวิชาการ]` | **การพัฒนาแอพพลิเคชันบนอุปกรณ์พกพา** | ครูประจำ | 40 ชม. / 1.0 นก. | **Google Stitch (`stitch.withgoogle.com`)**, **MIT App Inventor / FlutterFlow / Expo Snack (Web)**, สมาร์ตโฟนทดสอบแอป | [01_Mobile_App_Development_40h.md](01_Mobile_App_Development_40h.md) |
-| 2 | `[รอฝ่ายวิชาการ]` | **การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ** | ครูประจำ | 40 ชม. / 1.0 นก. | **Wokwi (Web Simulator), ViperIDE (WebSerial MicroPython)**, Thonny IDE, **Keyestudio KS5020 IoT Learning Kit for ESP32 (MicroPython)** | [02_Smart_Device_Programming_40h.md](02_Smart_Device_Programming_40h.md) |
+| 2 | `[รอฝ่ายวิชาการ]` | **การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ** | ครูประจำ | 40 ชม. / 1.0 นก. | **Wokwi (Web Simulator), ViperIDE (WebSerial MicroPython)**, Thonny IDE, **UP SKILL CodeSense IoT: Smart Device Kit** | [02_Smart_Device_Programming_40h.md](02_Smart_Device_Programming_40h.md) |
 
 ---
 

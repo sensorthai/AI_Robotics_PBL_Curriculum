@@ -8,8 +8,8 @@
 
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | เครื่องมือและอุปกรณ์หลัก | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
-| 1 | **ว** *(รอฝ่ายวิชาการ)* | **Deep Learning** | ครู WSA | 40 ชม. / 1.0 นก. | Google Colab (GPU), TensorFlow / Keras, TFLite Micro, TensorFlow Playground, **Waveshare ESP32-S3-Touch-LCD-1.28** (MNIST จอสัมผัส & TinyML) `[เสริม]` | [01_Deep_Learning_40h.md](01_Deep_Learning_40h.md) |
-| 2 | **ว** *(รอฝ่ายวิชาการ)* | **Computer Vision & Image Processing** | ครู WSA | 40 ชม. / 1.0 นก. | Google Colab (GPU), OpenCV, Ultralytics YOLO, MobileNet, Streamlit / Gradio, เว็บแคม, **Python `pyserial` + Arduino (Uno/Nano, Servo SG90, Relay 5V, LED, Buzzer)** `[เสริม]` | [02_Computer_Vision_40h.md](02_Computer_Vision_40h.md) |
+| 1 | **ว** *(รอฝ่ายวิชาการ)* | **Deep Learning** | ครู WSA | 40 ชม. / 1.0 นก. | Google Colab (GPU), TensorFlow / Keras, TFLite Micro, TensorFlow Playground, **UP SKILL TinyAI Orb: Edge & Gesture Kit** `[เสริม]` | [01_Deep_Learning_40h.md](01_Deep_Learning_40h.md) |
+| 2 | **ว** *(รอฝ่ายวิชาการ)* | **Computer Vision & Image Processing** | ครู WSA | 40 ชม. / 1.0 นก. | Google Colab (GPU), OpenCV, Ultralytics YOLO, MobileNet, Streamlit / Gradio, **Python `pyserial` + UP SKILL VisionAct: Smart Vision & Control Kit** `[เสริม]` | [02_Computer_Vision_40h.md](02_Computer_Vision_40h.md) |
 
 ---
 

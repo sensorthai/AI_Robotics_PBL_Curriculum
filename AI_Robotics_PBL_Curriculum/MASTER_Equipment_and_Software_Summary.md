@@ -20,17 +20,18 @@
 ## 2. สรุปชุดอุปกรณ์ฮาร์ดแวร์ทั้งหมด (1 ชุดต่อผู้เรียน 2 คน)
 
 ### ก. ฮาร์ดแวร์เฉพาะหลักสูตร `AI_next_gen_M4-6`
-1. **ม.4/1 วงจรไฟฟ้า:** **Keyestudio KS5012 ESP32 Learning Kit Basic Edition** + **มัลติมิเตอร์ดิจิทัล** (จัดหาเพิ่มนอกชุด)
-2. **ม.4/1 Prompt Engineer:** **ESP32-S3 DevKit** + LED + ตัวต้านทาน + Breadboard + สาย USB-C
-3. **ม.4/2 ML + ม.5/1 DL (ใช้ซ้ำ 2 วิชา):** **Waveshare ESP32-S3-Touch-LCD-1.28** (จอสัมผัสวงกลม + QMI8658 6-axis IMU) + สาย USB-C Data
-3. **ม.4/2 Robotic Engineer:** **NULLLAB Maker-ESP32-Pro** (ชิปขับมอเตอร์ SS6625E ในตัว) + **Red 2WD Aluminum Smart Robot Car Chassis Kit** + เซนเซอร์ Ultrasonic (HC-SR04) / IR Line Tracking + สาย PH2.0 + แบตเตอรี่ Li-ion 2S
-4. **ม.5/1 Computer Vision → Arduino:** **Arduino Uno R3/Nano** + Breadboard + สายจัมเปอร์ + **Servo SG90** + **Relay 5V** + LED/220Ω + Active Buzzer + Adapter 5V 2A + เว็บแคม USB *(ถ้าคอมพ์ยังไม่มี)*
-5. **ม.5/2 AIoT:** **Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5** + กล้อง **OV5647 (MIPI-CSI)** + เซนเซอร์ **3.3V/I2C** (SHT30/BME280, BH1750, SGP30, Capacitive Soil Moisture, PIR AM312) + Relay 3.3V Optocoupler + ปั๊มน้ำ/พัดลม + แบต Li-Po 3.7V MX1.25
-6. **ม.6/1–6/2 Capstone Project (อุปกรณ์กลาง):** Raspberry Pi 5 (8GB) / Jetson Orin Nano + กล้อง IP/USB + LiPo 3S (3–5 ชุดกลางต่อห้อง)
+1. **ม.4/1 วงจรไฟฟ้า:** **UP SKILL SparkLab: Circuit & Sensor Kit**
+2. **ม.4/1 Prompt Engineer:** **UP SKILL PromptSpark: ESP32-S3 Starter Kit**
+3. **ม.4/2 ML + ม.5/1 DL (ใช้ซ้ำ 2 วิชา):** **UP SKILL TinyAI Orb: Edge & Gesture Kit**
+4. **ม.4/2 Robotic Engineer:** **UP SKILL RoboDrive Pro: 2WD AI Rover Kit**
+5. **ม.5/1 Computer Vision → Arduino:** **UP SKILL VisionAct: Smart Vision & Control Kit**
+6. **ม.5/2 AIoT (ต่อยอด Capstone ม.6/1):** **UP SKILL NexCore P4: AIoT & Edge Vision Hub**
+7. **ม.6/1–6/2 Capstone Project (อุปกรณ์กลาง):** Raspberry Pi 5 (8GB) / Jetson Orin Nano + กล้อง IP/USB + LiPo 3S (3–5 ชุดกลางต่อห้อง)
 
 ### ข. ฮาร์ดแวร์เฉพาะหลักสูตร `Com_Sci_M4-6`
-1. **ม.4/2 การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ:** **Keyestudio KS5020 IoT Learning Kit for ESP32** (ESP32 PLUS, Breadboard 830, จอ OLED/7-Segment/8x8 Dot Matrix, 74HC595, Servo, Stepper, DC Fan, เซนเซอร์ Ultrasonic/DHT11/LM35/LDR/Flame/Sound/PIR, 4x4 Keypad, IR Remote, RFID)
-2. **ม.4/2 การพัฒนาแอพฯ บนอุปกรณ์พกพา:** สมาร์ตโฟน Android/iOS สำหรับทดสอบติดตั้งแอปจริง
+1. **ม.4/2 การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ:** **UP SKILL CodeSense IoT: Smart Device Kit**
+2. **ม.5/1 ระบบเครือข่ายและความปลอดภัยฯ:** **UP SKILL NetLab: Network & Security Demo Kit** *(อุปกรณ์สาธิตประจำห้อง)*
+3. **ม.4/2 การพัฒนาแอพฯ บนอุปกรณ์พกพา:** สมาร์ตโฟน Android/iOS สำหรับทดสอบติดตั้งแอปจริง
 
 ---
 

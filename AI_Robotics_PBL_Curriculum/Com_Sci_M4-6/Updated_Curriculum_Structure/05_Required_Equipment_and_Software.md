@@ -20,7 +20,7 @@
 | **เทอม 1** | **การเขียนโปรแกรมคอมพิวเตอร์** | **Google Colab**, **Replit**, **GitHub Codespaces** (Python 3 บนเว็บ) | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **เทอม 1** | **กราฟิกและการออกแบบเพื่อพัฒนาซอฟต์แวร์** | **Figma (Web)**, **Canva (Web)** | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **เทอม 2** | **การพัฒนาแอพพลิเคชันบนอุปกรณ์พกพา** | **Google Stitch (`stitch.withgoogle.com`)**, **MIT App Inventor (Web)** / **FlutterFlow (Web)** / **Expo Snack (Web)** | คอมพิวเตอร์ + สมาร์ตโฟนสำหรับทดสอบแอป (Android/iOS) |
-| **เทอม 2** | **การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ** | **Wokwi (Web ESP32 Simulator)**, **ViperIDE (WebSerial MicroPython IDE)** *(หรือ Thonny IDE สำหรับแฟลชเฟิร์มแวร์ครั้งแรก)* | **Keyestudio KS5020 IoT Learning Kit for ESP32** (ESP32 PLUS, Breadboard 830, จอ OLED/7-Segment/8x8 Dot Matrix, LED/RGB, Buzzer, Servo, Stepper, DC Fan, เซนเซอร์ Ultrasonic, DHT11, LM35, LDR, Flame, Sound, PIR, Keypad 4x4, IR Remote, RFID) |
+| **เทอม 2** | **การเขียนโปรแกรมควบคุมอุปกรณ์อัจฉริยะ** | **Wokwi (Web ESP32 Simulator)**, **ViperIDE (WebSerial MicroPython IDE)** *(หรือ Thonny IDE สำหรับแฟลชเฟิร์มแวร์ครั้งแรก)* | **UP SKILL CodeSense IoT: Smart Device Kit** |
 
 ---
 
@@ -29,7 +29,7 @@
 | ภาคเรียน | รายวิชา (ครูประจำ) | แพลตฟอร์มเว็บเบส (Web-Based Tools — ไม่ต้องติดตั้ง) | ฮาร์ดแวร์ / อุปกรณ์ (Hardware) |
 |---|---|---|---|
 | **เทอม 1** | **ว32293 การจัดการระบบฐานข้อมูล** | **SQLite Online**, **Supabase (Web SQL Editor)**, **dbdiagram.io / draw.io (Web)** | คอมพิวเตอร์ 1 เครื่องต่อคน |
-| **เทอม 1** | **ระบบเครือข่ายและความปลอดภัยทางเทคโนโลยี** | **TryHackMe / PortSwigger Web Academy (Web Labs)**, **Browser DevTools**, **Web Network Simulators** | คอมพิวเตอร์ 1 เครื่องต่อคน (และ Router/Switch สาธิต 1 ชุด) |
+| **เทอม 1** | **ระบบเครือข่ายและความปลอดภัยทางเทคโนโลยี** | **TryHackMe / PortSwigger Web Academy (Web Labs)**, **Browser DevTools**, **Web Network Simulators** | คอมพิวเตอร์ 1 เครื่องต่อคน + **UP SKILL NetLab: Network & Security Demo Kit** |
 | **เทอม 2** | **I30201 การศึกษาค้นคว้าฯ 1 (พัฒนานวัตกรรมซอฟต์แวร์)** | **GitHub + GitHub Projects (Kanban)**, **GitHub Codespaces**, **Figma (Web)** | คอมพิวเตอร์ 1 เครื่องต่อคน |
 | **เทอม 2** | **การพัฒนาเว็บแอปพลิเคชัน** | **StackBlitz / Replit / GitHub Codespaces (Web IDE)**, **GitHub (CI/CD พื้นฐาน)**, **Vercel / Render (Web Deploy)** | คอมพิวเตอร์ 1 เครื่องต่อคน |
 

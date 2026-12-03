@@ -53,7 +53,7 @@
 ## 4. โปรแกรมและแพลตฟอร์มเว็บเบส (Web-Based Platforms)
 
 เพื่อความสะดวกในการเรียนรู้และไม่ต้องติดตั้งโปรแกรมหนักในเครื่อง หลักสูตรเน้นใช้ **แพลตฟอร์มบนเว็บ (Web-Based)** เป็นหลัก:
-- **ม.4:** **Google Colab / Replit** (Python), **Figma / Canva** (UI/UX), **Google Stitch + MIT App Inventor / FlutterFlow / Expo Snack** (AI-Assisted Mobile App), **Wokwi + ViperIDE** (จำลองและเขียน MicroPython บน ESP32 KS5020 ผ่านเว็บเบราว์เซอร์)
+- **ม.4:** **Google Colab / Replit** (Python), **Figma / Canva** (UI/UX), **Google Stitch + MIT App Inventor / FlutterFlow / Expo Snack** (AI-Assisted Mobile App), **Wokwi + ViperIDE** (จำลองและเขียน MicroPython บน **UP SKILL CodeSense IoT: Smart Device Kit** ผ่านเว็บเบราว์เซอร์)
 - **ม.5:** **SQLite Online / Supabase / dbdiagram.io** (Database), **TryHackMe / PortSwigger Web Academy** (Cybersecurity), **GitHub Codespaces / StackBlitz** (Web IDE), **Vercel / Render** (Cloud Deploy & CI/CD เบื้องต้น)
 - **ม.6:** **Google AI Studio** (Gemini API), **GitHub Actions / Play with Docker / Cloud Run** (DevOps & CI/CD), **n8n Cloud / Make** (Automation), **Photopea / Canva / Figma / Framer** (Graphic Design, Startup Pitch Deck & Web Portfolio)
 
