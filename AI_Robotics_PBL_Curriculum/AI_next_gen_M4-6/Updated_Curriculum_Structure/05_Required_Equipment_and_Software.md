@@ -33,7 +33,7 @@
 | **เทอม 1** | **Deep Learning** (ครู WSA) | Google Colab (เปิดใช้งาน GPU), TensorFlow / Keras, TFLite Micro, TensorFlow Playground | คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต (บัญชี Google) + **Waveshare ESP32-S3-Touch-LCD-1.28** (รัน MNIST บนจอสัมผัส & TinyML 1D CNN) `[เสริม]` |
 | **เทอม 1** | **Computer Vision** (ครู WSA) | Google Colab (GPU), OpenCV, Ultralytics YOLO, MobileNet, Streamlit / Gradio, **Python (`pyserial`), Arduino IDE** `[เสริม]` | คอมพิวเตอร์, เว็บแคม / กล้องสมาร์ตโฟน + **ชุด Arduino ควบคุมอุปกรณ์ภายนอก** (Arduino Uno R3/Nano, สาย USB, Breadboard, สายจัมเปอร์, Servo SG90, Relay 5V, LED+220Ω, Buzzer, แหล่งจ่ายไฟ 5V) `[เสริม]` |
 | **เทอม 2** | **AIoT** (ครู WT - ครูสิทธิชัย) | ESP-IDF / Arduino IDE, MQTT Broker (Mosquitto), Node-RED / Blynk / Grafana, Python (`pandas`, TFLite / ESP-DL) | **Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5** (จอสัมผัส 3.5", Wi-Fi 6 + BLE 5 ผ่าน ESP32-C6, ไมค์/ลำโพง, ช่องกล้อง MIPI-CSI, MicroSD, ช่องแบต MX1.25) + กล้อง **OV5647 (MIPI-CSI)** + เซนเซอร์ 3.3V/I2C ที่แนะนำด้านล่าง + รีเลย์ 3.3V / ปั๊มน้ำ / พัดลม |
-| **เทอม 2** | **AI for Business** (ครู WSA) | Google Workspace, Canva, Miro / FigJam `[เสริม]` | คอมพิวเตอร์, อุปกรณ์บันทึกเสียง/จดบันทึกสำหรับสัมภาษณ์ผู้ใช้ |
+| **เทอม 2** | **AI for Business** (ครู WSA) | Google Workspace, Canva, Miro / FigJam `[เสริม]`, **n8n (Self-hosted Docker / n8n Cloud) + Google Gemini API (Credential ครู) + Telegram/Discord** `[เสริม n8n]` | คอมพิวเตอร์, อุปกรณ์บันทึกเสียง/จดบันทึกสำหรับสัมภาษณ์ผู้ใช้ |
 
 ---
 

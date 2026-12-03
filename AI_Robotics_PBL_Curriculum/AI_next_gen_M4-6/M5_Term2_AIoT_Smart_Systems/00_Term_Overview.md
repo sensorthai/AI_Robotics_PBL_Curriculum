@@ -9,7 +9,7 @@
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | ครูผู้สอน | เวลาเรียน / นก. | เครื่องมือและอุปกรณ์หลัก | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
 | 1 | **ว32286** | **AIoT** | ครู WT (**ครูสิทธิชัย**) | 40 ชม. / 1.0 นก. | **Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5** + กล้อง OV5647 (MIPI-CSI) + เซนเซอร์ 3.3V/I2C (SHT30/BME280, BH1750, SGP30, Soil Moisture, PIR AM312) + รีเลย์ 3.3V/ปั๊ม/พัดลม, MQTT, Node-RED/Blynk/Grafana, Python | [01_AIoT_40h.md](01_AIoT_40h.md) |
-| 2 | **ว30286** | **AI for Business** | ครู WSA | 40 ชม. / 1.0 นก. | Google Workspace, Canva, Miro / FigJam `[เสริม]`, แบบฟอร์มสัมภาษณ์ผู้ใช้, ต้นแบบกระดาษ/Wizard-of-Oz | [02_AI_for_Business_40h.md](02_AI_for_Business_40h.md) |
+| 2 | **ว30286** | **AI for Business** | ครู WSA | 40 ชม. / 1.0 นก. | Google Workspace, Canva, Miro / FigJam `[เสริม]`, แบบฟอร์มสัมภาษณ์ผู้ใช้, ต้นแบบกระดาษ/Wizard-of-Oz, **n8n (Workflow Automation) + Google Gemini API** `[เสริม n8n]` | [02_AI_for_Business_40h.md](02_AI_for_Business_40h.md) |
 
 ---
 

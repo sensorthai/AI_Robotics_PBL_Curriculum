@@ -101,19 +101,19 @@
 #### คำอธิบายรายวิชา
 ศึกษาการประยุกต์ใช้ปัญญาประดิษฐ์ในภาคธุรกิจจริง (เกษตร ค้าปลีก บริการ และการศึกษา) การวิเคราะห์แยกแยะปัญหาที่เหมาะสมกับการใช้ AI และปัญหาที่ไม่ควรใช้ AI การออกแบบคุณค่าและโมเดลธุรกิจด้วย Value Proposition Canvas และ Business Model Canvas เบื้องต้น การประเมินต้นทุน-ผลประโยชน์และความคุ้มค่าของต้นแบบ รวมถึงประเด็นจริยธรรมและความเสี่ยงทางธุรกิจของ AI
 
-ฝึกปฏิบัติกระบวนการคิดเชิงออกแบบ (Design Thinking) 5 ขั้นตอน ได้แก่ การทำความเข้าใจผู้ใช้ (Empathize) ผ่านการสัมภาษณ์และสังเกต การนิยามปัญหา (Define: Point of View และ How Might We) การระดมความคิดและคัดเลือกไอเดียด้วยตาราง Impact-Feasibility การสร้างต้นแบบต้นทุนต่ำ (Paper Prototype / Wizard-of-Oz) และทดสอบอย่างรวดเร็ว เพื่อคัดเลือกโจทย์นวัตกรรมที่มีคุณค่าทางธุรกิจสำหรับต่อยอดเป็น Capstone Project ในระดับชั้น ม.6
+ฝึกปฏิบัติกระบวนการคิดเชิงออกแบบ (Design Thinking) 5 ขั้นตอน ได้แก่ การทำความเข้าใจผู้ใช้ (Empathize) ผ่านการสัมภาษณ์และสังเกต การนิยามปัญหา (Define: Point of View และ How Might We) การระดมความคิดและคัดเลือกไอเดียด้วยตาราง Impact-Feasibility การสร้างต้นแบบต้นทุนต่ำ (Paper Prototype / Wizard-of-Oz) **และการสร้างต้นแบบระบบ AI Automation ด้วย n8n เชื่อมต่อ Generative AI แบบ Human-in-the-Loop** `[เสริม n8n]` เพื่อทดสอบกับผู้ใช้จริงอย่างรวดเร็ว และคัดเลือกโจทย์นวัตกรรมที่มีคุณค่าทางธุรกิจสำหรับต่อยอดเป็น Capstone Project ในระดับชั้น ม.6
 
 #### ผลการเรียนรู้
 1. วิเคราะห์กรณีศึกษาการใช้ AI ในธุรกิจและประเมินความเหมาะสมของโจทย์ปัญหาว่าควรใช้ AI หรือไม่
 2. ร่าง Value Proposition Canvas, Business Model Canvas, ตารางต้นทุน-ผลประโยชน์ และวิเคราะห์ความเสี่ยงทางจริยธรรมได้
 3. ประยุกต์ใช้กระบวนการ Design Thinking (Empathize, Define, Ideate) กับกลุ่มผู้ใช้จริงได้อย่างเป็นระบบ
-4. สร้างต้นแบบต้นทุนต่ำ (Low-Fidelity Prototype) และทดสอบแนวคิดเพื่อสรุปเป็นโจทย์เตรียมพร้อมสู่ Capstone Project ได้
+4. สร้างต้นแบบต้นทุนต่ำ (Low-Fidelity Prototype) **และต้นแบบ AI Automation Workflow ด้วย n8n (Human-in-the-Loop)** `[เสริม n8n]` เพื่อทดสอบแนวคิดและสรุปเป็นโจทย์เตรียมพร้อมสู่ Capstone Project ได้
 
 #### โครงสร้างรายวิชา
 | หน่วยที่ | ชื่อหน่วยการเรียนรู้ | ผลการเรียนรู้ข้อที่ | สาระสำคัญ | เวลา (ชม.) | น้ำหนักคะแนน |
 |---|---|---|---|---|---|
 | 1 | AI ในโลกธุรกิจและการเลือกโจทย์ | 1 | กรณีศึกษา 4 ธุรกิจ, AI Fit vs Non-AI Fit, จริยธรรมธุรกิจ | 10 | 20 |
-| 2 | Business Model และความคุ้มค่า | 2 | Value Proposition, Business Model Canvas, ต้นทุน-ผลประโยชน์ | 10 | 25 |
+| 2 | Business Model และความคุ้มค่า | 2 | Value Proposition, Business Model Canvas, ต้นทุน-ผลประโยชน์ | 8 | 25 |
 | 3 | Design Thinking: Empathize & Define | 3 | สัมภาษณ์ผู้ใช้ ≥ 3 คน, POV, How Might We | 10 | 25 |
-| 4 | Ideation & Low-Fidelity Prototyping | 4 | Impact-Feasibility Matrix, ต้นแบบกระดาษ/Wizard-of-Oz, Test | 10 | 30 |
+| 4 | Ideation, Prototyping, AI Automation (n8n) & เตรียมโจทย์ Capstone ม.6 | 4 | Impact-Feasibility Matrix, Paper Prototype, **n8n AI Automation MVP (คาบ 32–34)**, Test | 12 | 30 |
 | **รวม** | | | | **40** | **100** |
