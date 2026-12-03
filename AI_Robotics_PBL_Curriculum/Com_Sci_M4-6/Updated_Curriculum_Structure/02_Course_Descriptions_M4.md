@@ -192,15 +192,15 @@
 **ผู้สอน** ครูประจำ
 
 #### 1. คำอธิบายรายวิชา
-ศึกษาพื้นฐานวงจรอิเล็กทรอนิกส์ ความปลอดภัยทางไฟฟ้า และสถาปัตยกรรมของบอร์ด **ESP32 PLUS** ในชุด **Keyestudio KS5020 IoT Learning Kit** การติดตั้งและใช้งาน **Thonny IDE (ภาษา MicroPython)** ต่อยอดจากภาษา Python การติดตั้งไดรเวอร์ USB-to-Serial (CP2102/CH340) การแฟลชเฟิร์มแวร์ MicroPython และการนำเข้าไลบรารี (`MicroPython_Library`) การควบคุมขาอินพุต-เอาต์พุตแบบดิจิทัล (LED, RGB, ปุ่มกด, Buzzer, 74HC595 และจอแสดงผล OLED / 7-Segment / Dot Matrix) สัญญาณแอนะล็อกและ PWM เพื่อขับเคลื่อนมอเตอร์ (Servo, Stepper, DC Fan) การอ่านค่าจากเซนเซอร์หลากหลายชนิดในชุด KS5020 (Ultrasonic, DHT11, LM35, LDR, Flame, Sound, PIR, Keypad 4x4, IR Remote, RFID) รวมถึงการเชื่อมต่อไร้สายด้วย MicroPython (Wi-Fi / Web Server / Socket)
+ศึกษาพื้นฐานวงจรอิเล็กทรอนิกส์ ความปลอดภัยทางไฟฟ้า และสถาปัตยกรรมของบอร์ด **ESP32 PLUS** ในชุด **Keyestudio UP SKILL CodeSense IoT IoT Learning Kit** การติดตั้งและใช้งาน **Thonny IDE (ภาษา MicroPython)** ต่อยอดจากภาษา Python การติดตั้งไดรเวอร์ USB-to-Serial (CP2102/CH340) การแฟลชเฟิร์มแวร์ MicroPython และการนำเข้าไลบรารี (`MicroPython_Library`) การควบคุมขาอินพุต-เอาต์พุตแบบดิจิทัล (LED, RGB, ปุ่มกด, Buzzer, 74HC595 และจอแสดงผล OLED / 7-Segment / Dot Matrix) สัญญาณแอนะล็อกและ PWM เพื่อขับเคลื่อนมอเตอร์ (Servo, Stepper, DC Fan) การอ่านค่าจากเซนเซอร์หลากหลายชนิดในชุดเรียนรู้ **UP SKILL CodeSense IoT: Smart Device Kit** (Ultrasonic, DHT11, LM35, LDR, Flame, Sound, PIR, Keypad 4x4, IR Remote, RFID) รวมถึงการเชื่อมต่อไร้สายด้วย MicroPython (Wi-Fi / Web Server / Socket)
 
 ปฏิบัติการต่อวงจรบน Breadboard 830 อย่างปลอดภัย เขียนโปรแกรมภาษา MicroPython รับค่าจากเซนเซอร์มาประมวลผล สั่งงานตัวขับเคลื่อนและจอแสดงผล เชื่อมต่อควบคุมผ่านหน้าเว็บหรือเครือข่ายไร้สาย และสร้างต้นแบบอุปกรณ์อัจฉริยะ IoT ที่ทำงานได้จริง
 
 #### 2. ผลการเรียนรู้
 เมื่อจบรายวิชา นักเรียนสามารถ
-1. ติดตั้ง Thonny IDE แฟลชเฟิร์มแวร์ MicroPython นำเข้าไลบรารี และต่อวงจรพื้นฐานบน Breadboard ด้วยชุด KS5020 อย่างปลอดภัยได้
+1. ติดตั้ง Thonny IDE แฟลชเฟิร์มแวร์ MicroPython นำเข้าไลบรารี และต่อวงจรพื้นฐานบน Breadboard ด้วยชุดเรียนรู้ **UP SKILL CodeSense IoT: Smart Device Kit** อย่างปลอดภัยได้
 2. เขียนโปรแกรมภาษา MicroPython ควบคุม Digital I/O, Analog/PWM, จอแสดงผล และมอเตอร์ (Servo/Stepper/DC Fan) ได้
-3. เชื่อมต่อและเขียนโค้ด MicroPython อ่านค่าจากเซนเซอร์ในชุด KS5020 (เช่น Ultrasonic, DHT11, LDR, PIR, Keypad/RFID) ได้
+3. เชื่อมต่อและเขียนโค้ด MicroPython อ่านค่าจากเซนเซอร์ในชุดเรียนรู้ **UP SKILL CodeSense IoT: Smart Device Kit** (เช่น Ultrasonic, DHT11, LDR, PIR, Keypad/RFID) ได้
 4. พัฒนาระบบควบคุมไร้สาย (Wi-Fi / Web Server / Socket) ด้วย MicroPython และสร้างต้นแบบอุปกรณ์อัจฉริยะ IoT ที่ใช้งานได้จริงได้
 
 #### 3. โครงสร้างรายวิชา
@@ -209,7 +209,7 @@
 | :---: | :--- | :---: |
 | 1 | **หน่วยการเรียนรู้ที่ 1: พื้นฐาน ESP32, MicroPython และ Digital I/O/Display**<br>1.1 ความปลอดภัยทางไฟฟ้า, บอร์ด ESP32 PLUS และ Breadboard 830<br>1.2 การจำลองวงจรบน Wokwi, ViperIDE / Thonny IDE และการนำเข้า `MicroPython_Library`<br>1.3 การควบคุม Digital I/O (LED, RGB, ปุ่มกด, Buzzer) และจอ OLED / 7-Segment / Dot Matrix | 8 |
 | 2 | **หน่วยการเรียนรู้ที่ 2: Analog, PWM และการควบคุมมอเตอร์**<br>2.1 การอ่านสัญญาณแอนะล็อก (ADC / Potentiometer)<br>2.2 การสร้างสัญญาณ PWM เพื่อปรับความสว่างและเสียง<br>2.3 การควบคุมมอเตอร์ Servo, Stepper Motor และ DC Fan Motor | 10 |
-| 3 | **หน่วยการเรียนรู้ที่ 3: การอ่านค่าเซนเซอร์และโมดูลอินพุต (KS5020)**<br>3.1 เซนเซอร์สภาพแวดล้อม (Ultrasonic, DHT11, LM35, LDR, Flame, Sound, PIR)<br>3.2 โมดูลป้อนข้อมูลและยืนยันตัวตน (Keypad 4x4, IR Remote, RFID)<br>3.3 การเขียนโค้ด MicroPython ประมวลผลค่าเซนเซอร์ร่วมกับเงื่อนไขควบคุม | 10 |
+| 3 | **หน่วยการเรียนรู้ที่ 3: การอ่านค่าเซนเซอร์และโมดูลอินพุต (UP SKILL CodeSense IoT)**<br>3.1 เซนเซอร์สภาพแวดล้อม (Ultrasonic, DHT11, LM35, LDR, Flame, Sound, PIR)<br>3.2 โมดูลป้อนข้อมูลและยืนยันตัวตน (Keypad 4x4, IR Remote, RFID)<br>3.3 การเขียนโค้ด MicroPython ประมวลผลค่าเซนเซอร์ร่วมกับเงื่อนไขควบคุม | 10 |
 | 4 | **หน่วยการเรียนรู้ที่ 4: IoT ไร้สายด้วย MicroPython และโครงงาน**<br>4.1 การเชื่อมต่อ Wi-Fi และการสร้าง ESP32 Web Server / Socket<br>4.2 การส่งข้อมูลและสั่งงานอุปกรณ์อัจฉริยะผ่านหน้าเว็บ<br>4.3 พัฒนาและนำเสนอโครงงานต้นแบบอุปกรณ์อัจฉริยะ IoT | 10 |
 | | **สอบปลายภาค** | 2 |
 | | **รวม** | **40** |
@@ -223,7 +223,7 @@
 
 #### 5. สื่อ โปรแกรม และอุปกรณ์
 - คอมพิวเตอร์ 1 เครื่องต่อผู้เรียน 1 คน พร้อมอินเทอร์เน็ต
-- อุปกรณ์ปฏิบัติการ: **UP SKILL CodeSense IoT: Smart Device Kit** (Keyestudio KS5020 IoT Learning Kit for ESP32 — 1 ชุดต่อผู้เรียน 2 คน)
+- อุปกรณ์ปฏิบัติการ: **UP SKILL CodeSense IoT: Smart Device Kit**
 - แพลตฟอร์มเว็บเบส: Wokwi (Web ESP32 Simulator), ViperIDE (WebSerial MicroPython IDE) *(ร่วมกับ Thonny IDE สำหรับแฟลชเฟิร์มแวร์ครั้งแรก)*
 - คู่มือ Pinout บอร์ด ESP32 PLUS และไลบรารี `MicroPython_Library`
 

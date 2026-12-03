@@ -105,7 +105,7 @@
 
 #### 5. สื่อ โปรแกรม และอุปกรณ์
 - คอมพิวเตอร์ 1 เครื่องต่อผู้เรียน 1 คน พร้อมอินเทอร์เน็ต
-- อุปกรณ์สาธิตประจำห้อง: **UP SKILL NetLab: Network & Security Demo Kit** (Router / Managed Switch สำหรับสาธิตเครือข่ายและ Packet Analysis)
+- อุปกรณ์สาธิตประจำห้อง: **UP SKILL NetLab: Network & Security Demo Kit**
 - แพลตฟอร์มเว็บเบส: TryHackMe / PortSwigger Web Security Academy (Web Labs), Browser DevTools, Web Network Simulators
 - เอกสารสรุปมาตรฐาน OWASP Top 10 และกฎหมายคุ้มครองข้อมูลส่วนบุคคล (PDPA)
 

@@ -17,7 +17,7 @@
 #### 1. คำอธิบายรายวิชา
 ทบทวนกระบวนการเรียนรู้ของเครื่อง (Machine Learning Workflow) การจำแนกและการทำนายค่าถดถอย (Regression / MAE) การแบ่งชุดข้อมูลฝึก-ตรวจสอบ-ทดสอบ และ Cross-validation ศึกษาแนวคิดการเรียนรู้เชิงลึก (Deep Learning) เซลล์ประสาทเทียม โครงข่ายประสาทหลายชั้น ฟังก์ชันกระตุ้น (Activation) ฟังก์ชันสูญเสีย (Loss) และตัวปรับแต่ง (Optimizer) ในเชิงแนวคิดโดยไม่เน้นคณิตศาสตร์อนุพันธ์เชิงลึก
 
-ปฏิบัติการตั้งค่าสภาพแวดล้อม Google Colab แบบใช้ GPU สร้างและฝึกโมเดลด้วย TensorFlow/Keras (เช่น ชุดข้อมูล MNIST พร้อมต่อยอดให้ **วาดตัวเลขทำนายบนจอสัมผัสวงกลม Waveshare ESP32-S3-Touch-LCD-1.28** `[เสริม]`) อ่านและวิเคราะห์กราฟ Loss/Accuracy แก้ปัญหา Overfitting ด้วย Validation, Dropout, Early Stopping และ Data Augmentation รวมถึงสร้างโครงข่ายประสาทเทียมแบบคอนโวลูชัน (CNN: Convolution, Pooling) การแปลงโมเดลขนาดเล็กเป็น **TFLite Micro (TinyML)** รันบนบอร์ด ESP32-S3 `[เสริม]` และการถ่ายโอนการเรียนรู้ (Transfer Learning) ด้วยโมเดลสำเร็จรูป (MobileNet) กับชุดข้อมูลภาพของตนเอง
+ปฏิบัติการตั้งค่าสภาพแวดล้อม Google Colab แบบใช้ GPU สร้างและฝึกโมเดลด้วย TensorFlow/Keras (เช่น ชุดข้อมูล MNIST พร้อมต่อยอดให้ **วาดตัวเลขทำนายบนจอสัมผัสวงกลม ชุดเรียนรู้ **UP SKILL TinyAI Orb: Edge & Gesture Kit**** `[เสริม]`) อ่านและวิเคราะห์กราฟ Loss/Accuracy แก้ปัญหา Overfitting ด้วย Validation, Dropout, Early Stopping และ Data Augmentation รวมถึงสร้างโครงข่ายประสาทเทียมแบบคอนโวลูชัน (CNN: Convolution, Pooling) การแปลงโมเดลขนาดเล็กเป็น **TFLite Micro (TinyML)** รันบนบอร์ด ESP32-S3 `[เสริม]` และการถ่ายโอนการเรียนรู้ (Transfer Learning) ด้วยโมเดลสำเร็จรูป (MobileNet) กับชุดข้อมูลภาพของตนเอง
 
 #### 2. ผลการเรียนรู้
 เมื่อจบรายวิชา นักเรียนสามารถ
@@ -48,7 +48,7 @@
 - คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต (บัญชี Google)
 - Google Colab (เปิดใช้งาน GPU)
 - TensorFlow / Keras, TFLite Micro, TensorFlow Playground
-- ชุดเรียนรู้ **UP SKILL TinyAI Orb: Edge & Gesture Kit** `[เสริม]` (Waveshare ESP32-S3-Touch-LCD-1.28 จอสัมผัสวงกลม 1.28", QMI8658 6-axis IMU + สาย USB-C Data)
+- ชุดเรียนรู้ **UP SKILL TinyAI Orb: Edge & Gesture Kit** `[เสริม]`
 
 #### 6. การวัดและประเมินผล
 
@@ -105,7 +105,7 @@
 - คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต
 - Google Colab (GPU), OpenCV, Ultralytics YOLO, MobileNet, Streamlit / Gradio
 - Python (`pyserial`), Arduino IDE `[เสริม]`
-- ชุดเรียนรู้ **UP SKILL VisionAct: Smart Vision & Control Kit** `[เสริม]` (เว็บแคม, Arduino Uno R3/Nano, สาย USB, Breadboard, สายจัมเปอร์, Servo SG90, Relay 5V, LED+220Ω, Buzzer, แหล่งจ่ายไฟ 5V)
+- ชุดเรียนรู้ **UP SKILL VisionAct: Smart Vision & Control Kit** `[เสริม]`
 
 #### 6. การวัดและประเมินผล
 
@@ -131,7 +131,7 @@
 **ผู้สอน** ครู WT (ครูสิทธิชัย)
 
 #### 1. คำอธิบายรายวิชา
-ศึกษาสถาปัตยกรรมอินเทอร์เน็ตของสรรพสิ่ง (IoT) ตั้งแต่ระดับอุปกรณ์ เครือข่าย คลาวด์ และแอปพลิเคชัน โดยใช้บอร์ดสมรรถนะสูง **Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5** (สถาปัตยกรรม RISC-V คู่กับ ESP32-C6 รองรับ Wi-Fi 6 / BLE 5 พร้อมจอสัมผัส 3.5 นิ้ว ไมโครโฟน ลำโพง และพอร์ตกล้อง MIPI-CSI) การจัดการขา GPIO และบัส I2C (3.3V) การเชื่อมต่อ Wi-Fi, HTTP และโปรโตคอล MQTT (Publish/Subscribe และ Topic) การสร้างส่วนติดต่อผู้ใช้บนจอสัมผัสและแดชบอร์ดสั่งงานย้อนกลับ (Node-RED / Blynk / Grafana) ความปลอดภัย IoT เบื้องต้น และแนวคิดระบบ AIoT โดยเปรียบเทียบการประมวลผลบน Edge กับ Cloud
+ศึกษาสถาปัตยกรรมอินเทอร์เน็ตของสรรพสิ่ง (IoT) ตั้งแต่ระดับอุปกรณ์ เครือข่าย คลาวด์ และแอปพลิเคชัน โดยใช้บอร์ดสมรรถนะสูง **ชุดเรียนรู้ **UP SKILL NexCore P4: AIoT & Edge Vision Hub**** (สถาปัตยกรรม RISC-V คู่กับ ESP32-C6 รองรับ Wi-Fi 6 / BLE 5 พร้อมจอสัมผัส 3.5 นิ้ว ไมโครโฟน ลำโพง และพอร์ตกล้อง MIPI-CSI) การจัดการขา GPIO และบัส I2C (3.3V) การเชื่อมต่อ Wi-Fi, HTTP และโปรโตคอล MQTT (Publish/Subscribe และ Topic) การสร้างส่วนติดต่อผู้ใช้บนจอสัมผัสและแดชบอร์ดสั่งงานย้อนกลับ (Node-RED / Blynk / Grafana) ความปลอดภัย IoT เบื้องต้น และแนวคิดระบบ AIoT โดยเปรียบเทียบการประมวลผลบน Edge กับ Cloud
 
 ปฏิบัติการเชื่อมต่อเซนเซอร์แบบ 3.3V/I2C ที่เหมาะสม (เช่น SHT30/BME280, BH1750, SGP30, Capacitive Soil Moisture, PIR AM312 และกล้อง OV5647) บันทึกข้อมูลอนุกรมเวลา (Time-series) ลงฐานข้อมูล เตรียมข้อมูลและสร้างโมเดล Machine Learning ประยุกต์เพื่อทำนายค่าและตรวจจับความผิดปกติ (Anomaly Detection) สั่งงานอุปกรณ์ปลายทางผ่านรีเลย์ 3.3V (ปั๊มน้ำ/พัดลม) พร้อมกลไกความปลอดภัย (Fail-Safe, Reconnect, Watchdog) ประกอบฮาร์ดแวร์พร้อมกล่องหุ้ม และพัฒนาระบบอัจฉริยะครบวงจร (Smart Farm / Smart Classroom / Smart Environment)
 
@@ -163,7 +163,7 @@
 #### 5. สื่อ โปรแกรม และอุปกรณ์
 - คอมพิวเตอร์เชื่อมต่ออินเทอร์เน็ต
 - ESP-IDF / Arduino IDE, MQTT Broker (Mosquitto), Node-RED / Blynk / Grafana, Python (`pandas`, TFLite / ESP-DL)
-- ชุดเรียนรู้ **UP SKILL NexCore P4: AIoT & Edge Vision Hub** (Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5, กล้อง OV5647 MIPI-CSI, เซนเซอร์ 3.3V/I2C เช่น SHT30/BME280, BH1750, SGP30/CCS811, PIR AM312, Capacitive Soil Moisture, DS18B20, Relay 3.3V, ปั๊มน้ำ/พัดลม, แบต Li-Po 3.7V MX1.25)
+- ชุดเรียนรู้ **UP SKILL NexCore P4: AIoT & Edge Vision Hub**
 
 #### 6. การวัดและประเมินผล
 
