@@ -70,7 +70,47 @@
 
 ---
 
-## 5. ตัวชี้วัดความสำเร็จของโครงการ (KPIs)
+## 5. แนวทางจัดสรรผู้สอนและหลักสูตรที่ครูแต่ละวิชาต้องศึกษาเพิ่มเติม (ครบทั้ง 24 รายวิชา)
+
+### ก. หลักสูตร AI Next Gen (13 รายวิชา · 520 ชั่วโมง)
+
+| ลำดับ | รายวิชา (ชั้น/เทอม) | ผู้สอน / คุณสมบัติที่เหมาะสม | หลักสูตรที่ครูต้องศึกษาเพิ่มเติมก่อนสอน (พร้อมเวลาแนะนำ) | Lab / ชุดเรียนรู้ที่ต้องซ้อมก่อนสอน |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | **ว31285 Prompt Engineering** (ม.4/1) | **ครู WSA** *(ถนัด GenAI, สื่อดิจิทัล & พื้นฐาน Arduino)* | • **DeepLearning.AI:** *AI Prompting for Everyone* & *ChatGPT Prompt Engineering for Developers* (~3 ชม.)<br>• **Thai MOOC:** *ปัญญาประดิษฐ์ทางการศึกษา* (~5 ชม.) | ซ้อมต่อ **UP SKILL PromptSpark** (LED + `ArduinoJson` รับค่าจาก LLM) + Wokwi |
+| **2** | **Python for AI** (ม.4/1) | **ครู WT (ครูอริสา)** *(ถนัดวิทย์-คอม / Python)* | • **Thai MOOC:** *ปลดล็อกพลัง AI ด้วยการเขียนโปรแกรมไพทอน* (~10 ชม.)<br>• **freeCodeCamp:** *Scientific Computing with Python* (บทพื้นฐาน + `pandas`/`matplotlib`, ~8 ชม.) | ซ้อม Google Colab + เตรียมไฟล์ CSV ตัวอย่างและแบบฝึกหัด Debug |
+| **3** | **วงจรไฟฟ้า** (ม.4/1) | **ครู WT (การงานอาชีพ)** *(ถนัดไฟฟ้า/อิเล็กทรอนิกส์พื้นฐาน)* | • **Random Nerd Tutorials:** *ESP32 Pinout, Digital I/O, PWM & ADC Guides* (~4 ชม.)<br>• ทบทวนการใช้งาน **Tinkercad Circuits** (~2 ชม.) | ซ้อมวัดค่าด้วย **มัลติมิเตอร์** + ต่อครบทุกโมดูลใน **UP SKILL SparkLab** |
+| **4** | **Robotic Engineer** (ม.4/2) | **ครู WSA** *(ถนัดหุ่นยนต์, MicroPython & ระบบควบคุม)* | • **Random Nerd Tutorials:** *ESP32 MicroPython Motor/PWM & Ultrasonic/IR Guides* (~6 ชม.)<br>• **Coursera (UCI):** *IoT Specialization* (บท Interfacing Hardware, ~4 ชม.) | ซ้อมประกอบ **UP SKILL RoboDrive Pro**, ย้ำหัว PH2.0, ดูแลแบต Li-ion 2S |
+| **5** | **Machine Learning** (ม.4/2) | **ครู WSA** *(สอนคู่ขนาน Data Literacy)* | • **Coursera (DeepLearning.AI):** *Machine Learning Specialization* (คอร์ส 1: Regression/Classification, ~12 ชม.)<br>• **Thai MOOC:** *Data + AI for Communication (NIDA005)* (~6 ชม.) | ซ้อม Teachable Machine + `scikit-learn` + เก็บ IMU จาก **UP SKILL TinyAI Orb** |
+| **6** | **Data Literacy** (ม.4/2) | **ครู WT (ครูเหมัน)** *(สอนคู่ขนาน ML · ถนัดข้อมูล/API)* | • **Thai MOOC:** *Data + AI for Communication* (~6 ชม.)<br>• **freeCodeCamp:** *Relational Database* (SQLite พื้นฐาน) + คู่มือ **FastAPI & Webhook** (~8 ชม.) | ซ้อมเขียน FastAPI `/predict` + ส่งแจ้งเตือน Telegram/Discord Webhook |
+| **7** | **Deep Learning** (ม.5/1) | **ครู WSA** *(สอนคู่ขนาน Computer Vision)* | • **Coursera (DeepLearning.AI):** *Machine Learning Specialization* (คอร์ส 2: Neural Networks & TensorFlow/Keras, ~12 ชม.) | ซ้อม Colab GPU, MobileNet Transfer Learning & Deploy TinyML บน **UP SKILL TinyAI Orb** |
+| **8** | **Computer Vision** (ม.5/1) | **ครู WSA** *(สอนคู่ขนาน Deep Learning)* | • **OpenCV University:** *Free OpenCV Course* (~4 ชม.)<br>• **Ultralytics Academy:** *Computer Vision Foundations (YOLO)* (~4 ชม.) | ซ้อม Gradio/YOLO + `pyserial` เชื่อม **UP SKILL VisionAct** (Arduino + Servo/Relay) |
+| **9** | **ว32286 AIoT** (ม.5/2) | **ครู WT (ครูสิทธิชัย)** *(สอนคู่ขนาน AI for Business)* | • **Coursera (UCI):** *IoT Specialization* (Networking & MQTT, ~8 ชม.)<br>• **Random Nerd Tutorials:** *ESP32 MQTT + I2C Sensors (3.3V)* (~5 ชม.) | ซ้อม **UP SKILL NexCore P4** (ESP32-P4 + กล้อง OV5647 + เซนเซอร์ 3.3V/I2C + MQTT) |
+| **10** | **ว30286 AI for Business** (ม.5/2) | **ครู WSA** *(สอนคู่ขนาน AIoT · ถนัดธุรกิจ & Automation)* | • **n8n Academy:** *Quickstart (QS101)* + *Foundations (N8N101–103)* (~6 ชม.)<br>• ทบทวน **Design Thinking, VPC/BMC & Break-Even** (~4 ชม.) | ซ้อมสร้าง Workflow **n8n + Gemini API + Human-in-the-Loop** + Paper Prototype |
+| **11** | **IS 1: AI Next Gen** (ม.6/1) | **ครู WT (ครูสิทธิชัย)** *(ถนัด AI ยุคใหม่ & โค้ชโครงงาน)* | • **n8n Academy:** *Intro to Agents (AI201)* (~3 ชม.)<br>• **Thai MOOC:** *นวัตกรรมและการประยุกต์ใช้ AI* (~6 ชม.) | ซ้อม Fine-tune/API บน Google Colab GPU + บริหารทีมด้วย GitHub Kanban |
+| **12** | **Capstone Project** (ม.6/1) | **ครู WSA** *(ที่ปรึกษาหลักโครงงานวิศวกรรม/AI)* | • ทบทวน **Git Workflow (Branch/PR), System Integration & UAT** (~4 ชม.)<br>• ความปลอดภัยแบต LiPo และการใช้งาน Raspberry Pi 5 / Jetson | ซ้อมทำ Technical/Code Review + ตรวจความเสถียรของ **UP SKILL NexCore P4** |
+| **13** | **I30202 IS 2: Entrepreneur** (ม.6/2) | **ครู WSA** *(ถนัด Startup, Pitching & Portfolio)* | • **Udemy:** *The Startup Founder's Roadmap: From Zero to Market* (~10.5 ชม. — เน้น JTBD, North Star Metric, Retention, Pitching)<br>• ทบทวน PDPA & Open-Source License | ซ้อมโค้ช Pitch 3 นาที + Mock Panel + ตรวจ Portfolio (GitHub Pages/Sites) |
+
+---
+
+### ข. หลักสูตร Com-Sci (11 รายวิชา · 440 ชั่วโมง · ครูประจำ)
+
+| ลำดับ | รายวิชา (ชั้น/เทอม) | คุณสมบัติครูประจำที่แนะนำ | หลักสูตรที่ครูต้องศึกษาเพิ่มเติมก่อนสอน (พร้อมเวลาแนะนำ) | Lab / แพลตฟอร์มที่ต้องซ้อมก่อนสอน |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | **การเขียนโปรแกรมคอมพิวเตอร์** (ม.4/1) | ครูประจำสายคอมพิวเตอร์ *(เน้นตรรกะ Python)* | • **Thai MOOC:** *ปลดล็อกพลัง AI ด้วยการเขียนโปรแกรมไพทอน* (~10 ชม.)<br>• **freeCodeCamp:** *Scientific Computing with Python* (~8 ชม.) | ซ้อม Google Colab, Replit, GitHub Codespaces + วิธีสอนอ่าน Traceback |
+| **2** | **กราฟิกและการออกแบบซอฟต์แวร์** (ม.4/1) | ครูประจำ *(ถนัด UI/UX & ออกแบบดิจิทัล)* | • **Figma Learn (Official):** *Figma Design for Beginners* (~4 ชม.) | ซ้อม Auto Layout, Components, Interactive Prototype บน Figma (Web) |
+| **3** | **การพัฒนาแอพพลิเคชันบนอุปกรณ์พกพา** (ม.4/2) | ครูประจำ *(ถนัด Mobile UI & Event-Driven)* | • คู่มือ **Google Stitch (`stitch.withgoogle.com`)** & **FlutterFlow / MIT App Inventor Docs** (~6 ชม.) | ซ้อมส่งออกหน้าจอจาก Stitch ไปสร้างแอปจริง + ทดสอบบนมือถือ (QR/APK) |
+| **4** | **ควบคุมอุปกรณ์อัจฉริยะ** (ม.4/2) | ครูประจำ *(ถนัด MicroPython & อิเล็กทรอนิกส์)* | • **Random Nerd Tutorials:** *MicroPython with ESP32* (~6 ชม.) | ซ้อม Wokwi + ViperIDE (WebSerial) กับ **UP SKILL CodeSense IoT** |
+| **5** | **ว32293 การจัดการระบบฐานข้อมูล** (ม.5/1) | ครูประจำ *(ถนัด SQL & ออกแบบข้อมูล)* | • **freeCodeCamp:** *Relational Database Certification* (~12 ชม.) | ซ้อม dbdiagram.io + SQLite Online + Supabase (SQL Editor & RLS เบื้องต้น) |
+| **6** | **ระบบเครือข่ายและความปลอดภัยฯ** (ม.5/1) | ครูประจำ *(ถนัด Network & Cybersecurity)* | • **TryHackMe:** *Pre-Security Path (Free Tier)* (~8 ชม.)<br>• **PortSwigger Web Security Academy:** *SQLi / XSS / CSRF Labs* (~8 ชม.) | ซ้อม Browser DevTools + Sandbox Labs + **UP SKILL NetLab** |
+| **7** | **I30201 IS 1 นวัตกรรมซอฟต์แวร์** (ม.5/2) | ครูประจำ *(สอนคู่ขนานเว็บแอป · ถนัด Agile/Git)* | • **GitHub Skills:** *Introduction to GitHub & GitHub Projects* (~3 ชม.)<br>• ทบทวน System Architecture & API Contract | ซ้อมจัดบอร์ด GitHub Kanban + ตรวจ PR และโค้ชวิจัยปัญหาผู้ใช้ |
+| **8** | **การพัฒนาเว็บแอปพลิเคชัน** (ม.5/2) | ครูประจำ *(สอนคู่ขนาน I30201 · ถนัด Full-Stack)* | • **freeCodeCamp:** *Back End Development and APIs* (~12 ชม.)<br>• คู่มือ Deploy บน **Vercel / Render** (~2 ชม.) | ซ้อม StackBlitz/Codespaces + เชื่อม Supabase + ตั้ง Env Vars & แก้ CORS |
+| **9** | **I30202 การสื่อสารและนำเสนอ** (ม.6/1) | ครูประจำ *(ถนัด UAT, เอกสาร & Pitching)* | • **Udemy:** *The Startup Founder's Roadmap* (เฉพาะบท Pitch Deck & Validation, ~4 ชม.) | ซ้อมจัด UAT + เขียน `README.md` + โค้ช Pitch Deck บน Canva/Gamma |
+| **10** | **ว33289 นวัตกรรมและเทคโนโลยีฯ** (ม.6/1) | ครูประจำ *(ถนัด AI API, Cloud & Automation)* | • **n8n Academy:** *QS101 & AI201* (~4 ชม.)<br>• **Google AI Studio Docs (Gemini API)** & **GitHub Actions/Docker Basics** (~6 ชม.) | ซ้อมเรียก Gemini API (Structured Output) + GitHub Actions CI + Play with Docker |
+| **11** | **ว33290 โปรแกรมคอมพิวเตอร์เพื่องานกราฟิก** (ม.6/2) | ครูประจำ *(ถนัด Branding & Portfolio)* | • **Figma Learn** (Design Systems) + คู่มือ **Photopea & Framer** (~5 ชม.) | ซ้อมทำ Brand Kit, Startup Pitch Deck และ Web Portfolio ยื่น TCAS |
+
+---
+
+## 6. ตัวชี้วัดความสำเร็จของโครงการ (KPIs)
 - ครูผู้สอน **100%** ผ่านการประเมินใน `09_Instructor_Assessment_Tests.md` ด้วยคะแนน **≥ 80%** ก่อนเปิดภาคเรียน
 - มีชุดไฟล์ **Scaffold (Starter Code / Template / ข้อมูลสำรอง)** ครบ **100%** ของรายวิชาก่อนสัปดาห์ที่ 1 ของทุกเทอม
 - นักเรียนในทุกคาบปฏิบัติมีเวลาลงมือทำโครงงานปลายคาบได้จริง **≥ 40% ของเวลาเรียน** โดยมีครูโค้ชและแก้ปัญหาหน้างานได้ทันเวลา
