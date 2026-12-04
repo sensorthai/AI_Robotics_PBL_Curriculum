@@ -6,6 +6,13 @@
 
 ## ภาพรวมการประเมินและเกณฑ์การให้คะแนน (Assessment Overview & Scoring Rubric)
 
+ก่อนเริ่มการทดสอบสมรรถนะทั้ง 3 ส่วน ผู้สอนต้องทำ **ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (Pre-Assessment Self-Rating 1–5)** เพื่อสำรวจความพร้อมรายหัวข้อย่อยและวางแผนการอบรมเสริม (Workshop/Coaching) โดยมีเกณฑ์ระดับคะแนนดังนี้:
+* **1** = ยังไม่มีพื้นฐาน / ต้องอบรมเพิ่มเติมตั้งแต่เริ่มต้น
+* **2** = พอรู้ทฤษฎีเบื้องต้น แต่ยังไม่เคยปฏิบัติจริง
+* **3** = ปฏิบัติตามคู่มือหรือตัวอย่างโค้ด/วงจรได้
+* **4** = สอนและแก้ปัญหาเฉพาะหน้า (Debugging) ให้ผู้เรียนได้
+* **5** = เชี่ยวชาญ สามารถออกแบบโจทย์และสื่อช่วยสอน (Scaffold) เองได้
+
 การประเมินสมรรถนะครูผู้สอนแต่ละรายวิชา มีคะแนนเต็ม **100 คะแนน/วิชา** แบ่งออกเป็น **3 ส่วน** ดังนี้
 
 | ส่วนที่ | องค์ประกอบการประเมิน | คะแนนเต็ม | รายละเอียดและรูปแบบการวัดผล |
@@ -27,6 +34,15 @@
 
 ### รายวิชาที่ 1: ว31285 การออกแบบคำสั่งสำหรับปัญญาประดิษฐ์ (Prompt Engineering)
 *(ม.4/1 · ครู WSA · ชุดเรียนรู้หลัก: `UP SKILL PromptSpark: ESP32-S3 Starter Kit`)*
+
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| พื้นฐาน GenAI / LLM และอาการ Hallucination | | | |
+| โครงสร้าง Prompt 5 องค์ประกอบ (Role, Context, Task, Constraints, Output Format) & Few-Shot / CoT | | | |
+| การออกแบบ Structured JSON Output และสื่อ AI (Image/Audio/Video) | | | |
+| การเชื่อมต่อ JSON ควบคุมฮาร์ดแวร์บน `UP SKILL PromptSpark` (ESP32-S3 + Breadboard LED + `ArduinoJson`) | | | |
+| จริยธรรม AI, PDPA, ลิขสิทธิ์ และการป้องกัน Deepfake / Cyberbullying | | | |
 
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายโครงสร้าง Prompt 5 องค์ประกอบ (Role, Context, Task, Constraints, Output Format) พร้อมยกตัวอย่างการประยุกต์ใช้เทคนิค **Few-Shot Prompting** ร่วมกับ **Structured JSON Output** เพื่อป้องกันอาการ Hallucination เมื่อให้ LLM สร้างคำสั่งควบคุมฮาร์ดแวร์
@@ -56,6 +72,15 @@
 ### รายวิชาที่ 2: Python for AI
 *(ม.4/1 · ครู WT · เครื่องมือหลัก: Google Colab, `pandas`, `matplotlib`)*
 
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| ไวยากรณ์พื้นฐาน Python (ตัวแปร, `if/elif/else`, ลูป, ฟังก์ชัน `def`) | | | |
+| โครงสร้างข้อมูล `list`, `dict` และ `list of dicts` สำหรับงาน AI/Data | | | |
+| การใช้งาน Google Colab และการจัดการไฟล์ CSV ด้วย `pandas` (Missing Values, Filtering, `groupby`) | | | |
+| การสร้างกราฟวิเคราะห์ข้อมูลด้วย `matplotlib` (Labels, Titles, เปรียบเทียบข้อมูล) | | | |
+| กลยุทธ์การสอนเขียนโค้ดยุค AI (Predict-Run-Explain) และแก้ไข Error หน้างาน (`KeyError`, `IndentationError`) | | | |
+
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายความแตกต่างระหว่าง `list` กับ `dict` ใน Python และเหตุใดโครงสร้างแบบ `list of dicts` จึงนิยมใช้เป็นจุดเริ่มต้นก่อนแปลงเป็น `pandas.DataFrame` ในงาน AI/Data
   * **แนวคำตอบ (Answer Key):**
@@ -84,6 +109,15 @@
 
 ### รายวิชาที่ 3: วงจรไฟฟ้า
 *(ม.4/1 · ครู WT · ชุดเรียนรู้หลัก: `UP SKILL SparkLab: Circuit & Sensor Kit`)*
+
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| กฎของโอห์ม (Ohm's Law), การคำนวณตัวต้านทานจำกัดกระแส LED และความปลอดภัยไฟฟ้า | | | |
+| สัญญาณดิจิทัล, PWM (หรี่ไฟ/คุมมอเตอร์) และ ADC (อ่านค่า LDR / Potentiometer) | | | |
+| การจำลองวงจรด้วย Tinkercad Circuits ก่อนลงมือต่อจริง | | | |
+| การต่อวงจรบน Breadboard ด้วยชุด `UP SKILL SparkLab` (RGB LED, Buzzer, Pull-up/Pull-down) | | | |
+| การใช้งานมัลติมิเตอร์ดิจิทัลวัดแรงดัน (V) และความต้านทาน (R) อย่างปลอดภัย | | | |
 
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** หากต้องการต่อ LED สีแดง (แรงดันตกคร่อม $V_f = 2.0\text{V}$, กระแสใช้งาน $I = 15\text{mA}$) เข้ากับขา Digital Output ของไมโครคอนโทรลเลอร์ที่จ่ายไฟ $5\text{V}$ จะต้องคำนวณหาค่าความต้านทานตามกฎของโอห์มอย่างไร และหากนักเรียนลืมใส่ตัวต้านทานจะเกิดผลเสียอย่างไร
@@ -116,6 +150,15 @@
 ### รายวิชาที่ 4: Robotic Engineer
 *(ม.4/2 · ครู WSA · ชุดเรียนรู้หลัก: `UP SKILL RoboDrive Pro: 2WD AI Rover Kit`)*
 
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| หลักการทำงานของวงจร H-Bridge (`SS6625E`) ในการคุมทิศทางและความเร็ว (PWM) มอเตอร์ DC | | | |
+| การประกอบโครงหุ่นยนต์และต่อสายหัวเชื่อมต่อ PH2.0 บนชุด `UP SKILL RoboDrive Pro` | | | |
+| การเขียนโปรแกรม MicroPython บน Thonny IDE ด้วยโครงสร้าง State Machine (`ticks_ms()`) | | | |
+| การเชื่อมต่อเซนเซอร์ Ultrasonic/IR หลบสิ่งกีดขวาง/เดินตามเส้น และ Motor Trim Calibration | | | |
+| มาตรการความปลอดภัยและการดูแลรักษาแบตเตอรี่ Li-ion 2S | | | |
+
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายหลักการทำงานของวงจร **H-Bridge (เช่น ไดรเวอร์ SS6625E)** ในการควบคุมมอเตอร์ DC ทั้งทิศทาง (เดินหน้า/ถอยหลัง/เบรก) และความเร็ว (PWM) รวมถึงเหตุผลที่ห้ามต่อมอเตอร์ตรงเข้ากับขา GPIO ของไมโครคอนโทรลเลอร์
   * **แนวคำตอบ (Answer Key):**
@@ -146,6 +189,15 @@
 ### รายวิชาที่ 5: Machine Learning
 *(ม.4/2 · ครู WSA · คู่ขนาน Data Literacy · ชุดเรียนรู้หลัก: `UP SKILL TinyAI Orb: Edge & Gesture Kit`)*
 
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| แนวคิด Supervised/Unsupervised Learning, Train/Test Split และการป้องกัน Data Leakage | | | |
+| การวิเคราะห์ปัญหา Overfitting / Underfitting และตัวชี้วัด (Confusion Matrix, Precision, Recall) | | | |
+| การเก็บและเตรียมข้อมูลท่าทางจากเซนเซอร์ IMU (`QMI8658`) บนชุด `UP SKILL TinyAI Orb` | | | |
+| การฝึกโมเดล Classification ด้วย `scikit-learn` บน Google Colab และ Export ไฟล์ `.joblib` | | | |
+| การ Deploy โมเดลผ่าน FastAPI (Pydantic BaseModel / Feature Schema) เชื่อมต่อแบบเรียลไทม์ | | | |
+
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายความแตกต่างระหว่าง **Overfitting** และ **Underfitting** พร้อมวิธีสังเกตจากกราฟ/ค่าคะแนน Train vs Test และแนวทางแก้ไขอย่างน้อย 2 วิธี
   * **แนวคำตอบ (Answer Key):**
@@ -173,6 +225,15 @@
 
 ### รายวิชาที่ 6: Data Literacy
 *(ม.4/2 · ครู WT · คู่ขนาน ML · เครื่องมือหลัก: Google Forms/Sheets, Looker Studio, Python `pandas`/`sqlite3`/FastAPI)*
+
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| ประเภทข้อมูล (Nominal, Ordinal, Interval, Ratio) และหลัก Data Governance ("Garbage In, Garbage Out") | | | |
+| การทำความสะอาดข้อมูล (Missing Data, Outliers, Regex/Formatting) ด้วย `pandas` | | | |
+| การสร้าง Dashboard เชิงพรรณนาด้วย Looker Studio | | | |
+| การออกแบบฐานข้อมูลเชิงสัมพันธ์เบื้องต้นด้วย SQLite (`sqlite3`) | | | |
+| การสร้าง REST API ด้วย FastAPI (`uvicorn`) เชื่อมต่อ Webhook (Telegram/Discord/LINE) | | | |
 
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายประเภทของข้อมูล (Nominal, Ordinal, Interval, Ratio / Numerical vs Categorical) และหลักการจัดการ **Outlier และ Missing Data** ก่อนส่งต่อข้อมูลให้ทีม Machine Learning
@@ -210,6 +271,15 @@
 ### รายวิชาที่ 7: Deep Learning
 *(ม.5/1 · ครู WSA · คู่ขนาน CV · ชุดเรียนรู้หลัก: `UP SKILL TinyAI Orb: Edge & Gesture Kit`)*
 
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| โครงสร้าง Neural Network (Activation Function: ReLU/Softmax, Loss Function, Backpropagation) | | | |
+| การสร้างและฝึกโมเดล CNN (TensorFlow/Keras) พร้อม Data Augmentation บน Google Colab (GPU) | | | |
+| เทคนิค Transfer Learning (เช่น MobileNet) และการแปลงโมเดลด้วย Quantization (TFLite Int8) | | | |
+| การ Deploy โมเดล TFLite Micro ลงบน `UP SKILL TinyAI Orb` (ESP32-S3 + หน้าจอสัมผัส 1.28") | | | |
+| การดีบักปัญหาหน่วยความจำ (`kTensorArenaSize` / PSRAM) และ Preprocessing Mismatch หน้างาน | | | |
+
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายบทบาทของ **Activation Function (เช่น ReLU, Softmax)**, **Loss Function** และ **Backpropagation** ในการฝึก Neural Network อย่างกระชับและเข้าใจง่ายสำหรับนักเรียน ม.5
   * **แนวคำตอบ (Answer Key):**
@@ -238,6 +308,15 @@
 
 ### รายวิชาที่ 8: Computer Vision & Image Processing
 *(ม.5/1 · ครู WSA · คู่ขนาน DL · ชุดเรียนรู้หลัก: `UP SKILL VisionAct: Smart Vision & Control Kit`)*
+
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| การประมวลผลภาพดั้งเดิมด้วย OpenCV (Grayscale, Thresholding, Morphological, Edge Detection, BGR vs RGB) | | | |
+| การเตรียม Dataset, การทำ Labeling Quality และ Error Analysis (Class Imbalance, Domain Gap) | | | |
+| การฝึกและใช้งาน Object Detection (Ultralytics YOLO) บน Google Colab (GPU) | | | |
+| การพัฒนาแอปประมวลผลภาพเรียลไทม์ด้วย OpenCV + YOLO + Streamlit / Gradio | | | |
+| การส่งคำสั่งผ่าน `pyserial` ควบคุม Servo/Relay บน `UP SKILL VisionAct` (Debounce & Serial Debugging) | | | |
 
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายความแตกต่างระหว่างการประมวลผลภาพแบบดั้งเดิม (**OpenCV: Grayscale, Thresholding, Morphological, Edge Detection**) กับ **Object Detection (YOLO)** และครูควรแนะนำให้นักเรียนเลือกใช้แบบใดในงานจริง
@@ -270,6 +349,15 @@
 ### รายวิชาที่ 9: ว32286 AIoT
 *(ม.5/2 · ครู WT · คู่ขนาน AI for Business · ชุดเรียนรู้หลัก: `UP SKILL NexCore P4: AIoT & Edge Vision Hub`)*
 
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| สถาปัตยกรรม Edge–Cloud AIoT และมาตรการความปลอดภัยลอจิก 3.3V (ห้ามต่อ 5V ตรง) | | | |
+| การเชื่อมต่อกล้อง MIPI-CSI, เซนเซอร์บัส I2C (`SDA`/`SCL`, I2C Scanner) และ Relay 3.3V บน `UP SKILL NexCore P4` | | | |
+| โปรโตคอล MQTT (Pub/Sub, QoS 0/1/2) และการใช้งาน Broker (Mosquitto) | | | |
+| การเขียนเฟิร์มแวร์ที่เสถียรด้วย Watchdog Timer และ Auto-Reconnect Logic | | | |
+| การแสดงผลบน Node-RED / Grafana และระบบ Time-Series Anomaly Detection สั่งงาน Relay | | | |
+
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายสถาปัตยกรรม **Edge–Cloud AIoT** โดยเปรียบเทียบข้อดีของการประมวลผล AI ที่ Edge (เช่น บน ESP32-P4) เทียบกับการส่งข้อมูลทั้งหมดขึ้น Cloud และอธิบายความสำคัญของระบบไฟลอจิก **3.3V** และบัส **I2C**
   * **แนวคำตอบ (Answer Key):**
@@ -297,6 +385,15 @@
 
 ### รายวิชาที่ 10: ว30286 AI for Business
 *(ม.5/2 · ครู WSA · คู่ขนาน AIoT · เครื่องมือหลัก: n8n + Google Gemini API, BMC, Design Thinking)*
+
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| การประเมิน AI-Fit vs Non-AI Fit และหลัก PDPA / Data Masking ในงานธุรกิจ | | | |
+| การวิเคราะห์ VPC / BMC, Cost-Benefit และจุดคุ้มทุน (Break-Even Point) | | | |
+| กระบวนการ Design Thinking (Empathize → Prototype → User Testing) สำหรับโซลูชัน AI | | | |
+| การสร้าง Workflow อัตโนมัติด้วย `n8n` เชื่อมต่อ Google Gemini API (JSON Mode / Structured Output) | | | |
+| การออกแบบกลไก Human-in-the-Loop (HITL) ร่วมกับ Telegram/Discord และ Google Sheets | | | |
 
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายเกณฑ์ **AI-Fit vs Non-AI Fit** เพื่อประเมินว่าปัญหาธุรกิจใดควรใช้ AI และปัญหาใดควรใช้ซอฟต์แวร์/กฎเกณฑ์ปกติ พร้อมยกตัวอย่างการคำนวณ **Cost-Benefit & Break-Even Point (จุดคุ้มทุน)** เบื้องต้นสำหรับร้านค้าที่ใช้ระบบ AI Automation
@@ -330,6 +427,15 @@
 ### รายวิชาที่ 11: IS 1: AI Next Gen & Professional Skills
 *(ม.6/1 · ครู WT · เครื่องมือหลัก: Google Colab (GPU), Hugging Face / Gemini API, GitHub, Kanban)*
 
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| การเลือกใช้ RAG, AI Agent (Tool Calling) และ Fine-Tuning ให้เหมาะกับโจทย์โครงงาน | | | |
+| การพัฒนาต้นแบบ RAG / Multimodal AI Mini-App บน Google Colab (GPU) ด้วย Gemini API / Hugging Face | | | |
+| การบริหารจัดการโปรเจกต์แบบ Agile ด้วย Kanban Board (Sprint, Definition of Done) | | | |
+| การจัดการ GitHub Repository (`README.md`, `requirements.txt`, `.gitignore`, การป้องกัน API Key รั่วไหล) | | | |
+| การโค้ชจัดทำ Portfolio (TCAS) / LinkedIn จากผลงานจริงในชั้นเรียน | | | |
+
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายความแตกต่างและการเลือกใช้งานระหว่าง **RAG (Retrieval-Augmented Generation)**, **AI Agent (Tool Calling)** และ **Fine-Tuning** เมื่อนักเรียนต้องการทำโครงงาน AI ตอบคำถามข้อมูลระเบียบการของโรงเรียนที่อัปเดตทุกปี
   * **แนวคำตอบ (Answer Key):**
@@ -359,6 +465,15 @@
 ### รายวิชาที่ 12: Capstone Project
 *(ม.6/1 · ครู WSA · เครื่องมือหลัก: Git/GitHub, Kanban, Raspberry Pi 5 / Jetson Orin Nano / `UP SKILL NexCore P4`)*
 
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| การออกแบบ System Architecture และ Interface Contract (API / MQTT / Serial) พร้อมแนวทาง Walking Skeleton | | | |
+| การบริหาร Git Collaboration Workflow (Branch, Pull Request, Merge Conflict, `git revert`, Branch Protection) | | | |
+| การเชื่อมต่อระบบ End-to-End ระหว่าง Edge Hardware (RPi 5 / Jetson / `UP SKILL NexCore P4`) กับ AI/UI/DB | | | |
+| การจัดทำ System Testing & UAT รอบที่ 1 และ Pre-flight Checklist | | | |
+| มาตรการความปลอดภัยแบตเตอรี่ LiPo (BMS, Safe Bag, Kill Switch) และการแยกแหล่งจ่ายไฟ | | | |
+
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายแนวทางการทำ **System Architecture Design** และ **Integration Testing / UAT รอบที่ 1** สำหรับโครงงานบูรณาการ End-to-End (AI + Data + Hardware/AIoT + UI) เพื่อป้องกันปัญหา "ต่างคนต่างทำแล้วเอามาต่อกันไม่ติดตอนสัปดาห์สุดท้าย"
   * **แนวคำตอบ (Answer Key):**
@@ -386,6 +501,15 @@
 
 ### รายวิชาที่ 13: I30202 IS 2: Entrepreneur
 *(ม.6/2 · ครู WSA · เครื่องมือหลัก: Sprint 4–5, JTBD, Lean Canvas, North Star Metric, Pitch Deck 3 นาที)*
+
+#### ส่วนที่ 0: แบบสอบถามความรู้และความพร้อมของผู้สอนรายหัวข้อ (ระดับ 1–5)
+| หัวข้อเรื่อง | ระดับความรู้ (1–5) | ประสบการณ์ / ชิ้นงานที่เคยทำ | ต้องการอบรมเสริม (✓) |
+| :--- | :---: | :--- | :---: |
+| การวิเคราะห์ JTBD (Jobs To Be Done) และ Lean Canvas สำหรับผลิตภัณฑ์ AI | | | |
+| การกำหนด North Star Metric (NSM), Retention, จุดคุ้มทุน และ Co-Founder Charter / Equity Split | | | |
+| การกำกับดูแล Sprint 4–5 (Feature Freeze), UAT รอบที่ 2, `README.md`, IP / Open-Source License / PDPA | | | |
+| การออกแบบ Pitch Deck 3 นาที (Hook → Problem → Solution/Demo → Business Model → Ask) และแผนสำรอง Demo | | | |
+| การจัดทำ Web Portfolio (GitHub Pages / Notion / Google Sites) และเทคนิคการตอบคำถาม Mock Panel | | | |
 
 #### ส่วนที่ 1: ทดสอบความรู้และสถานการณ์ (Knowledge & Scenario — 30 คะแนน)
 * **คำถามที่ 1 (15 คะแนน):** จงอธิบายความเชื่อมโยงระหว่างกรอบแนวคิด **JTBD (Jobs To Be Done)**, **North Star Metric (NSM)** และ **Retention** ในการประเมินความสำเร็จของผลิตภัณฑ์ AI ของนักเรียน (มากกว่าการดูแค่ยอดดาวน์โหลดหรือยอดวิว)
