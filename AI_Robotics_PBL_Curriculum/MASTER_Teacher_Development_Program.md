@@ -1,6 +1,6 @@
-# โครงการพัฒนาครูผู้สอน (Teacher Development & Upskilling Program) — หลักสูตร AI Next Gen และ Com-Sci (ม.4–ม.6)
+# โครงการพัฒนาครูผู้สอน (Teacher Development & Upskilling Program) — ครบทั้ง 3 หลักสูตร (ม.1–ม.6)
 
-> เอกสารฉบับนี้ออกแบบโครงการพัฒนาศักยภาพครูผู้สอน (**ครู WSA**, **ครู WT** และ **ครูประจำ**) โดยอ้างอิงสมรรถนะที่จำเป็นจาก [MASTER_Instructor_Competencies.md](MASTER_Instructor_Competencies.md) และประเมินผลลัพธ์ด้วยเกณฑ์ภาคปฏิบัติใน [09_Instructor_Assessment_Tests.md (AI Next Gen)](AI_next_gen_M4-6/Updated_Curriculum_Structure/09_Instructor_Assessment_Tests.md) และ [09_Instructor_Assessment_Tests.md (Com-Sci)](Com_Sci_M4-6/Updated_Curriculum_Structure/09_Instructor_Assessment_Tests.md)
+> เอกสารฉบับนี้ออกแบบโครงการพัฒนาศักยภาพครูผู้สอน (**ครูประจำ**, **ครู WSA** และ **ครู WT**) ครอบคลุมทั้ง **42 รายวิชา · 1,680 ชั่วโมง** โดยอ้างอิงสมรรถนะที่จำเป็นจาก [MASTER_Instructor_Competencies.md](MASTER_Instructor_Competencies.md) และประเมินผลลัพธ์ด้วยเกณฑ์ภาคปฏิบัติใน [09_Instructor_Assessment_Tests.md (AI Next Gen)](AI_next_gen_M4-6/Updated_Curriculum_Structure/09_Instructor_Assessment_Tests.md) และ [09_Instructor_Assessment_Tests.md (Com-Sci)](Com_Sci_M4-6/Updated_Curriculum_Structure/09_Instructor_Assessment_Tests.md)
 
 ---
 
@@ -62,17 +62,45 @@
 ---
 
 ## 4. แผนการจัดอบรมรายภาคเรียน (Rolling Upskilling Schedule)
-1. **ก่อนเปิด ม.4 เทอม 1:** อบรม DeepLearning.AI Prompting + Thai MOOC Python + Figma Learn + ทดลองใช้ **UP SKILL PromptSpark** และ **UP SKILL SparkLab** (คู่ขนานทั้งสาย AI Next Gen และ Com-Sci)
-2. **ก่อนเปิด ม.4 เทอม 2:** อบรม Random Nerd Tutorials (ESP32 MicroPython) + Coursera ML Specialization + **UP SKILL RoboDrive Pro**, **UP SKILL TinyAI Orb** และ **UP SKILL CodeSense IoT**
-3. **ก่อนเปิด ม.5 เทอม 1:** อบรม OpenCV/Ultralytics Academy + freeCodeCamp Relational DB + TryHackMe/PortSwigger + **UP SKILL VisionAct** และ **UP SKILL NetLab**
-4. **ก่อนเปิด ม.5 เทอม 2:** อบรม **n8n Academy (QS101 + N8N101–103)** + freeCodeCamp Backend/APIs + **UP SKILL NexCore P4 (ESP32-P4 + MQTT + 3.3V/I2C)**
-5. **ก่อนเปิด ม.6:** อบรม n8n AI201 (Agents) + Udemy Startup Founder's Roadmap + ซ้อมจัด Mock Panel และตรวจ Portfolio
+1. **ก่อนเปิด ม.1:** อบรม Scratch (For/While/If-Then) + Microsoft MakeCode + CiRA CORE Studio + ทดลองขับเคลื่อน **UP SKILL Maqueen Explorer Kit** (`DFRobot micro:Maqueen`)
+2. **ก่อนเปิด ม.2:** อบรม C / C++ Programming + อิเล็กทรอนิกส์/มอเตอร์ L298N + Figma/SQLite + ทดลองใช้ **UP SKILL RoboElectronics Lab Kit** และ **UP SKILL RoboRover C++ Kit**
+3. **ก่อนเปิด ม.3:** อบรม Tinkercad 3D / Fusion 360 + Cura/Bambu Studio (3D Printing) + Arduino ESP32 + Blynk IoT + ทดลองใช้ **UP SKILL Warp IoT Board Kit** และ **UP SKILL 3D Maker Studio**
+4. **ก่อนเปิด ม.4 เทอม 1:** อบรม DeepLearning.AI Prompting + Thai MOOC Python + Figma Learn + ทดลองใช้ **UP SKILL PromptSpark** และ **UP SKILL SparkLab** (คู่ขนานทั้งสาย AI Next Gen และ Com-Sci)
+5. **ก่อนเปิด ม.4 เทอม 2:** อบรม Random Nerd Tutorials (ESP32 MicroPython) + Coursera ML Specialization + **UP SKILL RoboDrive Pro**, **UP SKILL TinyAI Orb** และ **UP SKILL CodeSense IoT**
+6. **ก่อนเปิด ม.5 เทอม 1:** อบรม OpenCV/Ultralytics Academy + freeCodeCamp Relational DB + TryHackMe/PortSwigger + **UP SKILL VisionAct** และ **UP SKILL NetLab**
+7. **ก่อนเปิด ม.5 เทอม 2:** อบรม **n8n Academy (QS101 + N8N101–103)** + freeCodeCamp Backend/APIs + **UP SKILL NexCore P4 (ESP32-P4 + MQTT + 3.3V/I2C)**
+8. **ก่อนเปิด ม.6:** อบรม n8n AI201 (Agents) + Udemy Startup Founder's Roadmap + ซ้อมจัด Mock Panel และตรวจ Portfolio
 
 ---
 
-## 5. แนวทางจัดสรรผู้สอนและหลักสูตรที่ครูแต่ละวิชาต้องศึกษาเพิ่มเติม (ครบทั้ง 24 รายวิชา)
+## 5. แนวทางจัดสรรผู้สอนและหลักสูตรที่ครูแต่ละวิชาต้องศึกษาเพิ่มเติม (ครบทั้ง 42 รายวิชา)
 
-### ก. หลักสูตร AI Next Gen (13 รายวิชา · 520 ชั่วโมง)
+### ก. หลักสูตร ICT-AI ระดับมัธยมศึกษาตอนต้น (18 รายวิชา · 720 ชั่วโมง · ครูประจำ / ครูร่วมสอน)
+
+| ลำดับ | รายวิชา (ชั้น/เทอม) | ผู้สอน / คุณสมบัติที่เหมาะสม | หลักสูตรที่ครูต้องศึกษาเพิ่มเติมก่อนสอน (พร้อมเวลาแนะนำ) | Lab / ชุดเรียนรู้ที่ต้องซ้อมก่อนสอน |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | **ว21203 พื้นฐานการเขียนโปรแกรม micro:bit Coding** (ม.1/1) | ครูประจำสายคอมพิวเตอร์/หุ่นยนต์ | • **Microsoft MakeCode micro:bit Tutorials** & **DFRobot Maqueen Wiki** (~4 ชม.) | ซ้อมประกอบและเขียนบล็อกควบคุม **UP SKILL Maqueen Explorer Kit** (Ultrasonic/Line Tracking) |
+| **2** | **ว21206 เทคโนโลยีดิจิทัลกับการแก้ปัญหา 1** (ม.1/1) | ครูประจำสายคอมพิวเตอร์ | • **MIT Scratch Educator Guide** (เน้น Loops `For`/`While`, Conditionals `If-Then` และ Debugging, ~4 ชม.) | ซ้อมสร้างเกม/แอนิเมชันฝึกตรรกะ For/While/If-Then บน `scratch.mit.edu` |
+| **3** | **ว20206 ปัญญาประดิษฐ์กับชีวิตประจำวัน** (ม.1/1) | ครูประจำ *(ถนัด AI Literacy & สื่อดิจิทัล)* | • **Thai MOOC:** *ปัญญาประดิษฐ์ทางการศึกษา* (~5 ชม.) + คู่มือ **Google Teachable Machine** (~2 ชม.) | ซ้อมฝึกโมเดลภาพ/เสียง/ท่าทางบน Teachable Machine + สอนจริยธรรม AI |
+| **4** | **ว21204 การเขียนโปรแกรมควบคุมหุ่นยนต์ 1** (ม.1/2) | ครูประจำสายหุ่นยนต์ | • **DFRobot micro:Maqueen Advanced Projects** (PID เบื้องต้น, Maze Solving, ~4 ชม.) | ซ้อมจัดสนามเส้นดำ/สิ่งกีดขวางและแข่งทำภารกิจด้วย **UP SKILL Maqueen Explorer Kit** |
+| **5** | **ว21205 เทคโนโลยีดิจิทัลรอบตัว 1** (ม.1/2) | ครูประจำ *(ถนัด Digital Literacy & Cloud)* | • **Thai MOOC:** ทักษะดิจิทัลและคลาวด์พื้นฐาน + **Canva for Education** (~4 ชม.) | ซ้อมสร้างสื่อดิจิทัล การทำงานร่วมกันบนคลาวด์ และความปลอดภัยออนไลน์ |
+| **6** | **ว21207 AI for Studio (CiRA CORE) / กราฟิกดีไซน์** (ม.1/2) | ครูประจำ *(ถนัด AI Vision & Graphic)* | • **CiRA CORE Official Tutorials** (No-Code AI Vision, ~6 ชม.) + **Canva/Photopea Basics** (~3 ชม.) | ซ้อมเทรนโมเดลตรวจจับวัตถุใน CiRA CORE Studio + ออกแบบโปสเตอร์/กราฟิก |
+| **7** | **ว22201 C programming พื้นฐาน** (ม.2/1) | ครูประจำสายคอมพิวเตอร์ | • **freeCodeCamp / OnlineGDB C Basics** (ตัวแปร, Loop, Array, Function, ~8 ชม.) | ซ้อมทำโจทย์ Trace Code และแก้ Error/Compile บน **OnlineGDB** |
+| **8** | **ว22203 อิเล็กทรอนิกส์สำหรับหุ่นยนต์** (ม.2/1) | ครูประจำสายไฟฟ้า/อิเล็กทรอนิกส์ | • **Tinkercad Circuits & Arduino Basics** + คู่มือ **L298N Motor Driver & Sensors** (~5 ชม.) | ซ้อมวัดไฟด้วยมัลติมิเตอร์และต่อวงจรบน **UP SKILL RoboElectronics Lab Kit** |
+| **9** | **ว22205 เทคโนโลยีดิจิทัลรอบตัว 2** (ม.2/1) | ครูประจำ *(ถนัด Data & Digital Citizen)* | • **Thai MOOC:** การรู้เท่าทันสื่อดิจิทัล ข้อมูลเบื้องต้น และ PDPA พื้นฐาน (~4 ชม.) | ซ้อมกิจกรรมวิเคราะห์ข้อมูลเบื้องต้นด้วย Spreadsheet และกรณีศึกษา PDPA |
+| **10** | **ว22202 C programming และพื้นฐาน C++** (ม.2/2) | ครูประจำสายคอมพิวเตอร์ | • **C++ Fundamentals & Intro to OOP** (Class/Object/Header สำหรับ Arduino, ~8 ชม.) | ซ้อมเขียนฟังก์ชันและ Class พื้นฐานบน OnlineGDB และ Arduino IDE |
+| **11** | **ว22204 การเขียนโปรแกรมควบคุมหุ่นยนต์ 2** (ม.2/2) | ครูประจำสายหุ่นยนต์/Embedded | • **Arduino C++ Robotics Control** (PWM Speed, Sensor Fusion, ~6 ชม.) | ซ้อมเขียนโค้ด C/C++ ควบคุม **UP SKILL RoboRover C++ Kit** วิ่งอัตโนมัติ |
+| **12** | **ว22206 เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2** (ม.2/2) | ครูประจำ *(ถนัด UI/UX & ข้อมูล)* | • **Figma Learn (Wireframe)** & **SQLite Online Basics** (~5 ชม.) | ซ้อมออกแบบ Wireframe ใน Figma และสร้างฐานข้อมูลจำลองใน SQLite Online |
+| **13** | **ว23203 การออกแบบสามมิติ (3D Modeling)** (ม.3/1) | ครูประจำ *(ถนัด CAD/3D Design)* | • **Tinkercad 3D Classroom** & **Autodesk Fusion 360 Basics** (~6 ชม.) | ซ้อมออกแบบโมเดลเชิงกล/ชิ้นส่วนหุ่นยนต์ที่พร้อมส่งออกไฟล์ `.STL` |
+| **14** | **ว23205 อินเทอร์เน็ตทุกสรรพสิ่ง 1 (IoT 1)** (ม.3/1) | ครูประจำสาย Embedded / IoT | • **คู่มือ Warp IoT Board** + **Random Nerd Tutorials (ESP32 Arduino Basics)** (~6 ชม.) | ซ้อมแฟลชโค้ดอ่านค่าเซนเซอร์และสั่งงาน Relay/OLED บน **UP SKILL Warp IoT Board Kit** |
+| **15** | **ว23207 เทคโนโลยีดิจิทัลรอบตัว 3** (ม.3/1) | ครูประจำ *(ถนัด Cybersecurity & Cloud)* | • **TryHackMe Pre-Security (Intro)** & กฎหมายดิจิทัล/PDPA สำหรับเยาวชน (~4 ชม.) | ซ้อมกิจกรรม Digital Footprint, Password Security และ Phishing Lab |
+| **16** | **ว23204 3D Printing** (ม.3/2) | ครูประจำ *(ต่อยอดจาก ว23203)* | • **UltiMaker Cura / Bambu Studio Slicing Guide** & การดูแลเครื่อง FDM (~4 ชม.) | ซ้อมตั้งค่า Slicer (Infill/Support/Layer) และพิมพ์จริงบน **UP SKILL 3D Maker Studio** |
+| **17** | **ว23206 อินเทอร์เน็ตทุกสรรพสิ่ง 2 (IoT 2)** (ม.3/2) | ครูประจำ *(ต่อยอดจาก ว23205)* | • **Blynk IoT Official Documentation** (Datastream, Dashboard, Automation, ~5 ชม.) | ซ้อมเชื่อม **UP SKILL Warp IoT Board Kit** กับแอป Blynk IoT บน Dedicated 2.4GHz Wi-Fi |
+| **18** | **ว23208 เทคโนโลยีดิจิทัลกับการแก้ปัญหา 3** (ม.3/2) | ครูประจำ *(ที่ปรึกษาโครงงาน ม.3)* | • **Design Thinking & Mini-Capstone Coaching** (~4 ชม.) | ซ้อมโค้ชโครงงานบูรณาการ (3D + IoT/Software) และนำเสนอผลงานปลายเทอม |
+
+---
+
+### ข. หลักสูตร AI Next Gen ระดับมัธยมศึกษาตอนปลาย (13 รายวิชา · 520 ชั่วโมง)
 
 | ลำดับ | รายวิชา (ชั้น/เทอม) | ผู้สอน / คุณสมบัติที่เหมาะสม | หลักสูตรที่ครูต้องศึกษาเพิ่มเติมก่อนสอน (พร้อมเวลาแนะนำ) | Lab / ชุดเรียนรู้ที่ต้องซ้อมก่อนสอน |
 | :---: | :--- | :--- | :--- | :--- |
@@ -92,7 +120,7 @@
 
 ---
 
-### ข. หลักสูตร Com-Sci (11 รายวิชา · 440 ชั่วโมง · ครูประจำ)
+### ค. หลักสูตร Com-Sci ระดับมัธยมศึกษาตอนปลาย (11 รายวิชา · 440 ชั่วโมง · ครูประจำ)
 
 | ลำดับ | รายวิชา (ชั้น/เทอม) | คุณสมบัติครูประจำที่แนะนำ | หลักสูตรที่ครูต้องศึกษาเพิ่มเติมก่อนสอน (พร้อมเวลาแนะนำ) | Lab / แพลตฟอร์มที่ต้องซ้อมก่อนสอน |
 | :---: | :--- | :--- | :--- | :--- |
