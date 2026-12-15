@@ -9,12 +9,12 @@
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | เวลาเรียน / นก. | เครื่องมือและอุปกรณ์หลัก | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :--- | :--- |
 | 1 | **ว21203** | **พื้นฐานการเขียนโปรแกรม micro:bit Coding** | 40 ชม. / 1.0 นก. | **BBC micro:bit + DFRobot micro:Maqueen Lite**, Microsoft MakeCode, Tinkercad | [01_ว21203_Microbit_Coding_40h.md](01_ว21203_Microbit_Coding_40h.md) |
-| 2 | **ว21206** | **เทคโนโลยีดิจิทัลกับการแก้ปัญหา 1** | 40 ชม. / 1.0 นก. | draw.io (Flowchart), Google Forms / Google Sheets, Engineering Design Process | [02_ว21206_Digital_Tech_Problem_Solving1_40h.md](02_ว21206_Digital_Tech_Problem_Solving1_40h.md) |
+| 2 | **ว21206** | **เทคโนโลยีดิจิทัลกับการแก้ปัญหา 1** | 40 ชม. / 1.0 นก. | **Scratch (`scratch.mit.edu`)**, draw.io (Flowchart), พื้นฐาน `For`, `While`, `If-Then` | [02_ว21206_Digital_Tech_Problem_Solving1_40h.md](02_ว21206_Digital_Tech_Problem_Solving1_40h.md) |
 | 3 | **ว20206** | **ปัญญาประดิษฐ์กับชีวิตประจำวัน** | 40 ชม. / 1.0 นก. | Google Teachable Machine (Image/Audio/Pose), AI Literacy & Fact-Checking | [03_ว20206_AI_in_Daily_Life_40h.md](03_ว20206_AI_in_Daily_Life_40h.md) |
 
 ---
 
 ## 2. ความเชื่อมโยงระหว่างทั้ง 3 รายวิชาใน ม.1/1
 1. **`ว21203` micro:bit Coding:** ปูพื้นฐานการเขียนโปรแกรมแบบบล็อก (MakeCode), ตัวแปร, เงื่อนไข, ลูป, เซนเซอร์แสง/อุณหภูมิ และเริ่มควบคุมรถหุ่นยนต์ **DFRobot micro:Maqueen** ก่อนต่อยอดเต็มรูปแบบใน ม.1/2
-2. **`ว21206` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 1:** ฝึกคิดเชิงคำนวณ 4 องค์ประกอบ, การเขียนผังงาน Flowchart และการเก็บข้อมูลแก้ปัญหาจริงในโรงเรียน
+2. **`ว21206` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 1:** ฝึกคิดเชิงคำนวณ ผังงาน Flowchart และพื้นฐานการเขียนโปรแกรมด้วย **Scratch** (`For` / `repeat`, `While` / `repeat until`, `If-Then`) เพื่อสร้างโปรแกรมแก้ปัญหาจริงในชีวิตประจำวัน
 3. **`ว20206` ปัญญาประดิษฐ์กับชีวิตประจำวัน:** ทำความเข้าใจ AI รอบตัว ฝึกสร้างโมเดลจำแนกภาพ/เสียง/ท่าทางด้วย Teachable Machine พร้อมรู้เท่าทัน Deepfake และ PDPA สำหรับวัยรุ่น
