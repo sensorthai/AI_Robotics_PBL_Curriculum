@@ -8,6 +8,6 @@
 
 | ลำดับ | รหัสวิชา | ชื่อรายวิชา | เวลาเรียน / นก. | เครื่องมือและอุปกรณ์หลัก | ไฟล์แผนการสอน (40 คาบ) |
 | :---: | :---: | :--- | :---: | :--- | :--- |
-| 1 | **ว23204** | **เทคโนโลยีการนำเสนอและ 3D Printing** | 40 ชม. / 1.0 นก. | 3D Slicer (Cura/Bambu Studio), เครื่องพิมพ์ 3D (PLA), Canva / Gamma | [01_ว23204_Presentation_and_3D_Printing_40h.md](01_ว23204_Presentation_and_3D_Printing_40h.md) |
+| 1 | **ว23204** | **3D Printing** | 40 ชม. / 1.0 นก. | 3D Slicer (Cura/PrusaSlicer/Bambu Studio), เครื่องพิมพ์ 3D (FDM/PLA) | [01_ว23204_3D_Printing_40h.md](01_ว23204_3D_Printing_40h.md) |
 | 2 | **ว23206** | **อินเทอร์เน็ตทุกสรรพสิ่ง 2 (IoT 2)** | 40 ชม. / 1.0 นก. | **Warp IoT Board (ESP32 Wi-Fi) + Blynk IoT Platform**, Arduino IDE | [02_ว23206_IoT_2_40h.md](02_ว23206_IoT_2_40h.md) |
 | 3 | **ว23208** | **เทคโนโลยีดิจิทัลกับการแก้ปัญหา 3** | 40 ชม. / 1.0 นก. | Design Thinking, บูรณาการ AI/IoT/Software, Portfolio ม.ต้น | [03_ว23208_Digital_Tech_Problem_Solving3_40h.md](03_ว23208_Digital_Tech_Problem_Solving3_40h.md) |

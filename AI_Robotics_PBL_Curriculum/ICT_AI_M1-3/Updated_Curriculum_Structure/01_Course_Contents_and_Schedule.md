@@ -17,9 +17,9 @@
 - **ม.2/2 `ว22206` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2:** 5 Whys/Fishbone, ตารางข้อมูลเชื่อมโยง (Sheets/SQLite Online), User Flow & Figma Interactive Prototype
 
 ## ชั้นมัธยมศึกษาปีที่ 3
-- **ม.3/1 `ว23203` 3D Modeling / การตัดต่อวิดีโอ:** Tinkercad 3D / Fusion 360 ออกแบบชิ้นส่วน & เคส IoT (`.STL`) + Storyboard และตัดต่อวิดีโอ (CapCut/DaVinci Resolve)
+- **ม.3/1 `ว23203` การออกแบบสามมิติ (3D Modeling):** Tinkercad 3D / Fusion 360 / Onshape / Blender, Parametric CAD, Assembly, ชิ้นส่วน/เคส IoT (`.STL`) & Rendering
 - **ม.3/1 `ว23205` IoT 1:** สถาปัตยกรรม IoT, **Warp IoT Board (ESP32)** + Arduino IDE (LED, NeoPixel, Buzzer, Relay 2-Ch, OLED, Potentiometer, DHT22, RFID)
 - **ม.3/1 `ว23207` เทคโนโลยีดิจิทัลรอบตัว 3:** Cloud Computing, GitHub เบื้องต้น, กฎหมาย PDPA/พ.ร.บ.คอมพิวเตอร์, AI Literacy & Digital Portfolio
-- **ม.3/2 `ว23204` เทคโนโลยีการนำเสนอและ 3D Printing:** 3D Slicer (Infill/Support/Layer Height), เครื่องพิมพ์ FDM (PLA), Data Storytelling & Product Pitching 3 นาที
+- **ม.3/2 `ว23204` 3D Printing:** 3D Slicer (Infill/Support/Layer Height), เครื่องพิมพ์ FDM (PLA/PETG), ค่าเผื่อประกอบ, แก้ปัญหาการพิมพ์ & Post-Processing
 - **ม.3/2 `ว23206` IoT 2:** เชื่อมต่อ **Warp IoT Board (ESP32 Wi-Fi)** กับ **Blynk IoT Cloud** (Template, Datastreams, Web/Mobile Dashboard, Automation & Alerts)
 - **ม.3/2 `ว23208` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 3:** M.3 Capstone บูรณาการ AI/Robotics/IoT/3D แก้ปัญหาชุมชน + ทดสอบผู้ใช้จริง + Portfolio 3 ปี

@@ -21,4 +21,4 @@
 ## 3. แพลตฟอร์มและซอฟต์แวร์หลัก
 - **ม.1:** Microsoft MakeCode, Tinkercad Circuits, Google Teachable Machine, **CiRA CORE**, draw.io, Google Workspace, Canva / Photopea
 - **ม.2:** OnlineGDB / Replit (C/C++), Tinkercad Circuits, Wokwi, Arduino IDE, Google Sheets / Looker Studio / SQLite Online, Figma (Web)
-- **ม.3:** Tinkercad 3D / Fusion 360, UltiMaker Cura / Bambu Studio, CapCut / DaVinci Resolve, Arduino IDE, **Blynk IoT Platform**, GitHub / Canva / Google Sites
+- **ม.3:** Tinkercad 3D / Fusion 360 / Onshape / Blender, UltiMaker Cura / PrusaSlicer / Bambu Studio, Arduino IDE, **Blynk IoT Platform**, GitHub / Canva / Google Sites

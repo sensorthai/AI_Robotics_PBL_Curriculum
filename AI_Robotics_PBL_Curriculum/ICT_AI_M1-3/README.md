@@ -40,10 +40,10 @@
 
 ### ชั้นมัธยมศึกษาปีที่ 3 (240 ชม.)
 - **ภาคเรียนที่ 1** — [ภาพรวม ม.3/1](M3_Term1_3D_and_IoT1/00_Term_Overview.md)
-  - [01_ว23203_3D_Modeling_and_Video_Editing_40h.md](M3_Term1_3D_and_IoT1/01_ว23203_3D_Modeling_and_Video_Editing_40h.md) — `ว23203` การออกแบบสามมิติ (3D Modeling) / การตัดต่อวิดีโอ
+  - [01_ว23203_3D_Modeling_40h.md](M3_Term1_3D_and_IoT1/01_ว23203_3D_Modeling_40h.md) — `ว23203` การออกแบบสามมิติ (3D Modeling)
   - [02_ว23205_IoT_1_40h.md](M3_Term1_3D_and_IoT1/02_ว23205_IoT_1_40h.md) — `ว23205` อินเทอร์เน็ตทุกสรรพสิ่ง 1 (IoT 1 — Warp IoT Board)
   - [03_ว23207_Digital_Tech_Around_Us3_40h.md](M3_Term1_3D_and_IoT1/03_ว23207_Digital_Tech_Around_Us3_40h.md) — `ว23207` เทคโนโลยีดิจิทัลรอบตัว 3
 - **ภาคเรียนที่ 2** — [ภาพรวม ม.3/2](M3_Term2_3DPrinting_and_IoT2/00_Term_Overview.md)
-  - [01_ว23204_Presentation_and_3D_Printing_40h.md](M3_Term2_3DPrinting_and_IoT2/01_ว23204_Presentation_and_3D_Printing_40h.md) — `ว23204` เทคโนโลยีการนำเสนอและ 3D Printing
+  - [01_ว23204_3D_Printing_40h.md](M3_Term2_3DPrinting_and_IoT2/01_ว23204_3D_Printing_40h.md) — `ว23204` 3D Printing
   - [02_ว23206_IoT_2_40h.md](M3_Term2_3DPrinting_and_IoT2/02_ว23206_IoT_2_40h.md) — `ว23206` อินเทอร์เน็ตทุกสรรพสิ่ง 2 (IoT 2 — Warp IoT Board + Blynk IoT)
   - [03_ว23208_Digital_Tech_Problem_Solving3_40h.md](M3_Term2_3DPrinting_and_IoT2/03_ว23208_Digital_Tech_Problem_Solving3_40h.md) — `ว23208` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 3

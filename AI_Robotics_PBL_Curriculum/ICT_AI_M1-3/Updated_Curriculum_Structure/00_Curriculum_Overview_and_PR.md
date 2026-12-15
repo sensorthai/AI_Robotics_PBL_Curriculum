@@ -20,10 +20,10 @@
 | **ม.2 เทอม 2** | `ว22202` | C programming และพื้นฐาน C++ | พอยน์เตอร์, `struct`, File I/O, C++ (`string`/`vector`) และ OOP เบื้องต้น |
 | **ม.2 เทอม 2** | `ว22204` | การเขียนโปรแกรมควบคุมหุ่นยนต์ 2 | ควบคุมหุ่นยนต์ C/C++, Multi-Sensor, P-Control, Servo Gripper & ไร้สาย |
 | **ม.2 เทอม 2** | `ว22206` | เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2 | Systems Thinking, ตารางข้อมูลเชื่อมโยง, User Flow & Figma Prototype |
-| **ม.3 เทอม 1** | `ว23203` | การออกแบบสามมิติ (3D Modeling) / การตัดต่อวิดีโอ | ขึ้นรูปโมเดล 3D (`.STL`) สำหรับชิ้นงานวิศวกรรม + ผลิตวิดีโอแนะนำสินค้า |
+| **ม.3 เทอม 1** | `ว23203` | การออกแบบสามมิติ (3D Modeling) | ขึ้นรูปโมเดล 3D เชิงวิศวกรรม (Parametric CAD, Assembly & `.STL`) |
 | **ม.3 เทอม 1** | `ว23205` | อินเทอร์เน็ตทุกสรรพสิ่ง 1 (IoT 1) | พื้นฐาน ESP32, เซนเซอร์และเอาต์พุตบน **Warp IoT Board** (Smart Home ออฟไลน์) |
 | **ม.3 เทอม 1** | `ว23207` | เทคโนโลยีดิจิทัลรอบตัว 3 | Cloud Ecosystem, AI Literacy, กฎหมาย PDPA และ Digital Portfolio |
-| **ม.3 เทอม 2** | `ว23204` | เทคโนโลยีการนำเสนอและ 3D Printing | Slicing & พิมพ์ชิ้นงาน 3D (FDM/PLA) + ทักษะ Data Storytelling & Pitching |
+| **ม.3 เทอม 2** | `ว23204` | 3D Printing | Slicing, การพิมพ์ชิ้นงาน 3D (FDM/PLA), แก้ปัญหาและประกอบต้นแบบจริง |
 | **ม.3 เทอม 2** | `ว23206` | อินเทอร์เน็ตทุกสรรพสิ่ง 2 (IoT 2) | เชื่อมต่อ **Warp IoT Board (Wi-Fi)** กับ **Blynk IoT Dashboard** & Automation |
 | **ม.3 เทอม 2** | `ว23208` | เทคโนโลยีดิจิทัลกับการแก้ปัญหา 3 | M.3 Capstone Project บูรณาการ AI/Robotics/IoT/3D แก้ปัญหาชุมชนจริง |
 
@@ -32,4 +32,4 @@
 ## 2. Outcome แต่ละชั้นปี (Grade-Level Learning Outcomes)
 - **มัธยมศึกษาปีที่ 1 ("Block Coder & AI Explorer"):** เขียนโค้ด MakeCode บน micro:bit คุมหุ่นยนต์ DFRobot Maqueen หลบสิ่งกีดขวางและตามเส้นได้, สร้างโมเดล AI บน Teachable Machine และ CiRA CORE ได้, และเป็นพลเมืองดิจิทัลที่ปลอดภัย
 - **มัธยมศึกษาปีที่ 2 ("C/C++ & Robotics Engineer"):** เขียนโปรแกรมภาษา C และ C++ (OOP เบื้องต้น) ได้, ใช้มัลติมิเตอร์และต่อวงจรอิเล็กทรอนิกส์หุ่นยนต์ (L298N/Servo) ได้, คุมหุ่นยนต์ C/C++ แบบ P-Control ได้ และออกแบบต้นแบบแอปบน Figma ได้
-- **มัธยมศึกษาปีที่ 3 ("3D Maker & Cloud IoT Innovator"):** ออกแบบและพิมพ์ชิ้นงาน 3 มิติใช้งานจริงได้, สร้างระบบ **Smart Home IoT** ด้วย **Warp IoT Board + Blynk IoT** ได้, ตัดต่อวิดีโอ/Pitching ผลงานได้ และมี Portfolio 3 ปีพร้อมต่อยอด ม.ปลาย
+- **มัธยมศึกษาปีที่ 3 ("3D Maker & Cloud IoT Innovator"):** ออกแบบและพิมพ์ชิ้นงาน 3 มิติใช้งานจริงได้, สร้างระบบ **Smart Home IoT** ด้วย **Warp IoT Board + Blynk IoT** ได้ และมี Portfolio 3 ปีพร้อมต่อยอด ม.ปลาย
