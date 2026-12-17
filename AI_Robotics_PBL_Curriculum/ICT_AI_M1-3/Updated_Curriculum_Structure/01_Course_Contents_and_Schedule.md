@@ -6,7 +6,7 @@
 - **ม.1/1 `ว20206` ปัญญาประดิษฐ์กับชีวิตประจำวัน:** AI เบื้องต้น, AI รอบตัว, AI ทำอะไรได้บ้าง, ทดลอง Prompt (Safe Prompting & Fact-Check) และทดลองทำเว็บด้วย AI ผ่าน **Google AI Studio**
 - **ม.1/2 `ว21204` การเขียนโปรแกรมควบคุมหุ่นยนต์ 1:** DFRobot Maqueen ขั้นสูง — Motor Calibration, Ultrasonic Avoidance/Follow, IR Line + Functions, micro:bit Radio
 - **ม.1/2 `ว21205` เทคโนโลยีดิจิทัลรอบตัว 1:** ฮาร์ดแวร์/ซอฟต์แวร์/คลาวด์ (Google Drive), การใช้งาน Digital แบบปลอดภัย (รหัสผ่าน, 2FA, Phishing, Digital Footprint) และออกแบบสื่อด้วย **Canva**
-- **ม.1/2 `ว21207` AI for Studio (CiRA CORE) / กราฟิกดีไซน์:** ทฤษฎีสี/Layout/Typography (Canva/Photopea) + Visual Node-Based AI & DeepTrain บน **CiRA CORE**
+- **ม.1/2 `ว21207` AI for Studio (CiRA CORE):** Visual Node-Based AI Flow (Input, Image Processing, Logic, UI/Alert), Dataset Labeling & **DeepTrain** บน **CiRA CORE**
 
 ## ชั้นมัธยมศึกษาปีที่ 2
 - **ม.2/1 `ว22201` C programming พื้นฐาน:** `#include <stdio.h>`, `printf`/`scanf`, ตัวแปร, `if`/`switch`, `for`/`while`/`do-while`, Array 1D, String, Functions

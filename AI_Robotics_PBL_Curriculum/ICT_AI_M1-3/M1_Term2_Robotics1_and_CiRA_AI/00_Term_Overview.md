@@ -10,11 +10,11 @@
 | :---: | :---: | :--- | :---: | :--- | :--- |
 | 1 | **ว21204** | **การเขียนโปรแกรมควบคุมหุ่นยนต์ 1** | 40 ชม. / 1.0 นก. | **BBC micro:bit + DFRobot micro:Maqueen Lite**, สนามหุ่นยนต์, MakeCode (Ultrasonic, IR, Radio) | [01_ว21204_Robotics_Control1_40h.md](01_ว21204_Robotics_Control1_40h.md) |
 | 2 | **ว21205** | **เทคโนโลยีดิจิทัลรอบตัว 1** | 40 ชม. / 1.0 นก. | ฮาร์ดแวร์/ซอฟต์แวร์/คลาวด์ (Google Drive), การใช้งาน Digital แบบปลอดภัย และ **Canva** | [02_ว21205_Digital_Tech_Around_Us1_40h.md](02_ว21205_Digital_Tech_Around_Us1_40h.md) |
-| 3 | **ว21207** | **AI for Studio (CiRA CORE) / กราฟิกดีไซน์** | 40 ชม. / 1.0 นก. | **CiRA CORE** (Node-Based AI Studio, DeepTrain), Canva / Photopea | [03_ว21207_AI_for_Studio_CiRA_Graphic_40h.md](03_ว21207_AI_for_Studio_CiRA_Graphic_40h.md) |
+| 3 | **ว21207** | **AI for Studio (CiRA CORE)** | 40 ชม. / 1.0 นก. | **CiRA CORE** (Visual Node-Based AI Flow, Dataset Labeling & **DeepTrain**) | [03_ว21207_AI_for_Studio_CiRA_Graphic_40h.md](03_ว21207_AI_for_Studio_CiRA_Graphic_40h.md) |
 
 ---
 
 ## 2. ความเชื่อมโยงระหว่างทั้ง 3 รายวิชาสู่ ม.2
 1. **`ว21204` การเขียนโปรแกรมควบคุมหุ่นยนต์ 1:** ต่อยอดจาก `ว21203` ใช้หุ่นยนต์ **DFRobot micro:Maqueen** ฝึกการขับเคลื่อนแม่นยำ, หลบสิ่งกีดขวาง, วิ่งตามเส้นผ่านทางแยก และบังคับไร้สายผ่าน Radio เพื่อเตรียมพร้อมสู่การเขียนภาษา C และอิเล็กทรอนิกส์ใน ม.2
 2. **`ว21205` เทคโนโลยีดิจิทัลรอบตัว 1:** ปูพื้นฐานฮาร์ดแวร์/ซอฟต์แวร์/คลาวด์ การใช้งานดิจิทัลแบบปลอดภัย และออกแบบสื่อด้วย **Canva**
-3. **`ว21207` AI for Studio (CiRA CORE) / กราฟิกดีไซน์:** ผสานทักษะออกแบบกราฟิกเข้ากับการสร้างระบบ AI วิเคราะห์ภาพแบบ Node-Based ด้วย **CiRA CORE**
+3. **`ว21207` AI for Studio (CiRA CORE):** เรียนรู้การสร้างระบบ AI วิเคราะห์และตรวจจับภาพแบบ Visual Node-Based Flow และการฝึกสอนโมเดล **DeepTrain** บน **CiRA CORE**

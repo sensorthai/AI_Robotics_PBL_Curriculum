@@ -26,7 +26,7 @@
 - **ภาคเรียนที่ 2** — [ภาพรวม ม.1/2](M1_Term2_Robotics1_and_CiRA_AI/00_Term_Overview.md)
   - [01_ว21204_Robotics_Control1_40h.md](M1_Term2_Robotics1_and_CiRA_AI/01_ว21204_Robotics_Control1_40h.md) — `ว21204` การเขียนโปรแกรมควบคุมหุ่นยนต์ 1 (DFRobot micro:Maqueen)
   - [02_ว21205_Digital_Tech_Around_Us1_40h.md](M1_Term2_Robotics1_and_CiRA_AI/02_ว21205_Digital_Tech_Around_Us1_40h.md) — `ว21205` เทคโนโลยีดิจิทัลรอบตัว 1
-  - [03_ว21207_AI_for_Studio_CiRA_Graphic_40h.md](M1_Term2_Robotics1_and_CiRA_AI/03_ว21207_AI_for_Studio_CiRA_Graphic_40h.md) — `ว21207` AI for Studio (CiRA CORE) / กราฟิกดีไซน์
+  - [03_ว21207_AI_for_Studio_CiRA_Graphic_40h.md](M1_Term2_Robotics1_and_CiRA_AI/03_ว21207_AI_for_Studio_CiRA_Graphic_40h.md) — `ว21207` AI for Studio (CiRA CORE)
 
 ### ชั้นมัธยมศึกษาปีที่ 2 (240 ชม.)
 - **ภาคเรียนที่ 1** — [ภาพรวม ม.2/1](M2_Term1_C_and_Robotics_Electronics/00_Term_Overview.md)
