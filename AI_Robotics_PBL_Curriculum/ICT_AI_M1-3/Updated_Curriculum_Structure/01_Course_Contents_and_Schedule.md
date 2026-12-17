@@ -3,7 +3,7 @@
 ## ชั้นมัธยมศึกษาปีที่ 1
 - **ม.1/1 `ว21203` micro:bit Coding:** MakeCode, Event/Input, Variable/Loop/If-Else, Temp/Light Sensor, Tinkercad Smart Lamp, พื้นฐาน DFRobot Maqueen
 - **ม.1/1 `ว21206` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 1:** Computational Thinking, Flowchart/draw.io และพื้นฐานโปรแกรมมิ่งด้วย **Scratch** (`For` / `repeat`, `While` / `repeat until`, `If-Then`, ตัวแปร, List)
-- **ม.1/1 `ว20206` ปัญญาประดิษฐ์กับชีวิตประจำวัน:** AI รอบตัว, Google Teachable Machine (Image/Audio/Pose), Bias, GenAI Fact-Check, Deepfake & PDPA
+- **ม.1/1 `ว20206` ปัญญาประดิษฐ์กับชีวิตประจำวัน:** AI เบื้องต้น, AI รอบตัว, AI ทำอะไรได้บ้าง, ทดลอง Prompt (Safe Prompting & Fact-Check) และทดลองทำเว็บด้วย AI ผ่าน **Google AI Studio**
 - **ม.1/2 `ว21204` การเขียนโปรแกรมควบคุมหุ่นยนต์ 1:** DFRobot Maqueen ขั้นสูง — Motor Calibration, Ultrasonic Avoidance/Follow, IR Line + Functions, micro:bit Radio
 - **ม.1/2 `ว21205` เทคโนโลยีดิจิทัลรอบตัว 1:** ฮาร์ดแวร์/ซอฟต์แวร์/คลาวด์, Digital Citizenship, 2FA/Phishing, ลิขสิทธิ์ Creative Commons, Canva แคมเปญ
 - **ม.1/2 `ว21207` AI for Studio (CiRA CORE) / กราฟิกดีไซน์:** ทฤษฎีสี/Layout/Typography (Canva/Photopea) + Visual Node-Based AI & DeepTrain บน **CiRA CORE**
