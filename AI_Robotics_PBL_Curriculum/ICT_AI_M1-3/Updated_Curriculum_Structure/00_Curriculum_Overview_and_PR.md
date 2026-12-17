@@ -19,7 +19,7 @@
 | **ม.2 เทอม 1** | `ว22205` | เทคโนโลยีดิจิทัลรอบตัว 2 | เครือข่ายอินเทอร์เน็ต, Google Sheets/Looker Studio และ Cyber Threats |
 | **ม.2 เทอม 2** | `ว22202` | C programming และพื้นฐาน C++ | พอยน์เตอร์, `struct`, File I/O, C++ (`string`/`vector`) และ OOP เบื้องต้น |
 | **ม.2 เทอม 2** | `ว22204` | การเขียนโปรแกรมควบคุมหุ่นยนต์ 2 | ควบคุมหุ่นยนต์ C/C++, Multi-Sensor, P-Control, Servo Gripper & ไร้สาย |
-| **ม.2 เทอม 2** | `ว22206` | เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2 | Systems Thinking, ตารางข้อมูลเชื่อมโยง, User Flow & Figma Prototype |
+| **ม.2 เทอม 2** | `ว22206` | เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2 | โครงสร้างคอมพิวเตอร์ (CPU, HDD, LAN, จอภาพ) และตารางข้อมูลเชื่อมโยง (**Sheets / SQLite Online**) |
 | **ม.3 เทอม 1** | `ว23203` | การออกแบบสามมิติ (3D Modeling) | ขึ้นรูปโมเดล 3D เชิงวิศวกรรม (Parametric CAD, Assembly & `.STL`) |
 | **ม.3 เทอม 1** | `ว23205` | อินเทอร์เน็ตทุกสรรพสิ่ง 1 (IoT 1) | พื้นฐาน ESP32, เซนเซอร์และเอาต์พุตบน **Warp IoT Board** (Smart Home ออฟไลน์) |
 | **ม.3 เทอม 1** | `ว23207` | เทคโนโลยีดิจิทัลรอบตัว 3 | Cloud Ecosystem, AI Literacy, กฎหมาย PDPA และ Digital Portfolio |
@@ -31,5 +31,5 @@
 
 ## 2. Outcome แต่ละชั้นปี (Grade-Level Learning Outcomes)
 - **มัธยมศึกษาปีที่ 1 ("Block Coder & AI Explorer"):** เขียนโค้ด MakeCode บน micro:bit คุมหุ่นยนต์ DFRobot Maqueen หลบสิ่งกีดขวางและตามเส้นได้, เขียนโปรแกรม Scratch (`For`/`While`/`If-Then`), ใช้ Prompt และ **Google AI Studio** สร้างเว็บด้วย AI, สร้าง AI ตรวจจับภาพบน CiRA CORE และเป็นพลเมืองดิจิทัลที่ปลอดภัย
-- **มัธยมศึกษาปีที่ 2 ("C/C++ & Robotics Engineer"):** เขียนโปรแกรมภาษา C และ C++ (OOP เบื้องต้น) ได้, ใช้มัลติมิเตอร์และต่อวงจรอิเล็กทรอนิกส์หุ่นยนต์ (L298N/Servo) ได้, คุมหุ่นยนต์ C/C++ แบบ P-Control ได้ และออกแบบต้นแบบแอปบน Figma ได้
+- **มัธยมศึกษาปีที่ 2 ("C/C++ & Robotics Engineer"):** เขียนโปรแกรมภาษา C และ C++ (OOP เบื้องต้น) ได้, ใช้มัลติมิเตอร์และต่อวงจรอิเล็กทรอนิกส์หุ่นยนต์ (L298N/Servo) ได้, คุมหุ่นยนต์ C/C++ แบบ P-Control ได้, เข้าใจโครงสร้างคอมพิวเตอร์ (CPU/HDD/LAN/จอภาพ) และออกแบบตารางข้อมูลเชื่อมโยงบน Google Sheets / SQLite Online ได้
 - **มัธยมศึกษาปีที่ 3 ("3D Maker & Cloud IoT Innovator"):** ออกแบบและพิมพ์ชิ้นงาน 3 มิติใช้งานจริงได้, สร้างระบบ **Smart Home IoT** ด้วย **Warp IoT Board + Blynk IoT** ได้ และมี Portfolio 3 ปีพร้อมต่อยอด ม.ปลาย

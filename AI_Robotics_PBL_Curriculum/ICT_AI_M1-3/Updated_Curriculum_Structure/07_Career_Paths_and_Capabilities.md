@@ -8,4 +8,4 @@
 | **Robotics & Electronics** | คุม **DFRobot Maqueen** (ม.1), ต่อวงจร/มัลติมิเตอร์/L298N (ม.2), คุมหุ่นยนต์ C/C++ P-Control | ต่อยอด **วงจรไฟฟ้า**, **Robotic Engineer (ESP32)** และ **Capstone Robotics** |
 | **AI & Visual Studio** | เขียน Prompt และสร้างเว็บด้วย AI ผ่าน **Google AI Studio** และสร้าง Flow ใน **CiRA CORE** | ต่อยอด **Prompt Engineering**, **Machine Learning**, **Deep Learning**, **Computer Vision (OpenCV/YOLO)** |
 | **IoT & 3D Maker** | ออกแบบ/พิมพ์ชิ้นงาน **3D Printing** และสร้าง Smart Home ด้วย **Warp IoT Board + Blynk IoT** | ต่อยอด **AIoT (ESP32-P4)**, **การควบคุมอุปกรณ์อัจฉริยะ** และระบบ **Smart System** |
-| **Problem Solving & Presentation** | คิดเชิงคำนวณ, Systems Thinking, Figma Prototype, ทำงานเป็นทีม และจัดทำ Portfolio | ต่อยอด **AI for Business**, **IS 1–IS 2** และ Portfolio เข้าคณะสายวิศวะ/คอมพิวเตอร์ |
+| **Problem Solving & Presentation** | คิดเชิงคำนวณ, โครงสร้างคอมพิวเตอร์ (CPU/HDD/LAN/จอภาพ), ตารางเชื่อมโยง (Sheets/SQLite), ทำงานเป็นทีม และจัดทำ Portfolio | ต่อยอด **Database/SQL**, **AI for Business**, **IS 1–IS 2** และ Portfolio เข้าคณะสายวิศวะ/คอมพิวเตอร์ |

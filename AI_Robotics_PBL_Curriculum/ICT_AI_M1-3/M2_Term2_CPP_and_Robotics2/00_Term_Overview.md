@@ -10,4 +10,4 @@
 | :---: | :---: | :--- | :---: | :--- | :--- |
 | 1 | **ว22202** | **C programming และพื้นฐาน C++** | 40 ชม. / 1.0 นก. | OnlineGDB / Replit / Wokwi (C/C++ & OOP) | [01_ว22202_C_and_CPP_Basic_40h.md](01_ว22202_C_and_CPP_Basic_40h.md) |
 | 2 | **ว22204** | **การเขียนโปรแกรมควบคุมหุ่นยนต์ 2** | 40 ชม. / 1.0 นก. | บอร์ด Arduino/ESP32 + L298N + IR Array + Ultrasonic + Servo Gripper, Arduino IDE | [02_ว22204_Robotics_Control2_40h.md](02_ว22204_Robotics_Control2_40h.md) |
-| 3 | **ว22206** | **เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2** | 40 ชม. / 1.0 นก. | draw.io, Google Sheets / SQLite Online, Figma (Wireframe & Prototype) | [03_ว22206_Digital_Tech_Problem_Solving2_40h.md](03_ว22206_Digital_Tech_Problem_Solving2_40h.md) |
+| 3 | **ว22206** | **เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2** | 40 ชม. / 1.0 นก. | โครงสร้างคอมพิวเตอร์ (CPU, HDD, LAN, จอภาพ) และตารางข้อมูลเชื่อมโยง (**Google Sheets / SQLite Online**) | [03_ว22206_Digital_Tech_Problem_Solving2_40h.md](03_ว22206_Digital_Tech_Problem_Solving2_40h.md) |

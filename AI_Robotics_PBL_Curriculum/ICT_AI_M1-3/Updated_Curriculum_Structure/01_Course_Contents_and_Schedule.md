@@ -14,7 +14,7 @@
 - **ม.2/1 `ว22205` เทคโนโลยีดิจิทัลรอบตัว 2:** เครือข่าย (IP, DNS, HTTP/HTTPS), Google Sheets & Looker Studio Dashboard, Malware & Social Engineering
 - **ม.2/2 `ว22202` C programming และพื้นฐาน C++:** 2D Array, Pointers, `struct`, File I/O (`FILE*`), C++ (`cin`/`cout`, `string`, `vector`), OOP (`class`/`object`) & Wokwi
 - **ม.2/2 `ว22204` การเขียนโปรแกรมควบคุมหุ่นยนต์ 2:** หุ่นยนต์ Arduino/ESP32 + L298N, Multi-Sensor Fusion (IR Array + Ultrasonic), Servo Gripper, P-Control, Bluetooth/Wi-Fi
-- **ม.2/2 `ว22206` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2:** 5 Whys/Fishbone, ตารางข้อมูลเชื่อมโยง (Sheets/SQLite Online), User Flow & Figma Interactive Prototype
+- **ม.2/2 `ว22206` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2:** โครงสร้างคอมพิวเตอร์ (CPU, RAM, HDD/SSD, Mainboard, LAN, จอภาพ) และตารางข้อมูลเชื่อมโยง (**Google Sheets** `VLOOKUP`/`QUERY` & **SQLite Online** `CREATE`/`JOIN`/`GROUP BY`)
 
 ## ชั้นมัธยมศึกษาปีที่ 3
 - **ม.3/1 `ว23203` การออกแบบสามมิติ (3D Modeling):** Tinkercad 3D / Fusion 360 / Onshape / Blender, Parametric CAD, Assembly, ชิ้นส่วน/เคส IoT (`.STL`) & Rendering

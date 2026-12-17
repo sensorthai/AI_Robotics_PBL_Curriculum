@@ -63,7 +63,7 @@
 
 ## 4. แผนการจัดอบรมรายภาคเรียน (Rolling Upskilling Schedule)
 1. **ก่อนเปิด ม.1:** อบรม Scratch (For/While/If-Then) + Microsoft MakeCode + CiRA CORE Studio + ทดลองขับเคลื่อน **UP SKILL Maqueen Explorer Kit** (`DFRobot micro:Maqueen`)
-2. **ก่อนเปิด ม.2:** อบรม C / C++ Programming + อิเล็กทรอนิกส์/มอเตอร์ L298N + Figma/SQLite + ทดลองใช้ **UP SKILL RoboElectronics Lab Kit** และ **UP SKILL RoboRover C++ Kit**
+2. **ก่อนเปิด ม.2:** อบรม C / C++ Programming + อิเล็กทรอนิกส์/มอเตอร์ L298N + โครงสร้างคอมพิวเตอร์ & ตารางเชื่อมโยง (Google Sheets/SQLite Online) + ทดลองใช้ **UP SKILL RoboElectronics Lab Kit** และ **UP SKILL RoboRover C++ Kit**
 3. **ก่อนเปิด ม.3:** อบรม Tinkercad 3D / Fusion 360 + Cura/Bambu Studio (3D Printing) + Arduino ESP32 + Blynk IoT + ทดลองใช้ **UP SKILL Warp IoT Board Kit** และ **UP SKILL 3D Maker Studio**
 4. **ก่อนเปิด ม.4 เทอม 1:** อบรม DeepLearning.AI Prompting + Thai MOOC Python + Figma Learn + ทดลองใช้ **UP SKILL PromptSpark** และ **UP SKILL SparkLab** (คู่ขนานทั้งสาย AI Next Gen และ Com-Sci)
 5. **ก่อนเปิด ม.4 เทอม 2:** อบรม Random Nerd Tutorials (ESP32 MicroPython) + Coursera ML Specialization + **UP SKILL RoboDrive Pro**, **UP SKILL TinyAI Orb** และ **UP SKILL CodeSense IoT**
@@ -90,7 +90,7 @@
 | **9** | **ว22205 เทคโนโลยีดิจิทัลรอบตัว 2** (ม.2/1) | ครูประจำ *(ถนัด Data & Digital Citizen)* | • **Thai MOOC:** การรู้เท่าทันสื่อดิจิทัล ข้อมูลเบื้องต้น และ PDPA พื้นฐาน (~4 ชม.) | ซ้อมกิจกรรมวิเคราะห์ข้อมูลเบื้องต้นด้วย Spreadsheet และกรณีศึกษา PDPA |
 | **10** | **ว22202 C programming และพื้นฐาน C++** (ม.2/2) | ครูประจำสายคอมพิวเตอร์ | • **C++ Fundamentals & Intro to OOP** (Class/Object/Header สำหรับ Arduino, ~8 ชม.) | ซ้อมเขียนฟังก์ชันและ Class พื้นฐานบน OnlineGDB และ Arduino IDE |
 | **11** | **ว22204 การเขียนโปรแกรมควบคุมหุ่นยนต์ 2** (ม.2/2) | ครูประจำสายหุ่นยนต์/Embedded | • **Arduino C++ Robotics Control** (PWM Speed, Sensor Fusion, ~6 ชม.) | ซ้อมเขียนโค้ด C/C++ ควบคุม **UP SKILL RoboRover C++ Kit** วิ่งอัตโนมัติ |
-| **12** | **ว22206 เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2** (ม.2/2) | ครูประจำ *(ถนัด UI/UX & ข้อมูล)* | • **Figma Learn (Wireframe)** & **SQLite Online Basics** (~5 ชม.) | ซ้อมออกแบบ Wireframe ใน Figma และสร้างฐานข้อมูลจำลองใน SQLite Online |
+| **12** | **ว22206 เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2** (ม.2/2) | ครูประจำ *(ถนัดฮาร์ดแวร์คอมฯ & ฐานข้อมูล)* | • **โครงสร้างคอมพิวเตอร์** (CPU, RAM, HDD/SSD, LAN, จอภาพ) & **SQLite Online / Google Sheets `VLOOKUP`/`JOIN`** (~5 ชม.) | ซ้อมออกแบบตารางเชื่อมโยงบน Google Sheets และเขียนคำสั่ง `JOIN` บน **SQLite Online** |
 | **13** | **ว23203 การออกแบบสามมิติ (3D Modeling)** (ม.3/1) | ครูประจำ *(ถนัด CAD/3D Design)* | • **Tinkercad 3D Classroom** & **Autodesk Fusion 360 Basics** (~6 ชม.) | ซ้อมออกแบบโมเดลเชิงกล/ชิ้นส่วนหุ่นยนต์ที่พร้อมส่งออกไฟล์ `.STL` |
 | **14** | **ว23205 อินเทอร์เน็ตทุกสรรพสิ่ง 1 (IoT 1)** (ม.3/1) | ครูประจำสาย Embedded / IoT | • **คู่มือ Warp IoT Board** + **Random Nerd Tutorials (ESP32 Arduino Basics)** (~6 ชม.) | ซ้อมแฟลชโค้ดอ่านค่าเซนเซอร์และสั่งงาน Relay/OLED บน **UP SKILL Warp IoT Board Kit** |
 | **15** | **ว23207 เทคโนโลยีดิจิทัลรอบตัว 3** (ม.3/1) | ครูประจำ *(ถนัด Cybersecurity & Cloud)* | • **TryHackMe Pre-Security (Intro)** & กฎหมายดิจิทัล/PDPA สำหรับเยาวชน (~4 ชม.) | ซ้อมกิจกรรม Digital Footprint, Password Security และ Phishing Lab |
