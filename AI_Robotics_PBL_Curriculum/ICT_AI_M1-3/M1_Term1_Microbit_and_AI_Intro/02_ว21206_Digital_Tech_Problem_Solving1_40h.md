@@ -13,7 +13,7 @@
 | หน่วยที่ | ชื่อหน่วยการเรียนรู้ | คาบที่ | จำนวนคาบ | แนวคิดหลักและทักษะสำคัญ | ชิ้นงาน/โครงงานเด่น |
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | **1** | **Computational Thinking & Scratch Foundations** | 1–8 | 8 | แนวคิดเชิงคำนวณ 4 เสาหลัก, Stage/Sprites, พิกัด X-Y, Motion/Looks/Sound, Events, Flowchart → Sequence Blocks | นิทาน/แอนิเมชันแนะนำตัวแบบลำดับขั้นตามผังงาน |
-| **2** | **Control Flow in Scratch (`For`, `While`, `If-Then`)** | 9–20 | 12 | `repeat [N]` (`For` Loop & Nested Loop), `repeat until` (`While` Loop), `if <> then` & `if <> then else`, Sensing & Boolean (`and`/`or`/`not`), Variables & Counters, ทบทวนและสอบกลางภาค | เกม/แบบจำลองควบคุมเงื่อนไข + สอบปฏิบัติกลางภาค |
+| **2** | **Control Flow in Scratch (`For`, `While`, `If-Then`)** | 9–20 | 12 | ออกแบบ Flowchart & Scratch: `repeat [N]` (`For` Loop & Nested Loop), `if <> then` & `if <> then else`, `repeat until` (`While` Loop), Sensing & Boolean (`and`/`or`/`not`), Variables & Counters, ทบทวนและสอบกลางภาค *(ปูพื้นฐานก่อนประยุกต์ใช้บน micro:bit ใน ว21203)* | เกม/แบบจำลองควบคุมเงื่อนไข + สอบปฏิบัติกลางภาค |
 | **3** | **Structured Problem Solving in Scratch** | 21–28 | 8 | Broadcast Events, Lists (เก็บ/ค้นหา/ประมวลผลข้อมูล), Custom Blocks (ฟังก์ชัน), การดีบักข้อผิดพลาดเชิงตรรกะ (Logic Errors) และมินิโปรเจกต์จำลองสถานการณ์ | ระบบจำลองร้านค้า/คลังข้อมูล/แบบทดสอบอัจฉริยะ |
 | **4** | **Scratch Problem-Solving PBL Capstone** | 29–40 | 12 | ออกแบบและพัฒนาแอป/เกม/แบบจำลอง Scratch แก้ปัญหาในโรงเรียนหรือชีวิตประจำวันด้วย `For`, `While`, `If-Then`, Peer Testing & Iteration, สอบปลายภาค และ Showcase | โครงงานแก้ปัญหาด้วย Scratch ฉบับสมบูรณ์ + Showcase |
 
@@ -367,19 +367,19 @@
 
 ## หน่วยการเรียนรู้ที่ 2: Control Flow in Scratch (`For`, `While`, `If-Then`) (คาบที่ 9–20)
 
-### คาบที่ 9: `For` Loop (`repeat [N]`) — การทำซ้ำแบบรู้จำนวนรอบที่แน่นอน
+### คาบที่ 9: `For` Loop (`repeat [N]`) ด้วย Flowchart และ Scratch — การทำซ้ำแบบรู้จำนวนรอบที่แน่นอน
 
 **จุดประสงค์การเรียนรู้:**
-1. อธิบายหลักการทำงานของ `For` Loop ใน Scratch (`repeat (N)`) และความแตกต่างจากการเขียนคำสั่งซ้ำแบบ Sequence ได้
-2. ใช้บล็อก `repeat (N)` ควบคู่กับ `Pen Extension` หรือ Motion เพื่อวาดรูปทรงเรขาคณิตพื้นฐานได้
+1. เขียน Flowchart แสดงการทำงานแบบทำซ้ำที่ทราบจำนวนรอบแน่นอน และอธิบายหลักการทำงานของ `For` Loop ใน Scratch (`repeat (N)`) ได้
+2. ใช้บล็อก `repeat (N)` ควบคู่กับ `Pen Extension` หรือ Motion เพื่อวาดรูปทรงเรขาคณิตพื้นฐานตามผังงานได้
 
-**แนวคิดหลัก:** เมื่อทราบจำนวนรอบที่ต้องการทำซ้ำแน่นอน เราใช้ `For` Loop (`repeat [N]`) เพื่อลดความซ้ำซ้อนของโค้ด (DRY: Don't Repeat Yourself) ทำให้โค้ดสั้นและแก้ไขง่าย
+**แนวคิดหลัก:** เมื่อทราบจำนวนรอบที่ต้องการทำซ้ำแน่นอน เราออกแบบผังงาน (Flowchart) แบบวนซ้ำและใช้ `For` Loop (`repeat [N]`) เพื่อลดความซ้ำซ้อนของโค้ด (DRY: Don't Repeat Yourself) ทำให้โค้ดสั้นและแก้ไขง่าย
 
 **ตารางเวลา:**
 | ช่วงเวลา | กิจกรรม | วิธีสอน |
 | :--- | :--- | :--- |
-| 00–10 นาที | เปรียบเทียบโค้ดเดินสี่เหลี่ยมแบบต่อ 8 บล็อก vs ใช้ `repeat (4)` เหลือ 3 บล็อก | Discovery Learning |
-| 10–25 นาที | สอนแนวคิด `For` Loop (`repeat [N]`), สูตรมุมเลี้ยว `360 / จำนวนด้าน` และเปิดใช้ Pen Extension | Live Coding |
+| 00–10 นาที | เปรียบเทียบ Flowchart และโค้ดเดินสี่เหลี่ยมแบบต่อ 8 บล็อก vs ใช้ `repeat (4)` เหลือ 3 บล็อก | Discovery Learning |
+| 10–25 นาที | สอนแนวคิด `For` Loop (`repeat [N]`) จาก Flowchart สู่ Scratch, สูตรมุมเลี้ยว `360 / จำนวนด้าน` และ Pen Extension | Live Coding |
 | 25–50 นาที | ปฏิบัติโครงงานปลายคาบ: ศิลปินเรขาคณิตอัตโนมัติ (Polygon Drawer) | Project-Based Learning |
 
 **โครงงานปลายคาบ:**
@@ -453,19 +453,19 @@
 
 ---
 
-### คาบที่ 11: `If-Then` (`if <> then`) และ Sensing — การตัดสินใจทางเลือกเดียว
+### คาบที่ 11: `If-Then` (`if <> then`) ด้วย Flowchart และ Scratch — การตัดสินใจทางเลือกเดียว
 
 **จุดประสงค์การเรียนรู้:**
-1. อธิบายโครงสร้างเงื่อนไข `If-Then` (`if <condition> then`) และค่าความจริง (True / False) ได้
-2. ใช้บล็อก Sensing (`touching [sprite/edge]?`, `touching color?`, `key pressed?`) เป็นเงื่อนไขใน `if <> then` ได้
+1. เขียน Flowchart สัญลักษณ์ Decision ทางเลือกเดียว (`If-Then`) และอธิบายค่าความจริง (True / False) ได้
+2. ใช้บล็อก Sensing (`touching [sprite/edge]?`, `touching color?`, `key pressed?`) เป็นเงื่อนไขใน `if <> then` บน Scratch ได้
 
-**แนวคิดหลัก:** โปรแกรมจะฉลาดขึ้นเมื่อรู้จัก "ตัดสินใจ" ด้วยโครงสร้าง `If-Then` โดยจะทำคำสั่งภายในบล็อกก็ต่อเมื่อเงื่อนไขรูปหกเหลี่ยม (Boolean Condition) เป็นจริง (True) เท่านั้น
+**แนวคิดหลัก:** โปรแกรมจะฉลาดขึ้นเมื่อรู้จัก "ตัดสินใจ" ด้วยโครงสร้าง `If-Then` (แสดงด้วยสัญลักษณ์ข้าวหลามตัดใน Flowchart) โดยจะทำคำสั่งภายในบล็อกก็ต่อเมื่อเงื่อนไขรูปหกเหลี่ยม (Boolean Condition) เป็นจริง (True) เท่านั้น
 
 **ตารางเวลา:**
 | ช่วงเวลา | กิจกรรม | วิธีสอน |
 | :--- | :--- | :--- |
-| 00–10 นาที | เกม "Simon Says แบบมีเงื่อนไข" (ถ้าครูชูมือขวา ให้ยืนขึ้น) | Unplugged Game |
-| 10–25 นาที | แนะนำบล็อกรูปหกเหลี่ยม (Boolean), หมวด Sensing และโครงสร้าง `if <> then` | Live Coding |
+| 00–10 นาที | เกม "Simon Says แบบมีเงื่อนไข" และวาด Flowchart ทางเลือกเดียว (ถ้าจริงทำ/ถ้าเท็จข้าม) | Unplugged Game |
+| 10–25 นาที | แปลง Flowchart สู่บล็อกรูปหกเหลี่ยม (Boolean), หมวด Sensing และโครงสร้าง `if <> then` ใน Scratch | Live Coding |
 | 25–50 นาที | ปฏิบัติโครงงานปลายคาบ: แมวน้อยเก็บเหรียญและหลบสิ่งกีดขวาง | Project-Based Learning |
 
 **โครงงานปลายคาบ:**
@@ -540,19 +540,19 @@
 
 ---
 
-### คาบที่ 13: `While` Loop (`repeat until <condition>`) — การทำซ้ำแบบมีเงื่อนไขหยุด
+### คาบที่ 13: `While` Loop (`repeat until <condition>`) ด้วย Flowchart และ Scratch — การทำซ้ำแบบมีเงื่อนไขหยุด
 
 **จุดประสงค์การเรียนรู้:**
-1. อธิบายหลักการทำงานของ `While` Loop ใน Scratch (`repeat until <condition>`) ได้ถูกต้อง
+1. เขียน Flowchart แบบวนซ้ำที่มีเงื่อนไขตรวจสอบ (Decision Loop) และอธิบายหลักการทำงานของ `While` Loop ใน Scratch (`repeat until <condition>`) ได้ถูกต้อง
 2. เลือกใช้ `repeat until <condition>` แก้ปัญหาที่ไม่ทราบจำนวนรอบล่วงหน้า (เช่น ทายรหัสผ่าน เดินจนกว่าจะชนขอบ) ได้
 
-**แนวคิดหลัก:** `repeat until <condition>` คือลูปแบบ `While` ที่จะทำงานซ้ำไปเรื่อยๆ **ตราบใดที่เงื่อนไขยังเป็นเท็จ** และจะ **หยุดออกจากลูปทันทีเมื่อเงื่อนไขเป็นจริง**
+**แนวคิดหลัก:** `repeat until <condition>` คือลูปแบบ `While` ที่ใน Flowchart จะมีลูกศรวนกลับขึ้นไปตรวจสอบเงื่อนไขซ้ำเรื่อยๆ **ตราบใดที่เงื่อนไขยังเป็นเท็จ** และจะ **หยุดออกจากลูปทันทีเมื่อเงื่อนไขเป็นจริง**
 
 **ตารางเวลา:**
 | ช่วงเวลา | กิจกรรม | วิธีสอน |
 | :--- | :--- | :--- |
-| 00–10 นาที | กิจกรรม "ทายตัวเลขในใจครู" ชี้ให้เห็นว่าไม่รู้ล่วงหน้าว่าจะทายกี่รอบ | Inquiry-Based Learning |
-| 10–25 นาที | อธิบายกลไก `repeat until <condition>` และข้อควรระวัง Infinite Loop (ลูปไม่รู้จบ) | Live Coding |
+| 00–10 นาที | กิจกรรม "ทายตัวเลขในใจครู" และวาด Flowchart แบบวนซ้ำจนกว่าเงื่อนไขจะเป็นจริง | Inquiry-Based Learning |
+| 10–25 นาที | อธิบายกลไก `repeat until <condition>` จาก Flowchart สู่ Scratch และข้อควรระวัง Infinite Loop | Live Coding |
 | 25–50 นาที | ปฏิบัติโครงงานปลายคาบ: ระบบล็อกอินรหัสผ่าน / หุ่นยนต์เดินจนถึงเส้นชัย | Project-Based Learning |
 
 **โครงงานปลายคาบ:**

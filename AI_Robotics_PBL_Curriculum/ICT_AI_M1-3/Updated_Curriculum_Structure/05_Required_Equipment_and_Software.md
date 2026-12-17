@@ -21,4 +21,4 @@
 ## 3. แพลตฟอร์มและซอฟต์แวร์หลัก
 - **ม.1:** **Scratch (`scratch.mit.edu`)**, Microsoft MakeCode, Tinkercad Circuits, **Google AI Studio (`aistudio.google.com`)**, **CiRA CORE**, draw.io, Google Workspace, Canva / Photopea
 - **ม.2:** OnlineGDB / Replit (C/C++), Tinkercad Circuits, Wokwi, Arduino IDE, Google Sheets / Looker Studio / **SQLite Online** (`sqliteonline.com`), draw.io
-- **ม.3:** Tinkercad 3D / Fusion 360 / Onshape / Blender, UltiMaker Cura / PrusaSlicer / Bambu Studio, Arduino IDE, **Blynk IoT Platform**, GitHub / Canva / Google Sites
+- **ม.3:** **Tinkercad 3D** ต่อด้วย **Autodesk Fusion 360 / Onshape** (หัวข้อเสริม: Blender), UltiMaker Cura / PrusaSlicer / Bambu Studio, Arduino IDE, **Blynk IoT Platform**, Google Sheets / Looker Studio, GitHub / Canva / Google Sites

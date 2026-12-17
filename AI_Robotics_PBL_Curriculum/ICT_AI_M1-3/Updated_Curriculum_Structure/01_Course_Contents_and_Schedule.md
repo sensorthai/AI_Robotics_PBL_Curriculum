@@ -10,16 +10,16 @@
 
 ## ชั้นมัธยมศึกษาปีที่ 2
 - **ม.2/1 `ว22201` C programming พื้นฐาน:** `#include <stdio.h>`, `printf`/`scanf`, ตัวแปร, `if`/`switch`, `for`/`while`/`do-while`, Array 1D, String, Functions
-- **ม.2/1 `ว22203` อิเล็กทรอนิกส์สำหรับหุ่นยนต์:** ความปลอดภัยไฟฟ้า, กฎโอห์ม, มัลติมิเตอร์, Tinkercad/Breadboard, Transistor, Relay, L298N, DC Motor & Servo SG90
+- **ม.2/1 `ว22203` อิเล็กทรอนิกส์สำหรับหุ่นยนต์:** ความปลอดภัยไฟฟ้า, กฎโอห์ม, มัลติมิเตอร์, Tinkercad/Breadboard, Transistor, Relay, L298N, DC Motor, Servo SG90 และท้ายเทอมปูพื้นฐานโค้ด `digitalWrite`, `PWM` และอ่านเซนเซอร์เตรียมพร้อมสู่ `ว22204`
 - **ม.2/1 `ว22205` เทคโนโลยีดิจิทัลรอบตัว 2:** เครือข่าย (IP, DNS, HTTP/HTTPS), Google Sheets & Looker Studio Dashboard, Malware & Social Engineering
-- **ม.2/2 `ว22202` C programming และพื้นฐาน C++:** 2D Array, Pointers, `struct`, File I/O (`FILE*`), C++ (`cin`/`cout`, `string`, `vector`), OOP (`class`/`object`) & Wokwi
-- **ม.2/2 `ว22204` การเขียนโปรแกรมควบคุมหุ่นยนต์ 2:** หุ่นยนต์ Arduino/ESP32 + L298N, Multi-Sensor Fusion (IR Array + Ultrasonic), Servo Gripper, P-Control, Bluetooth/Wi-Fi
-- **ม.2/2 `ว22206` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2:** โครงสร้างคอมพิวเตอร์ (CPU, RAM, HDD/SSD, Mainboard, LAN, จอภาพ) และตารางข้อมูลเชื่อมโยง (**Google Sheets** `VLOOKUP`/`QUERY` & **SQLite Online** `CREATE`/`JOIN`/`GROUP BY`)
+- **ม.2/2 `ว22202` C programming และพื้นฐาน C++:** 2D Array, พอยน์เตอร์พื้นฐาน, `struct`, C++ (`cin`/`cout`, `string`, `vector`), OOP พื้นฐาน (`class`/`object`) & Wokwi (ตัด File I/O ออก)
+- **ม.2/2 `ว22204` การเขียนโปรแกรมควบคุมหุ่นยนต์ 2:** หุ่นยนต์ Arduino/ESP32 + L298N, Multi-Sensor Fusion (IR Array + Ultrasonic), Servo Gripper, P-Control, Bluetooth/Wi-Fi และโปรเจกต์ใช้กล้องกับ **CiRA CORE** จำแนกวัตถุสั่งหุ่นยนต์/Gripper
+- **ม.2/2 `ว22206` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 2:** ทบทวนฮาร์ดแวร์สั้น ๆ แล้วเน้น**ฐานข้อมูล & ตารางข้อมูลเชื่อมโยง** (ER-Diagram, **Google Sheets** `VLOOKUP`/`QUERY` & **SQLite Online** `CREATE`/`JOIN`/`GROUP BY`)
 
 ## ชั้นมัธยมศึกษาปีที่ 3
-- **ม.3/1 `ว23203` การออกแบบสามมิติ (3D Modeling):** Tinkercad 3D / Fusion 360 / Onshape / Blender, Parametric CAD, Assembly, ชิ้นส่วน/เคส IoT (`.STL`) & Rendering
-- **ม.3/1 `ว23205` IoT 1:** สถาปัตยกรรม IoT, **Warp IoT Board (ESP32)** + Arduino IDE (LED, NeoPixel, Buzzer, Relay 2-Ch, OLED, Potentiometer, DHT22, RFID)
+- **ม.3/1 `ว23203` การออกแบบสามมิติ (3D Modeling):** **Tinkercad 3D** ต่อด้วย **Fusion 360 / Onshape** (Parametric CAD, Assembly, ชิ้นส่วน/เคส IoT `.STL`), โดยให้ **Blender** เป็นหัวข้อเสริม
+- **ม.3/1 `ว23205` IoT 1:** สถาปัตยกรรม IoT, ทบทวน LED/Buzzer/Relay สั้น ๆ แล้วเน้น**เซนเซอร์ (Potentiometer, DHT22, RFID)**, **การส่งข้อมูลผ่าน Serial/Wi-Fi** และ**การออกแบบระบบ**บน **Warp IoT Board (ESP32)**
 - **ม.3/1 `ว23207` เทคโนโลยีดิจิทัลรอบตัว 3:** Cloud Computing, GitHub เบื้องต้น, กฎหมาย PDPA/พ.ร.บ.คอมพิวเตอร์, AI Literacy & Digital Portfolio
 - **ม.3/2 `ว23204` 3D Printing:** 3D Slicer (Infill/Support/Layer Height), เครื่องพิมพ์ FDM (PLA/PETG), ค่าเผื่อประกอบ, แก้ปัญหาการพิมพ์ & Post-Processing
-- **ม.3/2 `ว23206` IoT 2:** เชื่อมต่อ **Warp IoT Board (ESP32 Wi-Fi)** กับ **Blynk IoT Cloud** (Template, Datastreams, Web/Mobile Dashboard, Automation & Alerts)
+- **ม.3/2 `ว23206` IoT 2:** เชื่อมต่อ **Warp IoT Board (ESP32 Wi-Fi)** กับ **Blynk IoT Cloud**, นำข้อมูลเซนเซอร์จริงมาทำ **Dashboard** และ**วิเคราะห์ข้อมูลต่อ** (ค่าเฉลี่ย/แนวโน้ม/Alert)
 - **ม.3/2 `ว23208` เทคโนโลยีดิจิทัลกับการแก้ปัญหา 3:** M.3 Capstone บูรณาการ AI/Robotics/IoT/3D แก้ปัญหาชุมชน + ทดสอบผู้ใช้จริง + Portfolio 3 ปี
